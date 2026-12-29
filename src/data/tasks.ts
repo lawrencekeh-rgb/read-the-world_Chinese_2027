@@ -8,6 +8,10 @@ const SPEAK = [
   ['网上的视频越来越多，我们应该怎样分辨真假？', 'How should we tell real videos from fake ones?'],
   ['人类应该花钱去太空，还是先解决地球上的问题？', 'Explore space, or fix problems on Earth first?'],
   ['介绍一个你敬佩的历史人物，并说出两个理由。', 'Introduce a historical figure you admire, with two reasons.'],
+  ['如果有机会，你会去火星居住吗？说出两个理由。', 'Would you live on Mars if you had the chance? Give two reasons.'],
+  ['成功更多是靠努力，还是靠运气？请举一个足球的例子。', 'Does success come more from effort or luck? Give a soccer example.'],
+  ['二十年以后的新加坡会是什么样的？', 'What will Singapore be like in twenty years?'],
+  ['电脑读懂人的大脑，是好事还是坏事？', 'Is it good or bad if computers can read our brains?'],
 ]
 export interface Task { zh: string; en: string; tips: string[] }
 const TIPS = ['Say your main point in one sentence first.', 'Give a reason, then an example from something you read.', 'Do it twice. The second time, use fewer pauses.']

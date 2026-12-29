@@ -1,10 +1,10 @@
 @font-face{font-family:Huang;src:url(./assets/huang.woff2) format('woff2');font-display:swap}
 :root{color-scheme:light dark;--blue:#1f45e0;--deep:#1533ad;--sun:#ffd429;--night:#0c1645;
 --bg:light-dark(#fff,#0b1340);--ink:light-dark(#0c1645,#f3f5ff);--soft:light-dark(#4b5585,#b6c0f2);--line:light-dark(#cdd5f5,#2b3a8a);--panel:light-dark(#eaeefd,#15205c);--link:light-dark(#1f45e0,#a9baff);--bad:light-dark(#b3261e,#ffb4a8);--good:light-dark(#0b6b3a,#7fe3aa);
---roblox:#ff6a4d;--history:#ffd429;--creators:#ff7ab8;--soccer:#2fc46f;--science:#35cdf0;
+--roblox:#ff6a4d;--history:#ffd429;--creators:#ff7ab8;--soccer:#2fc46f;--science:#35cdf0;--future:#c9b0ff;
 --zh:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;--ui:system-ui,-apple-system,"Segoe UI",Roboto,var(--zh)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-.roblox{--c:var(--roblox)}.history{--c:var(--history)}.creators{--c:var(--creators)}.soccer{--c:var(--soccer)}.science{--c:var(--science)}.own{--c:#c5cffb}
+.roblox{--c:var(--roblox)}.history{--c:var(--history)}.creators{--c:var(--creators)}.soccer{--c:var(--soccer)}.science{--c:var(--science)}.future{--c:var(--future)}.own{--c:#c5cffb}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--ui);overflow-x:clip;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}

@@ -1,7 +1,7 @@
 import raw from '../data/articles.json'
 import type { State } from './store'
 import type { Tok, Word } from './tokenise.js'
-export type Strand = 'roblox' | 'history' | 'creators' | 'soccer' | 'science'
+export type Strand = 'roblox' | 'history' | 'creators' | 'soccer' | 'science' | 'future'
 export interface Article {
   id: string; strand: Strand; level: 1 | 2 | 3; title: string; en: string; chars: number; paras: Tok[][]; words: Word[]
   quiz: { q: string; options: string[]; answer: number }; phrase: { w: string; p: string; m: string; ex: string }
@@ -12,7 +12,8 @@ export const byId = (id: string) => ARTICLES.find(a => a.id === id)
 export const STRANDS: Record<Strand, { en: string; zh: string; mark: string }> = {
   roblox: { en: 'Roblox', zh: '游戏世界', mark: '玩' }, history: { en: 'History', zh: '历史', mark: '古' },
   creators: { en: 'Creators', zh: '内容创作', mark: '拍' }, soccer: { en: 'Soccer', zh: '足球', mark: '球' },
-  science: { en: 'Science and mystery', zh: '科学与谜团', mark: '探' } }
+  science: { en: 'Science and mystery', zh: '科学与谜团', mark: '探' },
+  future: { en: 'Future', zh: '未来', mark: '未' } }
 export const LEVELS = { 1: 'Short', 2: 'Medium', 3: 'Long' } as const
 export const textOf = (a: Pick<Article, 'paras' | 'words'>) => a.paras.map(p => p.map(t => typeof t === 'number' ? a.words[t][0] : t).join(''))
 

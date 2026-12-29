@@ -1,4 +1,4 @@
-import { ARTICLES, byId, type Strand } from './articles'
+import { ARTICLES, STRANDS, byId, type Strand } from './articles'
 import { addDays, monday } from './dates'
 import { KNOWN_GAP } from './srs'
 import { PLAN, type State } from './store'
@@ -29,15 +29,17 @@ export interface Badge { id: string; mark: string; strand?: Strand; en: string; 
 // Goals are fixed numbers, so adding articles later never takes a badge further away.
 export const BADGES: Badge[] = [
   { id: 'first', mark: '一', en: 'First block', how: 'Finish your first article', goal: 1, got: s => Object.keys(s.reads).length },
-  { id: 'worlds', mark: '五', en: 'All five worlds', how: 'Read something from every topic', goal: 5, got: s => (['roblox', 'history', 'creators', 'soccer', 'science'] as Strand[]).filter(k => inStrand(s, k)).length },
+  { id: 'worlds', mark: '五', en: 'Five worlds', how: 'Read from five different topics', goal: 5, got: s => (Object.keys(STRANDS) as Strand[]).filter(k => inStrand(s, k)).length },
   { id: 'ten', mark: '十', en: 'Double digits', how: 'Finish 10 articles', goal: 10, got: s => Object.keys(s.reads).length },
-  { id: 'thirty', mark: '岛', en: 'Whole island', how: 'Finish 30 articles', goal: 30, got: s => Object.keys(s.reads).length },
+  { id: 'thirty', mark: '岛', en: 'Island builder', how: 'Finish 30 articles', goal: 30, got: s => Object.keys(s.reads).length },
   { id: 'long', mark: '长', en: 'Long shot', how: 'Finish 3 long articles', goal: 3, got: s => Object.keys(s.reads).filter(id => byId(id)?.level === 3).length },
   { id: 'roblox', mark: '玩', strand: 'roblox', en: 'Master builder', how: 'Read 7 Roblox articles', goal: 7, got: s => inStrand(s, 'roblox') },
   { id: 'history', mark: '古', strand: 'history', en: 'Time traveller', how: 'Read 8 history articles', goal: 8, got: s => inStrand(s, 'history') },
   { id: 'creators', mark: '拍', strand: 'creators', en: 'Showrunner', how: 'Read 8 creator articles', goal: 8, got: s => inStrand(s, 'creators') },
   { id: 'soccer', mark: '球', strand: 'soccer', en: 'Both halves', how: 'Read 2 soccer articles', goal: 2, got: s => inStrand(s, 'soccer') },
   { id: 'science', mark: '探', strand: 'science', en: 'Deep explorer', how: 'Read 5 science and mystery articles', goal: 5, got: s => inStrand(s, 'science') },
+  { id: 'ninety', mark: '全', strand: 'soccer', en: 'Full ninety', how: 'Read 7 soccer articles', goal: 7, got: s => inStrand(s, 'soccer') },
+  { id: 'future', mark: '未', strand: 'future', en: 'Visionary', how: 'Read 7 future articles', goal: 7, got: s => inStrand(s, 'future') },
   { id: 'saver', mark: '词', en: 'Word hunter', how: 'Save 25 words', goal: 25, got: s => s.words.length },
   { id: 'known', mark: '记', en: 'Locked in', how: 'Know 25 words for good', goal: 25, got: s => s.words.filter(w => w.gap >= KNOWN_GAP).length },
   { id: 'week', mark: '周', en: 'Full week', how: 'Tick every session in one week', goal: Object.values(PLAN).reduce((a, b) => a + b),

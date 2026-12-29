@@ -53,6 +53,9 @@ function reading(w, p, before) {
   if (w === '只') return /[一二两三四五六七八九十百千万几这那每半]$/.test(before) ? 'zhī' : 'zhǐ'
   if (w === '得' && before) return 'de'
   if (w === '地' && before) return 'de'
+  if (w === '的') return 'de'
+  if (w === '了') return 'le'
+  if (w === '更') return 'gèng'
   if (w === '教') return 'jiāo'
   return p
 }

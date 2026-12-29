@@ -73,6 +73,8 @@ describe('articles', () => {
     expect(raw.length).toBeGreaterThanOrEqual(30)
     for (const a of raw) for (const [w, p, m] of a.words as string[][]) { expect(m, `${a.id} ${w}`).toBeTruthy(); expect(p, w).not.toMatch(/\d/) }
   })
+  it('keeps the first 30 in place, so blocks already lit never move', () =>
+    expect(raw.slice(0, 30).map(a => a.id).join()).toMatch(/^rb-founder,.*sc-wow$/))
   it('suggests a related unread article next, and always finds one until all are read', () => {
     const s = S.empty(); s.reads['rb-founder'] = { date: '2027-01-01', chars: 1 }
     expect(A.suggest(s)!.id).toBe('rb-code')
