@@ -1,0 +1,130 @@
+@yt-first|creators|1|YouTube 的第一个视频拍了什么？|What was in the first YouTube video?
+现在，YouTube 上有数不清的视频。可是，你知道第一个视频拍的是什么吗？
+它没有特效，没有音乐，也没有剪辑。2005年4月，一个年轻人站在美国圣地亚哥动物园的大象前面，对着镜头说了几句话。他说，大象很酷，因为它们的鼻子非常长。然后，视频就结束了，全长大约只有十九秒。
+这个年轻人叫贾德·卡林姆，是 YouTube 的创办人之一。他把视频取名为《我在动物园》。
+今天看来，这个视频又短又普通，画面也不清楚。可是，它已经被看了几亿次。
+为什么？因为它代表了一个新的开始。从那以后，普通人不需要电视台，也可以让全世界看到自己。
+很多大事，都是从一件小事开始的。如果你也有想做的事，别等到一切都准备好才开始。
+?第一个视频为什么重要？|画面非常漂亮|它代表了一个新的开始|里面有很多动物|1
+!数不清|shǔ bù qīng|countless|YouTube 上有数不清的视频。
+&如果你要拍自己的第一个视频，你会拍什么？
+>yt-hook,rb-founder
+#Wikipedia: Me at the zoo|https://en.wikipedia.org/wiki/Me_at_the_zoo
+#TIME: The first YouTube video|https://time.com/72892/the-first-youtube-video-was-uploaded-9-years-ago-today
+=贾德·卡林姆|Jawed Karim, co-founder of YouTube;圣地亚哥|San Diego, a city in California;特效|special effects;剪辑|(video) editing; to edit;创办人|founder;视频|video;数不清|countless
+
+@yt-money|creators|3|YouTuber 是怎样赚钱的？|How do YouTubers earn money?
+“我长大以后想当 YouTuber！”这是很多年轻人的梦想。拍拍视频就能赚钱，听起来真是世界上最好的工作。可是，钱到底是从哪里来的呢？
+最常见的收入是广告。你看视频以前跳出来的广告，是商家付钱放的。YouTube 收到钱以后，会把其中一部分分给创作者。
+不过，并不是一上传视频就有钱。要得到广告收入，频道必须先有至少一千名订阅者，还要在一年里累积四千个小时的观看时间，或者在短视频上得到很多观看次数。达到标准以后，还要通过审查。
+第二种收入是赞助。比如，一家饮料公司付钱给创作者，请他在视频里介绍新产品。有些创作者从赞助得到的钱，比广告还要多。
+第三种是卖自己的东西，例如衣服、课程，或者让粉丝付费成为会员。
+听到这里，你可能会问：那我什么时候可以开始？先别急，我们来看看不那么美好的一面。
+首先，收入很不稳定。这个月有一个视频很红，下个月可能就没有人看了。其次，工作时间很长。观众看到的是十分钟的视频，背后却可能是几天的写稿、拍摄和剪辑。最后，网上什么人都有，创作者常常要面对不礼貌的留言。
+还有一个问题值得我们想一想：如果有人付钱请你说一个产品很好，可是你并不喜欢它，你会怎么做？说谎，可能会赚到一笔钱，却会失去观众的信任。信任就像玻璃，打破容易，修补很难。所以，负责任的创作者会清楚地告诉观众：“这是付费的广告。”
+这样看来，YouTuber 其实是老板、导演、演员和剪辑师，全都是同一个人。如果你真的有兴趣，不妨先把它当成爱好，看看自己喜欢的是出名，还是创作本身。
+?文章用玻璃来比喻什么？|视频的画面|观众的信任|创作者的收入|1
+!不稳定|bù wěn dìng|unstable; not steady|创作者的收入很不稳定。
+&有人付钱请你推荐一个你不喜欢的产品，你会怎么做？
+>rb-earn,yt-click
+#YouTube Help: Partner Programme overview and eligibility|https://support.google.com/youtube/answer/72851?hl=en-GB
+#YouTube Help: How to earn money on YouTube|https://support.google.com/youtube/answer/72857
+=创作者|(content) creator;订阅者|subscriber;频道|channel;赞助|sponsorship;粉丝|fans;剪辑|(video) editing; to edit;剪辑师|video editor;审查|review;不妨|might as well; why not;留言|comment (left online);短视频|short video;视频|video;稿|script; draft
+
+@yt-algo|creators|2|算法怎么知道你喜欢什么？|How does the algorithm know what you like?
+你看了一个踢足球的视频，第二天，首页上全都是足球。是有人在偷看你吗？
+不是人，是“算法”。算法就是电脑解决问题的一套步骤。YouTube 的算法每天要处理非常多的信号：你点了什么、看了多久、有没有按赞、有没有分享，甚至还会问你对视频满不满意。
+然后，它会作出推测：喜欢这个视频的人，多半也喜欢那个视频。于是，它就把那个视频推荐给你。
+这样很方便，因为你不用自己慢慢找。可是，它也有一个缺点。如果你只看一种东西，算法就会不停地给你同一种东西。慢慢地，你会以为全世界都跟你想的一样。有人把这种情况叫作“信息茧房”，就像蚕把自己包在茧里，看不到外面。
+想从茧里出来，其实不难。你可以主动搜索自己不熟悉的题目，也可以看看跟你意见不同的人怎么说。如果不想受以前的影响，你还可以清除观看记录。
+算法知道你昨天喜欢什么，却不知道你明天想成为什么样的人。这一点，要由你自己来决定。
+?“信息茧房”是什么意思？|电脑里的一个房间|只看到自己熟悉的内容|一种养蚕的方法|1
+!主动|zhǔ dòng|on one's own initiative|你可以主动搜索自己不熟悉的题目。
+&打开你的首页看看，算法认为你是一个什么样的人？
+>sc-ai,rb-loop
+#YouTube Blog: On YouTube's recommendation system|https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/
+#YouTube Help: How recommendations work|https://support.google.com/youtube/answer/16089387?hl=en-GB
+=算法|algorithm;信号|signal;信息茧房|information cocoon; filter bubble;蚕|silkworm;茧|cocoon;首页|home page;按赞|to click “like”;推测|to infer; guess;视频|video
+
+@yt-click|creators|1|为什么你会点开这个视频？|Why did you click on that video?
+“他打开门以后，我吓呆了！”
+看到这样的标题，你是不是很想点开看看？
+创作者知道，观众只用一两秒来决定看不看。所以，标题和封面非常重要。
+好的标题会让人产生好奇心。它告诉你一部分事情，却留下一个问题。你想知道答案，就会点进去。
+可是，有些人做得太过分了。标题写得很惊人，内容却完全没有关系。这种人叫作“标题党”。你点进去一次、两次，第三次就不会再相信他了。
+所以，写标题有一个简单的原则：可以吸引人，但不可以骗人。标题答应了什么，视频里就要有什么。
+下次写作文的时候，你也可以试试看：你的题目，会让老师想马上读下去吗？
+?“标题党”是指什么？|写标题很认真的人|用夸张的标题骗人点击的人|喜欢看书的人|1
+!好奇心|hào qí xīn|curiosity|好的标题会让人产生好奇心。
+&请给范蠡的故事取一个吸引人，但不骗人的标题。
+>yt-hook,hs-fanli
+#YouTube Help: Spam, deceptive practices and scams policies|https://support.google.com/youtube/answer/2801973?hl=en-GB
+=标题党|clickbaiter; clickbait;封面|cover image; thumbnail;标题|title; headline;过分|excessive; going too far;吓呆|to be stunned with fright;好奇心|curiosity;视频|video;范蠡|Fan Li, strategist and merchant
+
+@yt-hook|creators|2|前十秒怎样抓住观众？|How do you hook viewers in ten seconds?
+“大家好，欢迎来到我的频道，今天天气很好，我今天想跟大家说一说……”
+还没说到重点，观众已经走了一大半。
+网上的观众没有什么耐心。如果开头不好看，手指一动，你的视频就消失了。那么，怎样才能抓住他们呢？
+第一个方法，是从最紧张的地方开始。不要说“我昨天去爬山”，而要说“我站在山顶，突然发现，回去的路不见了”。观众会马上想：然后呢？
+第二个方法，是提出一个问题。“为什么球明明往外飞，最后却进了球门？”人的大脑不喜欢没有答案的问题，会忍不住等下去。
+第三个方法，是告诉观众他能得到什么。“看完这个视频，你就会写自己的第一行代码。”
+其实，这些方法一点儿也不新。两千年前的司马迁写项羽，也懂得把最紧张的时刻写得让人喘不过气来。说书人讲到最精彩的地方，常常会停下来说：“要知道后来怎样，请听下回分解！”
+写作文也是一样。与其写“今天是星期天，阳光很好”，不如直接从一声尖叫、一个电话或者一次争吵开始。
+故事的工具换了，可是人爱听故事的心，从来没有改变过。
+?根据文章，哪一个开头最能吸引人？|今天是星期天，天气很好|大家好，我今天想说一说爬山|电话响了，可是电话线早就断了|2
+!与其……不如……|yǔ qí … bù rú …|rather than … it is better to …|与其在家发呆，不如出去踢球。
+&用两三句话，为“弯弯的任意球”写一个精彩的开头。
+>hs-xiangyu,yt-edit
+#YouTube Help: Tips for key moments in audience retention|https://support.google.com/youtube/answer/9314415?hl=en-GB
+=频道|channel;说书人|(traditional) storyteller;请听下回分解|“listen to the next chapter to find out” (storyteller's closing line);司马迁|Sima Qian, historian of the Han dynasty;项羽|Xiang Yu, a warlord of Chu;代码|(computer) code;球门|goal (in football);喘不过气来|to be out of breath;一声尖叫|a scream;视频|video;任意球|free kick
+
+@yt-edit|creators|2|剪辑和音效有什么魔力？|What makes editing and sound so powerful?
+先来做一个小实验。请想象一个男人的脸，他没有什么表情。
+接着，画面变成一碗热汤。你会觉得：他饿了。
+如果画面变成一口棺材呢？你会觉得：他很伤心。
+可是，男人的脸从头到尾都是同一张，根本没有改变！改变的，是你心里的想法。
+这个有名的实验，是大约一百年前苏联导演库列绍夫做的。它告诉我们：把两个画面放在一起，就会产生新的意思。这就是剪辑的魔力。
+声音也一样厉害。同样是一个人走在走廊上，配上轻快的音乐，他好像要去约会；配上低沉的音乐，你就会担心门后面有什么东西。有时候，突然没有声音，反而最让人紧张。
+剪辑还可以控制速度。比赛的画面切换得很快，让人心跳加速；感人的画面停得久一点，让人有时间去感受。
+懂得这些以后，你不但会拍更好的视频，也会变成更聪明的观众。下次，当你觉得很感动或者很生气的时候，可以问一问自己：是事情本身让我这样想，还是音乐和剪辑让我这样想？
+?库列绍夫的实验说明了什么？|演员的表情最重要|画面的组合会产生新的意思|观众不喜欢喝汤|1
+!反而|fǎn ér|on the contrary; instead|突然没有声音，反而最让人紧张。
+&找一个你喜欢的视频，关掉声音再看一次，感觉有什么不同？
+>yt-ai,yt-copy
+#Wikipedia: Kuleshov effect|https://en.wikipedia.org/wiki/Kuleshov_effect
+=剪辑|(video) editing; to edit;音效|sound effects;库列绍夫|Lev Kuleshov, Soviet film director;棺材|coffin;苏联|the Soviet Union;魔力|magic power;一口棺材|a coffin;切换|to switch; to cut (between shots);低沉|low and deep;视频|video
+
+@yt-ai|creators|3|这个视频是真的还是 AI 做的？|Is this video real or made by AI?
+一只猫在厨房里煎蛋，动作比你妈妈还熟练。大家都笑了，因为一看就知道是 AI 做的。
+可是，如果视频里是一位有名的人，坐在办公室里，认真地说着一些惊人的话呢？你还看得出来吗？
+以前，人们常说“眼见为实”，意思是亲眼看到的才是真的。现在，这句话已经不够用了。AI 可以做出很真实的脸、声音和动作，有时候连专家也要花时间才能分辨。
+那么，我们该怎么办呢？
+有人会教你看细节：手指的数目对不对？影子的方向合理吗？文字有没有变形？这些方法有时候有用，可是 AI 进步得很快，今天的破绽，明天可能就不见了。所以，不要只靠眼睛，还要用脑子。
+第一，看来源。这个视频是谁放上去的？是有信用的新闻机构，还是一个昨天才开的账号？
+第二，找别的报道。如果真的发生了大事，一定不会只有一个人在说。离开这个视频，去别的地方查一查，往往比盯着画面看更有效。
+第三，看标签。YouTube 规定，如果创作者用 AI 做出看起来很真实的内容，就必须告诉观众。不过，不是每个人都会遵守规定，所以没有标签，不等于是真的。
+第四，注意自己的心情。假消息最喜欢让人生气、害怕或者兴奋，因为激动的人会马上转发，不会停下来想。
+这样说来，AI 是不是坏东西？也不是。它可以帮助人们做动画、翻译语言，让没有钱的年轻人也能实现创意。刀可以切菜，也可以伤人，问题在于用刀的人。
+诸葛亮“借箭”的故事骗了我们几百年，可是没有人因此受伤。今天的假视频，几分钟就可以传遍全世界。所以，在按下“分享”以前，请你先当一回侦探。
+?文章认为最有效的方法是什么？|一直盯着画面看|去别的地方查一查|相信没有标签的视频|1
+!眼见为实|yǎn jiàn wéi shí|seeing is believing|别人说的不一定对，眼见为实。
+&如果你发现朋友转发了假视频，你会怎样告诉他？
+>hs-arrows,sc-ai
+#YouTube Help: Disclosing use of GenAI content|https://support.google.com/youtube/answer/14328491?hl=en-GB
+#YouTube Help: ‘How this content was made’ disclosures|https://support.google.com/youtube/answer/15447836?hl=en-GB
+=眼见为实|seeing is believing;破绽|a giveaway; a flaw;来源|source;账号|account;标签|label;转发|to forward; to share;侦探|detective;创作者|(content) creator;诸葛亮|Zhuge Liang, strategist of Shu;借箭|to “borrow” arrows;煎蛋|to fry an egg;视频|video;传遍|to spread all over
+
+@yt-copy|creators|1|可以用别人的音乐和画面吗？|Can you use other people's music and clips?
+你花了三天拍了一个视频，还配上了最喜欢的歌。上传以后，却收到通知：这首歌有版权！
+什么是版权？简单来说，谁创作了作品，谁就有权决定别人能不能用。歌曲、照片、电影和文章，都受到版权的保护。
+有人会说：“我写了歌手的名字，应该没问题吧？”其实，写上名字是应该的，但这不等于得到了允许。
+法律也有例外。例如，为了评论或者学习，有时候可以合理地使用一小部分。不过，什么叫“合理”，要看具体的情况。
+最安全的做法有三种：用自己创作的音乐；用网站上允许大家免费使用的音乐；或者先问作者。
+想一想，如果有人拿了你的视频，说是他自己做的，你会有什么感觉？尊重别人的作品，也是在保护自己的作品。
+?写上歌手的名字，就可以用他的歌吗？|可以，这样就够了|不一定，还需要得到允许|可以，只要歌很短|1
+!允许|yǔn xǔ|to allow; permission|用别人的作品以前，要先得到允许。
+&你觉得“模仿”和“抄袭”有什么不同？
+>yt-edit,yt-money
+#IPOS: Can I use copyright-protected content in my own work?|https://ask.gov.sg/ipos/questions/clglxzrrv00f5l408in5a0ozr
+#Ministry of Law: Copyright Bill key changes|https://www.mlaw.gov.sg/files/news/press-releases/2021/03/ANNEX-Copyright-Factsheet.pdf
+=版权|copyright;例外|exception;抄袭|to plagiarise; to copy;模仿|to imitate;上传|to upload;视频|video

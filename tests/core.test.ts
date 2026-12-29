@@ -1,0 +1,59 @@
+import { describe, expect, it, beforeAll } from 'vitest'
+import { addDays, monday, weekNo } from '../src/lib/dates'
+import { grade, isDue, newCard } from '../src/lib/srs'
+import { average, weakest } from '../src/lib/stats'
+import { weekTasks } from '../src/data/tasks'
+import raw from '../src/data/articles.json'
+let S: typeof import('../src/lib/store'), A: typeof import('../src/lib/articles')
+beforeAll(async () => { (globalThis as any).addEventListener ??= () => {}; S = await import('../src/lib/store'); A = await import('../src/lib/articles') })
+
+describe('dates', () => {
+  it('weeks start on Monday, across a year end', () => {
+    expect(monday('2027-01-03')).toBe('2026-12-28'); expect(monday('2027-01-04')).toBe('2027-01-04')
+    expect(addDays('2026-12-31', 1)).toBe('2027-01-01'); expect(weekNo('2027-01-10')).toBe(1)
+  })
+  it('tasks follow a four-week cycle', () =>
+    expect([0, 1, 2, 3, 4].map(n => weekTasks('问', n).write.kind)).toEqual(['Response', 'Email', 'Composition', 'Video script', 'Response']))
+})
+describe('spaced repetition', () => {
+  const c = newCard({ w: '重力', p: 'zhòng lì', m: 'gravity' }, '2027-01-01')
+  it('spaces out right answers', () => {
+    const a = grade(c, 'good', '2027-01-01'), b = grade(a, 'good', a.due), d = grade(b, 'good', b.due)
+    expect([a.gap, b.gap, d.gap]).toEqual([1, 3, 7]); expect(isDue(a, '2027-01-01')).toBe(false); expect(isDue(a, '2027-01-02')).toBe(true)
+  })
+  it('brings a forgotten word back tomorrow', () => expect(grade({ ...c, gap: 40 }, 'again', '2027-01-01').due).toBe('2027-01-02'))
+})
+describe('scores', () => {
+  const s = (comp: any, score: number, date: string) => ({ id: comp + date, comp, score, max: 50, date, mistake: '', next: '' })
+  it('averages the last three and finds the two weakest', () => {
+    const scores = [s('oral', 0, '2027-01-01'), s('oral', 40, '2027-01-02'), s('oral', 40, '2027-01-03'), s('oral', 40, '2027-01-04'), s('writing', 20, '2027-01-01'), s('listening', 25, '2027-01-01')]
+    expect(average(scores, 'oral')).toBe(80); expect(weakest({ scores })).toEqual(['writing', 'listening']); expect(weakest({ scores: scores.slice(0, 5) })).toEqual([])
+  })
+})
+describe('saved data', () => {
+  it('refuses other files and drops damaged records', () => {
+    expect(S.clean({ hello: 1 })).toBeNull(); expect(S.clean(null)).toBeNull()
+    const x = S.clean({ ...S.empty(), scores: [{ id: 'a', max: 0 }, { id: 'b', comp: 'oral', date: '2027-01-01', score: 1, max: 2, mistake: '', next: '' }] })
+    expect(x!.scores.map(s => s.id)).toEqual(['b'])
+  })
+  it('merges two copies without losing or reviving records', () => {
+    const w = (id: string, upd: number, gap = 0) => ({ ...newCard({ w: id, p: '', m: '' }, '2027-01-01'), upd, gap })
+    const a = { ...S.empty(), savedAt: 2, words: [w('甲', 1), w('乙', 5, 3)], reads: { x: { date: 'd', chars: 1 } }, gone: ['w:丙:2027-01-01', 'q1'] }
+    const b = { ...S.empty(), savedAt: 1, words: [w('甲', 9, 7), w('丙', 1)], reads: { y: { date: 'd', chars: 1 } }, questions: [{ id: 'q1', text: '', date: '' }] }
+    const m = S.merge(a, b)
+    expect(m.words.map(i => i.id + i.gap).sort()).toEqual(['乙3', '甲7']); expect(Object.keys(m.reads).sort()).toEqual(['x', 'y']); expect(m.questions).toEqual([])
+    expect(S.merge(b, a).words.length).toBe(2)
+  })
+})
+describe('articles', () => {
+  it('has 30, each word with a meaning and marked pinyin', () => {
+    expect(raw.length).toBe(30)
+    for (const a of raw) for (const [w, p, m] of a.words as string[][]) { expect(m, `${a.id} ${w}`).toBeTruthy(); expect(p, w).not.toMatch(/\d/) }
+  })
+  it('suggests a related unread article next, and always finds one until all are read', () => {
+    const s = S.empty(); s.reads['rb-founder'] = { date: '2027-01-01', chars: 1 }
+    expect(A.suggest(s)!.id).toBe('rb-code')
+    for (let i = 0; i < 29; i++) { const n = A.suggest(s)!; expect(s.reads[n.id]).toBeUndefined(); s.reads[n.id] = { date: '2027-01-02', chars: 1 } }
+    expect(A.suggest(s)).toBeUndefined(); expect(A.surprise(s)).toBeTruthy()
+  })
+})

@@ -1,0 +1,114 @@
+@fb-curve|soccer|2|任意球为什么会转弯？|Why does a free kick curve?
+1997年，巴西队对法国队。巴西球员卡洛斯站在离球门大约三十五米的地方，准备踢任意球。
+他跑了很长一段路，用左脚狠狠一踢。球飞向人墙的右边，而且偏得很远，看起来一定不会进。可是，球在空中忽然向左转弯，擦过门柱，进了！法国队的守门员站在原地，动也没动。
+这是魔术吗？不，这是物理。
+卡洛斯踢的不是球的正中间，而是旁边，所以球一边向前飞，一边快速旋转。球旋转的时候，会带动身边的空气。一边的空气跑得快，另一边的空气跑得慢，两边的力量不一样大，球就被推向一边。科学家把这种现象叫作“马格努斯效应”。
+那为什么球一开始好像是直的，后来才突然转弯呢？法国科学家研究后发现，距离非常重要。球刚踢出去的时候速度很快，转弯不明显；飞了一段路以后，速度慢下来，转弯就越来越厉害。如果卡洛斯站得近一点，我们可能就看不到这么神奇的进球了。
+不只是足球，乒乓球、网球和棒球也会这样转弯。
+下次去踢球的时候，你可以试一试：踢球的旁边，让它转起来。不过，别忘了，卡洛斯能踢进这一球，靠的不只是物理，还有成千上万次的练习。
+?球为什么会在空中转弯？|因为风很大|因为球在旋转|因为守门员没有动|1
+!成千上万|chéng qiān shàng wàn|thousands upon thousands|他靠的是成千上万次的练习。
+&你见过最精彩的进球是哪一个？说一说当时的情形。
+>fb-cuju,rb-gravity
+#Physics World: The physics of football|https://physicsworld.com/a/the-physics-of-football/
+#ScienceDaily: Roberto Carlos's free kick explained|https://www.sciencedaily.com/releases/2010/09/100902073509.htm
+=任意球|free kick;人墙|(defensive) wall of players;门柱|goalpost;球门|goal (the frame);守门员|goalkeeper;旋转|to spin;卡洛斯|Roberto Carlos, Brazilian footballer;马格努斯效应|the Magnus effect;巴西队|the Brazil team;法国队|the France team;进球|goal; to score;巴西|Brazil;成千上万|thousands upon thousands
+
+@fb-cuju|soccer|1|古代中国人也踢足球吗？|Did people in ancient China play football too?
+足球是英国人发明的吗？现代足球的规则，确实是在英国定下来的。可是，两千多年前，中国人已经在踢球了！
+这种运动叫“蹴鞠”。“蹴”是用脚踢的意思，“鞠”是皮做的球。
+在汉代，军队用蹴鞠来训练士兵，让他们跑得更快，也更会合作。到了宋代，蹴鞠变得非常流行。人们把球充了气，让它更轻、更有弹性。那时候还有类似球会的组织呢！
+有一种玩法是这样的：场地中间有一个高高的球门，上面有一个洞。球员要把球踢进洞里，而且不能用手。
+国际足联也承认，蹴鞠是很早就有文字记载的踢球运动之一。
+不过，蹴鞠并没有直接变成现代足球。它们就像两个住在不同地方的人，都发现了同一件快乐的事：踢球。
+?汉代的军队为什么要踢蹴鞠？|为了训练士兵|为了赚钱|为了招待客人|0
+!流行|liú xíng|popular; in fashion|到了宋代，蹴鞠变得非常流行。
+~常有人说“足球起源于中国”。比较准确的说法是：蹴鞠是已知很早的踢球运动，但现代足球的规则是十九世纪在英国形成的。
+&如果让你为蹴鞠设计一条新规则，会是什么？
+>fb-curve,hs-terracotta
+#FIFA Museum: The origins of cuju in China|https://www.fifamuseum.com/en/explore/fifamuseumplus/blog/origins-cuju-in-china
+#HISTORY: Cuju, ancient China's soccer ancestor|https://www.history.com/articles/cuju-ancient-china-soccer-ancestor
+=蹴鞠|cuju, an ancient Chinese ball-kicking game;蹴|to kick;鞠|(ancient) leather ball;国际足联|FIFA;汉代|the Han dynasty (206 BC–AD 220);宋代|the Song dynasty (960–1279);球门|goal (the frame);弹性|bounce; elasticity;球会|football club;充了气|inflated;会合作|able to cooperate
+
+@sc-blackhole|science|2|掉进黑洞会怎样？|What would happen if you fell into a black hole?
+如果你坐着太空船，不小心掉进黑洞，会发生什么事？
+首先，黑洞并不是一个洞。它是一个非常重、却又非常小的天体。它的引力大得可怕，只要靠得太近，连光也逃不出来，所以我们看不见它。
+黑洞的四周有一条看不见的界线，叫作“事件视界”。一旦过了这条线，就再也回不来了。
+假设你的脚先掉下去。你的脚离黑洞比较近，受到的引力比头大得多。结果，你会被越拉越长，就像一条面条。科学家还真的给它取了一个好笑的名字，叫“意大利面化”。
+更奇怪的是时间。你的朋友在远处看着你，会觉得你掉得越来越慢，最后好像停在那条界线上，永远不动。可是对你来说，时间还是正常的，你很快就过了那条线。
+过了线以后，里面有什么？没有人知道。因为连光都出不来，也就没有任何消息可以传出来。
+我们的银河系中心就有一个巨大的黑洞，它的质量大约是太阳的四百万倍。不过，不用担心，它离我们非常远，地球不会掉进去。
+人类虽然还不能到黑洞去，却能用数学和望远镜去了解它。这不是很了不起吗？
+?为什么人会被拉成“面条”？|因为黑洞里很热|因为头和脚受到的引力不同|因为时间变慢了|1
+!一旦|yī dàn|once (something happens)|一旦过了这条线，就再也回不来了。
+&如果能问黑洞一个问题，你想问什么？
+>sc-float,sc-wow
+#NASA: Black hole visualization takes viewers beyond the brink|https://science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/
+#NASA: When something gets too close to a black hole|https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/
+=黑洞|black hole;引力|gravitational pull;事件视界|event horizon;意大利面化|spaghettification;天体|celestial body;银河系|the Milky Way;质量|mass;望远镜|telescope;界线|boundary line;太空船|spaceship
+
+@sc-float|science|1|宇航员为什么会飘起来？|Why do astronauts float?
+在国际空间站里，宇航员不用走路，只要轻轻一推，就能飘到另一边。是因为太空里没有重力吗？
+很多人都这样想，可是答案是：不对！
+空间站离地面大约四百公里。在那里，地球的重力还有地面的百分之九十左右。那么，宇航员为什么会飘呢？
+因为他们一直在“往下掉”！
+想象一下，你在一部电梯里，电梯突然往下掉。你和电梯掉得一样快，你的脚就碰不到地板，好像飘起来了。
+空间站也是这样。它一边往下掉，一边用非常快的速度向前飞。地球是圆的，所以它总是“掉”不到地上，只能绕着地球转。
+原来，飘在空中的宇航员，其实是在不停地往下掉。科学有时候就是这么奇妙！
+?宇航员飘起来的真正原因是什么？|太空没有重力|他们和空间站一起往下掉|他们的身体变轻了|1
+!原来|yuán lái|so it turns out that…|原来，宇航员其实是在不停地往下掉。
+&如果在太空住一天，你最想做什么？什么事会变得很麻烦？
+>sc-blackhole,rb-gravity
+#NASA: What is microgravity?|https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/
+=宇航员|astronaut;国际空间站|the International Space Station;空间站|space station;重力|gravity;百分之九十|ninety per cent;飘|to float;绕着地球转|to circle the Earth|rào zhe dì qiú zhuàn
+
+@sc-ai|science|2|AI 为什么会一本正经地胡说？|Why does AI talk nonsense with a straight face?
+你问 AI：“请介绍一本关于恐龙的书。”它马上回答，还写出了书名、作者和出版年份。可是你去图书馆一查，根本没有这本书！
+AI 是在骗你吗？不是。要骗人，先要知道什么是真的。
+会聊天的 AI，其实是在做一件听起来很简单的事：猜下一个词。比如，看到“今天天气很”，你会猜下一个词是“好”或者“热”。AI 读过大量的文字，所以猜得非常准。它一个词接一个词地猜下去，就写成了一篇文章。
+问题就在这里。AI 找的是“看起来最合适”的词，而不一定是“真实”的词。当它不知道答案的时候，往往不会说“我不知道”，而是继续猜，而且说得很有自信。人们把这种情况叫作“幻觉”。
+科学家正在努力减少这种错误，例如让 AI 先查资料再回答。不过，到现在为止，错误还没有完全消失。
+那么，我们还应该用 AI 吗？当然可以。你可以请它解释难懂的词语，或者帮你想点子。但是，重要的事实一定要自己再查一遍，作业也要自己动脑筋。
+把 AI 当成一个读过很多书，但有时会记错的朋友，你就知道该怎样跟它相处了。
+?AI 为什么会说出错误的内容？|它故意骗人|它猜的是看起来合适的词|它没有读过书|1
+!一本正经|yī běn zhèng jīng|in all seriousness; with a straight face|他一本正经地说自己见过外星人。
+&什么事可以请 AI 帮忙？什么事一定要自己做？
+>yt-ai,yt-algo
+#MIT Technology Review: Why does AI hallucinate?|https://www.technologyreview.com/2024/06/18/1093440/what-causes-ai-hallucinate-chatbots/
+#Language Models: A Guide for the Perplexed|https://arxiv.org/abs/2311.17301
+=一本正经|in all seriousness; with a straight face;胡说|to talk nonsense;幻觉|hallucination;恐龙|dinosaur;点子|idea;动脑筋|to use one's brains;到现在为止|up to now
+
+@sc-deep|science|1|海底最深的地方有什么？|What lives in the deepest ocean?
+世界上最高的山是珠穆朗玛峰。如果把它放进海底最深的地方，山顶还会在水面以下两千米！
+这个地方就是马里亚纳海沟，深度将近一万一千米。那里没有阳光，又黑又冷。水的压力非常大，好像有很多辆汽车压在你身上。
+这样的地方，会有生命吗？
+有！科学家在八千米左右的深海，拍到了一种白白软软的小鱼，叫狮子鱼。它没有鱼鳞，看起来很柔弱，却是住得最深的鱼类之一。
+在比较浅一点的深海，还有一种鮟鱇鱼。它的头上有一盏“小灯”，会发光。小鱼以为是食物，游过来一看，就被它一口吃掉了！
+人类对深海的了解还很少。也许，下一个发现新动物的人，就是你。
+?鮟鱇鱼的“小灯”有什么用？|照亮回家的路|吸引小鱼过来|吓跑敌人|1
+!将近|jiāng jìn|close to; nearly|海沟的深度将近一万一千米。
+&你比较想去太空，还是去深海？为什么？
+>sc-wow,hs-zhenghe
+#Newcastle University: The deepest fish in the ocean|https://www.ncl.ac.uk/press/articles/archive/2017/11/deepest-fish/
+#NOAA: How deep is the ocean?|https://oceanservice.noaa.gov/facts/oceandepth.html
+=珠穆朗玛峰|Mount Everest;马里亚纳海沟|the Mariana Trench;狮子鱼|snailfish;鮟鱇鱼|anglerfish;鱼鳞|fish scales;深海|deep sea;海沟|ocean trench;压力|pressure;柔弱|weak; delicate;一盏|a (lamp)
+
+@sc-wow|science|3|外星人真的打过电话来吗？|Did aliens ever call us?
+1977年8月的一个晚上，美国俄亥俄州的一台巨大的望远镜，像平时一样静静地听着天空。
+这台望远镜叫“大耳朵”。它不是用来看星星的，而是用来接收来自太空的无线电波。科学家希望，如果宇宙中有别的聪明生命，也许会用无线电跟我们打招呼。
+几天以后，天文学家杰里·埃曼坐下来检查电脑印出来的资料。纸上全是数字，大部分都是一、二、三，表示信号很弱。忽然，他看到了一串奇怪的符号：6EQUJ5。这表示有一个信号，比平常强了很多倍！
+他太惊讶了，拿起红笔把它圈起来，在旁边写了一个字：“Wow！”从此，这个信号就叫作“Wow！信号”。
+信号一共持续了七十二秒。它的频率很特别，靠近氢原子发出的频率。氢是宇宙中最多的元素，所以有科学家认为，如果外星人要打招呼，很可能会选择这个频率。
+可是，奇怪的事情来了。人们后来一次又一次地对着同一个方向听，却再也没有听到同样的信号。
+难道真的是外星人吗？科学家没有急着下结论。有人怀疑是地球上的信号，有人认为跟彗星有关。2024年，一个研究小组提出了新的看法：可能是太空中一团冷冷的氢气云，突然变亮了。不过，连他们自己也承认，这个说法还需要更多证据。
+所以，四十多年过去了，答案仍然是：我们不知道。
+有些人会觉得失望，可是对科学家来说，“不知道”是最让人兴奋的三个字。因为不知道，才会继续问，继续找。如果一有奇怪的事情，就说“一定是外星人”，那就等于停止了思考。
+今天晚上，如果你抬头看星星，不妨想一想：在某个地方，会不会也有一个人正看着我们，心里想着同样的问题？
+?作者对“不知道”有什么看法？|让人失望，应该放弃|让人兴奋，会推动人继续找答案|说明科学没有用|1
+!下结论|xià jié lùn|to draw a conclusion|证据还不够，别急着下结论。
+~“Wow！信号”是真实的记录。它来自哪里，到今天还没有定论。目前没有证据证明它是外星人发出的。
+&你相信宇宙中有别的生命吗？说出你的理由。
+>sc-blackhole,yt-ai
+#Scientific American: The Wow! signal mystery|https://www.scientificamerican.com/article/the-wow-signal-seti-mystery-might-at-last-be-solved/
+#Arecibo Wow! I (arXiv, 2024)|https://arxiv.org/abs/2408.08513
+=外星人|alien;俄亥俄州|Ohio, a US state;杰里·埃曼|Jerry Ehman, astronomer;无线电波|radio waves;无线电|radio;频率|frequency;氢原子|hydrogen atom;氢气云|cloud of hydrogen gas;氢|hydrogen;元素|element;彗星|comet;信号|signal;望远镜|telescope;不妨|might as well; why not;证据|evidence;天文学家|astronomer;下结论|to draw a conclusion;定论|final conclusion;大耳朵|Big Ear, a radio telescope

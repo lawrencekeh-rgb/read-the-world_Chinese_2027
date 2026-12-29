@@ -1,0 +1,138 @@
+@hs-terracotta|history|1|兵马俑是怎样被发现的？|How was the Terracotta Army found?
+1974年春天，中国西安附近很久没有下雨。几个农民决定挖一口井找水。
+他们挖着挖着，忽然挖到了一些奇怪的东西：陶做的手臂、身体，还有一个像真人一样大的头！
+农民们不知道，自己脚下藏着一支沉睡了两千多年的军队。
+这就是兵马俑。它们是为秦始皇做的。秦始皇是第一个统一中国的皇帝，他希望自己死后也有军队保护。
+专家估计，地下有大约八千个士兵。最神奇的是，他们的脸都不太一样：有的严肃，有的好像在微笑。他们身上原来还有鲜艳的颜色，可惜出土以后，很多颜色很快就掉了。
+直到今天，秦始皇的墓还没有打开。里面到底有什么？也许要等到科技更进步的那一天，我们才会知道答案。
+?农民为什么会挖到兵马俑？|他们在找宝物|他们在挖井找水|他们在盖房子|1
+!直到|zhí dào|until|直到今天，秦始皇的墓还没有打开。
+~兵马俑是真实的考古发现。不过，专家还没有把它们全部挖出来，“八千个”是一个估计的数字。
+&你觉得我们应该打开秦始皇的墓吗？为什么？
+>hs-xiangyu,sc-wow
+#National Geographic: Emperor Qin's tomb|https://www.nationalgeographic.com/history/article/emperor-qin
+#Smithsonian: Terra cotta soldiers on the march|https://www.smithsonianmag.com/history/terra-cotta-soldiers-on-the-march-30942673/
+=兵马俑|Terracotta Army; terracotta warriors;秦始皇|Qin Shi Huang, the First Emperor of China;一口井|a well;陶|pottery; clay;出土|to be unearthed;西安|Xi'an, a city in north-west China;墓|tomb
+
+@hs-xiangyu|history|2|破釜沉舟：没有退路的一战|Break the pots, sink the boats: a battle with no way back
+如果你带着士兵去打一场很难赢的仗，你会不会先想好逃跑的路？两千多年前，有一个年轻的将军却做了完全相反的事。
+他叫项羽。公元前207年，强大的秦军包围了巨鹿。其他国家派来的军队虽然到了，却都躲在一旁，不敢出战。
+项羽带着士兵过了河。一上岸，他就下了三道让人吃惊的命令：把船全部凿沉，把做饭的锅全部打破，把住的营房全部烧掉。每个人只能带三天的粮食。
+士兵们都明白了：没有船，就不能回去；没有锅，就不能久留。三天之内，不是胜利，就是死亡。
+于是，人人都拼命作战，一个人好像能打十个人。楚军的喊声震动天地，最后打败了秦军。那些躲在一旁观看的将军，这时才走出来，低着头，连看都不敢看项羽一眼。
+后来，人们就用“破釜沉舟”来形容下定决心，不给自己留退路。“釜”就是古代的锅，“舟”就是船。
+不过，勇敢并不代表永远会赢。几年以后，项羽不肯听别人的意见，最后输给了刘邦。看来，决心可以帮你赢一场仗，但要一直赢下去，还需要智慧。
+?项羽为什么要把船凿沉？|因为船已经坏了|为了让士兵没有退路|为了不让敌人用|1
+!破釜沉舟|pò fǔ chén zhōu|to burn one's bridges; to commit fully with no way back|离考试只剩一个月，他破釜沉舟，把手机交给了妈妈。
+~这件事记载在司马迁的《史记》里。司马迁写书的时候，离这场仗已经大约一百年了，所以有些细节可能加了一点文学的色彩。
+&如果你是项羽，你会把船凿沉吗？
+>hs-goujian,yt-hook
+#《史记·项羽本纪》 (Chinese Text Project)|https://ctext.org/shiji/xiang-yu-ben-ji
+=项羽|Xiang Yu (232–202 BC), a warlord of Chu;破釜沉舟|to burn one's bridges; to commit fully with no way back;巨鹿|Julu, an ancient city in north China;凿沉|to sink by boring holes;釜|(ancient) cooking pot;舟|boat;营房|barracks;楚军|the Chu army;秦军|the Qin army;刘邦|Liu Bang, founder of the Han dynasty;退路|a way to retreat;拼命|with all one's might;公元前|BC;司马迁|Sima Qian, historian;史记|Records of the Grand Historian
+
+@hs-goujian|history|2|卧薪尝胆：输了以后怎么赢回来？|How do you win after losing everything?
+两千五百年前，中国南方有两个国家，一个叫吴国，一个叫越国。它们是邻居，也是敌人。
+公元前494年，越王勾践打了一场大败仗，几乎失去了一切。为了保住国家，他只好向吴王低头，还到吴国去当仆人，受尽了羞辱。几年以后，吴王觉得他已经没有威胁了，就让他回国。
+回到越国以后，勾践没有过舒服的日子。传说他晚上睡在柴草上，屋子里还挂着一个苦胆。每次吃饭以前，他都要先尝一尝苦味，问自己：“你忘记过去的耻辱了吗？”
+不过，勾践并不是只会吃苦。他亲自下田工作，关心百姓，请有本事的人来帮忙，其中最有名的就是范蠡和文种。他也很有耐心，不急着报仇，而是等待合适的机会。
+就这样，过了大约二十年，越国终于强大起来。公元前473年，勾践打败了吴国。
+后来，人们用“卧薪尝胆”来形容一个人刻苦努力，决心从失败中站起来。
+失败并不可怕。真正重要的是，失败以后，你怎样用接下来的时间。勾践用了二十年。那么，你愿意为一个目标努力多久呢？
+可是，故事还没有结束。胜利以后，他最聪明的大臣却悄悄地离开了。为什么？请看下一篇：范蠡。
+?勾践为什么能打败吴国？|他运气特别好|他长期努力，又耐心等待机会|吴国自己搬走了|1
+!卧薪尝胆|wò xīn cháng dǎn|to endure hardship while working towards a comeback|输了比赛以后，球队卧薪尝胆，第二年终于夺回冠军。
+~《史记》里写了勾践“尝胆”，但没有写他睡在柴草上。“卧薪”的部分很可能是后来的人加上去的。
+&你失败过吗？后来是怎样重新开始的？
+>hs-fanli,rb-earn
+#《史记·越王勾践世家》 (Wikisource)|https://zh.wikisource.org/wiki/史記/卷041
+=卧薪尝胆|to endure hardship while working towards a comeback;勾践|Goujian, king of Yue;吴国|the state of Wu;越国|the state of Yue;吴王|the king of Wu;越王|the king of Yue;范蠡|Fan Li, adviser to Goujian;文种|Wen Zhong, adviser to Goujian;苦胆|gall bladder (very bitter);柴草|firewood and straw;羞辱|humiliation;耻辱|shame; disgrace;报仇|to take revenge;公元前|BC;史记|Records of the Grand Historian;尝胆|to taste gall;卧薪|to sleep on firewood
+
+@hs-fanli|history|3|范蠡：打了胜仗，为什么要离开？|Fan Li won the war, so why did he walk away?
+越王勾践打败吴国以后，整个国家都在庆祝。功劳最大的人之一，就是大臣范蠡。他帮助勾践二十多年，现在终于可以享受荣华富贵了。
+可是，范蠡却做了一个让大家想不到的决定：他要走。
+临走以后，他写了一封信给好朋友文种。信里说：“飞鸟尽，良弓藏；狡兔死，走狗烹。”意思是，鸟都打完了，好弓就会被收起来；兔子都死了，猎狗就会被煮来吃。他还说，越王这个人可以一起吃苦，却不可以一起享乐，劝文种也赶快离开。
+文种看了信，没有完全相信，只是说自己生病了，不再上朝。结果，有人说他想造反，勾践就送给他一把剑，要他自杀。文种后悔也来不及了。
+范蠡离开以后，并没有闲着。他改了名字，带着家人来到海边，努力耕种和做生意，很快就变得非常富有。后来他搬到一个叫“陶”的地方，因为那里交通方便，是做买卖的好地点。人们称他为“陶朱公”。
+他做生意的方法很特别。东西便宜、没有人要的时候，他就买进来；等到东西少了、价格高了，他就卖出去，而且不贪心，只赚合理的利润。据说在十九年里，他三次赚到了大钱，又把钱分给穷朋友和亲戚。
+今天，很多人把他看作中国商人的榜样。可是，他最厉害的地方，也许不是赚钱，而是懂得在什么时候停下来。
+会前进的人很多，懂得在最成功的时候放手的人却很少。文种和范蠡一样聪明，一样有功劳，但是一个看清了人心，一个没有。他们的结局，也就完全不同了。
+?“飞鸟尽，良弓藏”在信里是用来说明什么？|打猎要用好的弓|没有利用价值的人会被抛弃|应该保护鸟类|1
+!鸟尽弓藏|niǎo jìn gōng cáng|to cast people aside once they are no longer useful|公司一成功就赶走老员工，真是鸟尽弓藏。
+~范蠡离开越国和文种的死，《史记》里都有记载。很多人说范蠡是带着美女西施一起走的，可是《史记》并没有这样写，那是后来的传说。
+&如果你是文种，收到这封信以后，你会走还是会留？
+>rb-robux,hs-arrows
+#《史记·越王勾践世家》 (Wikisource)|https://zh.wikisource.org/wiki/史記/卷041
+#《史记·货殖列传》 (Wikisource)|https://zh.wikisource.org/wiki/史記/卷129
+=范蠡|Fan Li, strategist and merchant;称他为|to call him|chēng tā wéi;文种|Wen Zhong, adviser to Goujian;勾践|Goujian, king of Yue;越王|the king of Yue;吴国|the state of Wu;越国|the state of Yue;陶朱公|Lord Zhu of Tao, Fan Li's name as a merchant;荣华富贵|wealth and high position;良弓|a good bow;狡兔|a cunning hare;走狗|hunting dog;烹|to cook; to boil;上朝|to attend the royal court;造反|to rebel;利润|profit;西施|Xi Shi, a famous beauty;功劳|credit; contribution;史记|Records of the Grand Historian;飞鸟|birds;陶|Tao, an ancient trading town
+
+@hs-arrows|history|3|诸葛亮真的“草船借箭”吗？|Did Zhuge Liang really “borrow” the arrows?
+三国时代，有一个很有名的故事。
+周瑜嫉妒诸葛亮的才能，就给他出了一道难题：十天之内造出十万支箭。诸葛亮笑着说：“不用十天，三天就够了。”
+第一天，他没有动静。第二天，他还是没有动静。到了第三天半夜，他请朋友鲁肃一起上船。二十只船上，两边都放满了草人。
+那天晚上，江上起了大雾，对面的人什么都看不清。诸葛亮叫船靠近曹操的军营，又叫士兵大声打鼓喊叫。曹操怕有埋伏，不敢出来，只叫弓箭手向江中射箭。箭像下雨一样，全都插在草人身上。
+船的一边插满了，诸葛亮就叫船掉过头来，再受另一边的箭。天快亮的时候，他带着十多万支箭回去了，还叫士兵一起大喊：“谢谢丞相的箭！”
+这个故事真精彩，可惜，它不是历史。它出自小说《三国演义》，是作者写出来的。
+不过，它也不是完全没有根据。古书《魏略》里记载，公元213年，东吴的领袖孙权坐着大船去观察曹操的军队。曹操叫人放箭，箭都插在船的一边，船变得越来越重，快要翻了。孙权很冷静，叫人把船掉过头来，让另一边也受箭。两边一样重，船就平稳了，他也安全地回去了。
+你发现了吗？真实的主角是孙权，时间也不是赤壁之战。而且孙权并不是去“借箭”，而是在危险中想办法保命。
+小说家把这件事改了一改，放在诸葛亮身上，就变成了一个聪明人用计的好故事。所以，我们读历史小说的时候，可以好好享受，但也要记得问一句：这是真的吗？
+分得清历史和故事，并不会让故事变得不好看。相反，你会看到两种智慧：一种是古人的，一种是作家的。
+?根据《魏略》，孙权为什么把船掉过头来？|想得到更多的箭|不让船翻倒|想快点逃跑|1
+!根据|gēn jù|basis; according to|这个故事不是完全没有根据的。
+~“草船借箭”是小说情节。孙权的故事来自《魏略》，这本书已经失传，我们今天看到的，是后人在《三国志》的注释里引用的部分。
+&电影和小说可以改变历史吗？你觉得应该有什么限制？
+>yt-ai,hs-fanli
+#中国新闻网：“草船借箭”不是诸葛亮干的|https://www.chinanews.com.cn/cul/2022/11-21/9898682.shtml
+#《三国志·吴主传》裴松之注 (Wikisource)|https://zh.wikisource.org/wiki/三國志/卷47
+=诸葛亮|Zhuge Liang (181–234), strategist of Shu;周瑜|Zhou Yu, general of Wu;鲁肃|Lu Su, adviser of Wu;曹操|Cao Cao, warlord of Wei;孙权|Sun Quan, ruler of Wu;三国演义|Romance of the Three Kingdoms (novel);魏略|Weilüe, a lost history of Wei;三国志|Records of the Three Kingdoms (history);赤壁之战|the Battle of Red Cliffs (208);草船借箭|borrowing arrows with straw boats;丞相|chancellor;草人|straw figures;埋伏|ambush;东吴|the state of Wu;三国|the Three Kingdoms (220–280);掉过头来|to turn around;失传|to be lost over time;注释|notes; annotation
+
+@hs-zhenghe|history|2|郑和的船队去了哪里？|Where did Zheng He's fleet go?
+哥伦布横渡大西洋的时候，只有三只船，不到一百人。可是，早在八十多年以前，中国就有一支大得惊人的船队出海了。
+带领船队的人叫郑和。1405年，他第一次出海，带了两万七千多人。船上除了水手和士兵，还有医生、厨师和翻译，就像一座会移动的城市。
+从1405年到1433年，郑和一共出海七次。他到过东南亚、印度和阿拉伯一带，最远到了非洲的东海岸。他的船队曾经多次停在马六甲，那里离新加坡很近。
+郑和带去了中国的丝绸和瓷器，也带回了香料、宝石和各国的使者。最让人兴奋的，是有人送给中国皇帝一只长颈鹿。当时的中国人从来没有见过这种动物，还以为它就是传说中的“麒麟”呢！
+可是，郑和死后，这样的大航行就停止了。出海要花很多钱，朝廷里也有不少人反对。再过几十年，欧洲人的船来到了亚洲，世界也就慢慢改变了。
+如果当时中国继续航海，今天的世界会不会不一样？没有人知道答案，但这正是历史有趣的地方。
+?中国人为什么觉得长颈鹿很特别？|因为它会说话|因为他们以为它是麒麟|因为它很便宜|1
+!从来没有|cóng lái méi yǒu|have never|当时的中国人从来没有见过长颈鹿。
+~郑和七次出海是真的。不过，他的“宝船”到底有多大，专家到今天还在争论，因为书上写的尺寸大得让人难以相信。
+&如果你可以跟郑和一起出海，你想做船上的什么工作？
+>hs-moon,sc-deep
+#World History Encyclopedia: The Seven Voyages of Zheng He|https://www.worldhistory.org/article/1334/the-seven-voyages-of-zheng-he
+#National Geographic: China's greatest naval explorer|https://www.nationalgeographic.com/history/history-magazine/article/china-zheng-he-naval-explorer-sailed-treasure-fleet-east-africa
+=郑和|Zheng He (1371–1433), Ming admiral;哥伦布|Christopher Columbus;麒麟|qilin, a mythical Chinese animal;马六甲|Malacca;瓷器|porcelain;香料|spices;使者|envoy;宝船|treasure ship;朝廷|the imperial court;阿拉伯|Arabia;长颈鹿|giraffe;船队|fleet
+
+@hs-sg1942|history|3|新加坡为什么在1942年沦陷？|Why did Singapore fall in 1942?
+1942年2月15日，是华人农历新年的第一天。这一天本来应该很热闹，可是新加坡的街道上没有舞狮，只有炮声和浓烟。傍晚，英军向日军投降了。
+在这之前，很多人相信新加坡不可能失守。英国人花了很多钱建造海军基地，还把新加坡叫作“坚不可摧的堡垒”。那么，它为什么只守了一个星期左右，就沦陷了呢？
+第一个原因是错误的判断。英军以为敌人很难穿过马来亚的森林。没想到，日军从1941年12月登陆以后，骑着脚踏车和开着坦克，一路南下，前进得非常快。
+第二个原因是天空。日军的战斗机又多又先进，英军的飞机却不够。两艘重要的英国战舰没有飞机保护，很快就被炸沉了。
+第三个原因是水。到了最后几天，岛上的水管被炸坏，城里挤满了难民，食水只够用很短的时间。英军将领担心，再打下去，会有更多平民死去。
+其实，当时日军的人数比英军少，弹药也快用完了。日军将领山下奉文后来承认，他很怕打长时间的巷战，所以故意表现得很强硬，要对方马上投降。
+投降以后，新加坡被改名为“昭南岛”，开始了三年多的黑暗日子。食物不够，许多人被抓走，再也没有回家。
+今天，每年的2月15日是新加坡的“全面防卫日”。学校会让学生体验没有电、食物简单的生活。这不是为了记住仇恨，而是为了提醒大家：自己的家园，要靠自己来保护。
+如果你家里还有年纪很大的长辈，不妨问问他们，从父母那里听过哪些战争的故事。历史不只在书本里，也在你的家里。
+?下面哪一个不是文章提到的原因？|英军的飞机不够|食水快用完了|新加坡下了大雪|2
+!坚不可摧|jiān bù kě cuī|indestructible; impregnable|他们的友谊坚不可摧。
+~有人说，新加坡的大炮只能对着海，不能转向陆地。其实有些大炮是可以转过来的，只是大部分炮弹是用来打船的，对付陆军效果不好。
+&为什么一个小国家也需要保护自己？普通学生可以做什么？
+>hs-xiangyu,hs-moon
+#NLB: British surrender of Singapore|https://eresources.nlb.gov.sg/infopedia/articles/SIP_2013-07-19_113523.html
+#Imperial War Museums: Why did Singapore fall?|https://www.iwm.org.uk/history/second-world-war/war-against-japan/why-did-singapore-fall
+=沦陷|to fall to the enemy;日军|the Japanese army;英军|the British army;投降|to surrender;坚不可摧|indestructible; impregnable;堡垒|fortress;马来亚|Malaya;山下奉文|Yamashita Tomoyuki, Japanese general;昭南岛|Syonan-to, Singapore's name under Japanese rule;全面防卫日|Total Defence Day;巷战|street fighting;弹药|ammunition;难民|refugees;平民|civilians;舞狮|lion dance;战舰|warship;失守|to be lost (to the enemy);食水|drinking water;将领|military commander;不妨|might as well; why not;炸沉|to bomb and sink;炮弹|shells
+
+@hs-moon|history|2|人类为什么抢着登上月球？|Why did countries race to the Moon?
+1969年7月，一个人慢慢走下梯子，在月球上踩下了第一个脚印。他说：“这是我个人的一小步，却是人类的一大步。”他就是美国宇航员阿姆斯特朗。
+可是，美国人为什么要花那么多钱，冒那么大的危险去月球呢？只是为了科学吗？
+不完全是。第二次世界大战以后，美国和苏联成了对手。两国没有直接打仗，却在各个方面比赛，这就是“冷战”。
+在太空的比赛中，苏联一开始跑在前面。1957年，苏联发射了世界上第一颗人造卫星。1961年，苏联人加加林又成为第一个进入太空的人。美国人非常着急，因为能把人送上太空的火箭，也能用来发射武器。
+于是，美国总统肯尼迪在1961年宣布：十年之内，要把人送上月球，并让他平安回来。当时，美国人只有很短的太空飞行经验，很多人觉得这是不可能的事。
+经过八年的努力和多次失败，还有三位宇航员在火灾中牺牲，美国终于做到了。
+这场比赛是因为竞争而开始的，但它留下的不只是输赢。它让人类第一次从远处看到自己的家——一颗又小又美丽的蓝色星球。
+?美国人为什么对苏联的太空成就感到着急？|他们也想看月亮|火箭也可以用来发射武器|苏联不让他们去|1
+!竞争|jìng zhēng|competition; to compete|这场比赛是因为竞争而开始的。
+~有人说登月是假的。但是，宇航员带回了三百多公斤的月球石头，许多国家的科学家都研究过，登月是真实的历史。
+&竞争对人类是好事还是坏事？请举一个例子。
+>sc-float,hs-zhenghe
+#National Park Service: JFK and the moonshot|https://www.nps.gov/articles/000/jfk-and-the-moonshot.htm
+#Smithsonian Air and Space Museum: The Space Race|https://airandspace.si.edu/amp-stories/space-race/index.html
+=阿姆斯特朗|Neil Armstrong, first person on the Moon;加加林|Yuri Gagarin, first person in space;肯尼迪|John F. Kennedy, US president;苏联|the Soviet Union;冷战|the Cold War;人造卫星|(artificial) satellite;宇航员|astronaut;牺牲|to sacrifice one's life;登月|to land on the Moon
