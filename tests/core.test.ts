@@ -2,7 +2,7 @@ import { describe, expect, it, beforeAll } from 'vitest'
 import { addDays, monday, weekNo } from '../src/lib/dates'
 import { grade, isDue, newCard } from '../src/lib/srs'
 import { average, weakest } from '../src/lib/stats'
-import { weekTasks } from '../src/data/tasks'
+import { speakTask } from '../src/data/tasks'
 import raw from '../src/data/articles.json'
 let S: typeof import('../src/lib/store'), A: typeof import('../src/lib/articles')
 beforeAll(async () => { (globalThis as any).addEventListener ??= () => {}; S = await import('../src/lib/store'); A = await import('../src/lib/articles') })
@@ -12,8 +12,8 @@ describe('dates', () => {
     expect(monday('2027-01-03')).toBe('2026-12-28'); expect(monday('2027-01-04')).toBe('2027-01-04')
     expect(addDays('2026-12-31', 1)).toBe('2027-01-01'); expect(weekNo('2027-01-10')).toBe(1)
   })
-  it('tasks follow a four-week cycle', () =>
-    expect([0, 1, 2, 3, 4].map(n => weekTasks('问', n).write.kind)).toEqual(['Response', 'Email', 'Composition', 'Video script', 'Response']))
+  it('the video project comes every fourth week', () =>
+    expect([0, 1, 2, 3, 4, 7].map(n => speakTask(n).zh.startsWith('我是创作者'))).toEqual([false, false, false, true, false, true]))
 })
 describe('spaced repetition', () => {
   const c = newCard({ w: '重力', p: 'zhòng lì', m: 'gravity' }, '2027-01-01')

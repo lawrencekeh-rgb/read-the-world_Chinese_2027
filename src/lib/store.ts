@@ -2,7 +2,7 @@ import { useSyncExternalStore } from 'react'
 import type { Card } from './srs'
 import { iso, monday } from './dates'
 
-export type Kind = 'read' | 'words' | 'write' | 'speak' | 'listen'
+export type Kind = 'read' | 'words' | 'speak' | 'listen'
 export type Comp = 'writing' | 'reading' | 'oral' | 'listening'
 export interface Session { id: string; week: string; kind: Kind; date: string }
 export interface Score { id: string; date: string; comp: Comp; score: number; max: number; mistake: string; next: string }
@@ -18,7 +18,7 @@ export interface State {
 export const COMPS: { id: Comp; en: string; zh: string }[] = [
   { id: 'writing', en: 'Writing', zh: '写作' }, { id: 'reading', en: 'Language use and reading', zh: '语文应用与阅读' },
   { id: 'oral', en: 'Oral', zh: '口试' }, { id: 'listening', en: 'Listening', zh: '听力' }]
-export const PLAN: Record<Kind, number> = { read: 5, words: 4, write: 1, speak: 1, listen: 1 }
+export const PLAN: Record<Kind, number> = { read: 5, words: 4, speak: 1, listen: 1 }
 
 export const empty = (): State => ({
   v: 1, savedAt: 0, settings: { pinyin: false, size: 21 }, reads: {}, words: [], sessions: [], scores: [], mine: [], questions: [],

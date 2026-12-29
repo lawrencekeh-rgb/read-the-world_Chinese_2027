@@ -2,7 +2,7 @@
 
 A Chinese reading app for secondary school students. No login; data stays on the device.
 
-- **Today**: next article, the week's sessions, writing and speaking tasks
+- **Today**: next article, the week's sessions, a speaking task
 - **Read**: 30 graded articles (Roblox, history, creators, soccer, science), pasted articles, saved questions
 - **Words**: flashcards with spaced repetition
 - **Progress**: topics explored, exam scores, two weakest components, backup
