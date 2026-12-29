@@ -5,6 +5,7 @@ import { isDue } from '../lib/srs'
 import { PLAN, count, set, tick, untick, useStore, type Kind } from '../lib/store'
 import { speakTask } from '../data/tasks'
 import { Island } from '../Island'
+import { charsRead, isNew, rank, run } from '../lib/journey'
 import { go } from '../App'
 
 const ROWS: [Kind, string, string, string][] = [
@@ -14,6 +15,8 @@ const ROWS: [Kind, string, string, string][] = [
 export function Today() {
   const s = useStore(), next = suggest(s), due = s.words.filter(w => isDue(w)).length, wk = monday()
   const t = speakTask()
+  const r = rank(charsRead(s)), fresh = ARTICLES.filter(a => isNew(s, a.id, iso())), streak = run(s)
+  const ticked = ROWS.reduce((n, [k]) => n + Math.min(PLAN[k], count(s, k)), 0), all = ROWS.reduce((n, [k]) => n + PLAN[k], 0)
   const [name, setName] = useState('')
   const call = (n: string) => set(d => ({ settings: { ...d.settings, name: n.trim() } }))
   const [open, setOpen] = useState(false)
@@ -35,6 +38,7 @@ export function Today() {
           <p className="fine">{LEVELS[next.level]}, {next.chars} characters</p>
         </> : <><h2>You’ve lit the whole island</h2><p>All {ARTICLES.length} articles are read. Add your own from the Read tab.</p>
           <div className="row"><a className="btn sun" href="#read">Add an article</a></div></>}
+        <a className="rank" href="#progress"><b><span lang="zh-Hans">{r.now.zh}</span> {r.now.en}</b><span>{r.next ? `${r.left.toLocaleString('en-SG')} characters to ${r.next.en}` : 'Top rank reached'}</span><i><i style={{ width: r.part * 100 + '%' }} /></i></a>
       </div>
       <Island s={s} />
     </header>
@@ -44,6 +48,8 @@ export function Today() {
         <div className="inline"><input id="name" autoComplete="off" maxLength={30} value={name} onChange={e => setName(e.target.value)} />
           <button className="btn">Save name</button><button type="button" className="btn line" onClick={() => call('')}>Skip</button></div>
         <p className="fine">Your name is saved with your own data and isn’t shown to anyone else who opens this link.</p></form>}
+      {fresh.length > 0 && <div className="fresh"><h2>{fresh.length === 1 ? 'A new article has landed' : `${fresh.length} new articles have landed`}</h2>
+        <ul>{fresh.slice(0, 3).map(a => <li key={a.id}><a lang="zh-Hans" href={'#a-' + a.id}>{a.title}</a></li>)}</ul></div>}
       <h2>This week <small>{short(wk)} to {short(addDays(wk, 6))}</small></h2>
       <ul className="week">{ROWS.map(([k, zh, en, mins]) => {
         const n = count(s, k), goal = PLAN[k]
@@ -61,8 +67,9 @@ export function Today() {
           </div>}
         </li>
       })}</ul>
+      <p className="pep">{ticked >= all ? 'Full week. Every session done, and the rest is up to you.' : ticked === 0 ? 'Start with one 15-minute read. That’s all today needs.' : `${ticked} of ${all} sessions done.`}{streak > 1 && ` You’re on a ${streak}-week run.`}</p>
       <p className="fine">Tap a square to tick it, and tap again to undo. Every Monday starts fresh, so missed sessions don’t pile up.</p>
-      {stale && <p className="note">It’s time for a backup. <a href="#progress">Export one from Progress</a>, so your words and scores are safe if this phone is lost.</p>}
+      {stale && <p className="note">It’s time for a backup. <a href="#settings">Export one from Settings</a>, so your words and scores are safe if this phone is lost.</p>}
     </section>
   </>
 }

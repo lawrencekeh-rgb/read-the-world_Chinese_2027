@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { STRANDS, byId, textOf } from '../lib/articles'
 import { iso } from '../lib/dates'
+import { charsRead, earned, rank } from '../lib/journey'
+import { Win } from '../Win'
 import { split } from '../lib/dict'
 import { newCard } from '../lib/srs'
 import { canSpeak, speak, stop } from '../lib/speak'
@@ -14,6 +16,7 @@ export function Reader({ id, mode }: { id: string; mode: 'a' | 'listen' | 'mine'
   const [split_, setSplit] = useState<Body | null>(null), [failed, setFailed] = useState(false)
   const [pick, setPick] = useState<{ w: Word; ex: string } | null>(null)
   const [hidden, setHidden] = useState(mode === 'listen'), [playing, setPlaying] = useState(false), [slow, setSlow] = useState(false)
+  const [win, setWin] = useState<{ badges: string[]; up: boolean } | null>(null)
   const [answer, setAnswer] = useState<number | null>(null)
   const back = useRef<HTMLElement | null>(null)
   const text = mine?.text
@@ -41,8 +44,12 @@ export function Reader({ id, mode }: { id: string; mode: 'a' | 'listen' | 'mine'
     return whole.slice(from, to + 1).replace(/^[”」’]+/, '').trim()
   }
   const finish = () => {
-    set(d => ({ reads: { ...d.reads, [id]: d.reads[id] ?? { date: iso(), chars } } }))
+    const before = rank(charsRead(get())).now
+    set(d => ({ reads: { ...d.reads, [id]: d.reads[id] ?? { date: iso(), chars, title, ...(a ? {} : { own: true }) } } }))
     tick('read')
+    const badges = earned(get()), after = rank(charsRead(get())).now
+    if (badges.length) set(d => ({ badges: { ...d.badges, ...Object.fromEntries(badges.map(b => [b, iso()])) } }))
+    setWin({ badges, up: after !== before })
   }
   const play = async () => { if (playing) { stop(); setPlaying(false); return } setPlaying(true); await speak([title, ...lines], slow ? 0.65 : 0.88); setPlaying(false) }
   const choose = (i: number) => {
@@ -90,7 +97,7 @@ export function Reader({ id, mode }: { id: string; mode: 'a' | 'listen' | 'mine'
         {a.fact && <section><h2><span lang="zh-Hans">真的吗？</span> Is it true?</h2><p className="zh" lang="zh-Hans">{a.fact}</p></section>}
         <section><h2><span lang="zh-Hans">说说看</span> Talk about it</h2><p className="zh" lang="zh-Hans">{a.discuss}</p></section>
       </>}
-      {(a ? !hidden : !!body) && (done ? <p className="lit">{a ? 'This block is lit on your island.' : 'Finished.'}</p> : <button className="btn sun big" onClick={finish}>Finish reading</button>)}
+      {(a ? !hidden : !!body) && (win ? <Win id={id} chars={chars} {...win} /> : done ? <p className="lit">{a ? 'You’ve read this one. Its block is lit on your island.' : 'You’ve read this one.'}</p> : <button className="btn sun big" onClick={finish}>Finish reading</button>)}
       {a && !hidden && <>
         <section><h2><span lang="zh-Hans">想知道更多？</span> Read next</h2><ul className="shelf">{a.related.map(r => byId(r)!).map(r => <li key={r.id} className={r.strand + (s.reads[r.id] ? ' read' : '')}>
           <a href={'#a-' + r.id}><i lang="zh-Hans" aria-hidden="true">{STRANDS[r.strand].mark}</i><b lang="zh-Hans">{r.title}</b><span>{r.en}</span><small>{STRANDS[r.strand].en}</small></a></li>)}</ul></section>

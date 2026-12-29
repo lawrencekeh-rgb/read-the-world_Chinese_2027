@@ -1,7 +1,5 @@
 import { useEffect, useState } from 'react'
-import { ARTICLES, STRANDS, type Strand } from '../lib/articles'
 import { iso, short } from '../lib/dates'
-import { KNOWN_GAP } from '../lib/srs'
 import { COMPS, clean, get, merge, remove, set, uid, useStatus, useStore, type Comp, type Score } from '../lib/store'
 import { average, byComp, pct, weakest } from '../lib/stats'
 
@@ -17,12 +15,10 @@ function Trend({ l }: { l: Score[] }) {
     <small>{short(s.date)}: {s.score} of {s.max} ({Math.round(pct(s))}%)</small></>
 }
 
-export function Progress() {
-  const s = useStore(), { cloud } = useStatus(), low = weakest(s)
-  const lit = ARTICLES.filter(a => s.reads[a.id]).length, chars = Object.values(s.reads).reduce((t, r) => t + r.chars, 0)
+export function Scores() {
+  const s = useStore(), low = weakest(s)
   const [f, setF] = useState({ date: iso(), comp: 'writing' as Comp, score: '', max: '', mistake: '', next: '' })
-  const [err, setErr] = useState(''), [msg, setMsg] = useState(''), [text, setText] = useState(''), [saver, setSaver] = useState<any>(null), [paste, setPaste] = useState('')
-  useEffect(() => { (window as any).claude?.use?.('downloads').then(setSaver, () => {}) }, [])
+  const [err, setErr] = useState('')
   const up = (k: string) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value })
   const add = (e: React.FormEvent) => {
     e.preventDefault(); const score = +f.score, max = +f.max
@@ -30,32 +26,10 @@ export function Progress() {
     set(d => ({ scores: [...d.scores, { id: uid(), date: f.date, comp: f.comp, score, max, mistake: f.mistake.trim(), next: f.next.trim() }] }))
     setErr(''); setF({ ...f, score: '', mistake: '', next: '' })
   }
-  const inClaude = !!(window as any).claude
-  const exportAll = async () => {
-    const data = JSON.stringify({ ...get(), backupAt: iso() }, null, 1), filename = `read-the-world-${iso()}.json`
-    const ok = () => { set(() => ({ backupAt: iso() })); setMsg('Backup exported.') }
-    if (saver) { try { await saver.save({ filename, data }); ok(); return } catch { /* show the text instead */ } }
-    else if (!inClaude) {
-      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' })); a.download = filename; a.click()
-      setTimeout(() => URL.revokeObjectURL(a.href), 5000); ok(); return
-    }
-    setText(data); setMsg('Copy this text and keep it somewhere safe, such as an email to yourself.')
-  }
-  const importText = (t: string) => {
-    let o = null; try { o = clean(JSON.parse(t)) } catch { /* not ours */ }
-    if (!o) { setMsg('That isn’t a backup from this app. Nothing was changed.'); return }
-    const m = merge(get(), o); set(() => m); setPaste(''); setMsg('Backup imported. Its records were added to what was already here.')
-  }
   const total = Object.values(s.weights).reduce((a, b) => a + b, 0)
   return <section className="page">
-    <h1 className="disp" lang="zh-Hans">进步</h1>
-    <dl className="facts"><div><dt>Articles read</dt><dd>{Object.keys(s.reads).length}</dd></div><div><dt>Characters read</dt><dd>{chars.toLocaleString('en-SG')}</dd></div>
-      <div><dt>Words saved</dt><dd>{s.words.length}</dd></div><div><dt>Words known</dt><dd>{s.words.filter(w => w.gap >= KNOWN_GAP).length}</dd></div></dl>
-    <h2>Topics explored <small>{lit} of {ARTICLES.length}</small></h2>
-    <ul className="bars">{(Object.keys(STRANDS) as Strand[]).map(k => { const l = ARTICLES.filter(a => a.strand === k), n = l.filter(a => s.reads[a.id]).length
-      return <li key={k} className={k}><span>{STRANDS[k].en}</span><span className="pips">{l.map((a, i) => <i key={a.id} className={i < n ? 'on' : ''} />)}</span><b>{n} of {l.length}</b></li> })}</ul>
-
-    <h2>Exam practice</h2>
+    <a href="#progress">My progress</a>
+    <h1>Exam scores</h1>
     {low.length > 0 ? <p>Your two lowest are <b>{COMPS.find(c => c.id === low[0])!.en}</b> and <b>{COMPS.find(c => c.id === low[1])!.en}</b>. Give them a little more time this week.</p>
       : <p>Log scores in at least three components to see which two need the most work.</p>}
     <div className="comps">{COMPS.map(c => { const l = byComp(s.scores, c.id), a = average(s.scores, c.id)
@@ -74,7 +48,32 @@ export function Progress() {
     <details><summary>Exam weightings</summary><p>These are 2027 figures reported by tuition providers. Check them against the SEAB syllabus for 2028.</p>
       <div className="weights">{COMPS.map(c => <div key={c.id}><label htmlFor={'w' + c.id}>{c.en}, %</label><input id={'w' + c.id} type="number" min="0" max="100" value={s.weights[c.id]} onChange={e => { const v = Math.min(100, Math.max(0, +e.target.value || 0)); set(d => ({ weights: { ...d.weights, [c.id]: v } })) }} /></div>)}</div>
       {total !== 100 && <p className="note">These add up to {total}%, not 100%.</p>}</details>
+  </section>
+}
 
+export function Settings() {
+  const s = useStore(), { cloud } = useStatus()
+  const [msg, setMsg] = useState(''), [text, setText] = useState(''), [saver, setSaver] = useState<any>(null), [paste, setPaste] = useState('')
+  useEffect(() => { (window as any).claude?.use?.('downloads').then(setSaver, () => {}) }, [])
+  const inClaude = !!(window as any).claude
+  const exportAll = async () => {
+    const data = JSON.stringify({ ...get(), backupAt: iso() }, null, 1), filename = `read-the-world-${iso()}.json`
+    const ok = () => { set(() => ({ backupAt: iso() })); setMsg('Backup exported.') }
+    if (saver) { try { await saver.save({ filename, data }); ok(); return } catch { /* show the text instead */ } }
+    else if (!inClaude) {
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' })); a.download = filename; a.click()
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000); ok(); return
+    }
+    setText(data); setMsg('Copy this text and keep it somewhere safe, such as an email to yourself.')
+  }
+  const importText = (t: string) => {
+    let o = null; try { o = clean(JSON.parse(t)) } catch { /* not ours */ }
+    if (!o) { setMsg('That isn’t a backup from this app. Nothing was changed.'); return }
+    const m = merge(get(), o); set(() => m); setPaste(''); setMsg('Backup imported. Its records were added to what was already here.')
+  }
+  return <section className="page">
+    <a href="#progress">My progress</a>
+    <h1>Settings</h1>
     <h2>Your name</h2>
     <label htmlFor="myname">Name shown on Today</label>
     <input id="myname" autoComplete="off" maxLength={30} value={s.settings.name ?? ''} onChange={e => { const name = e.target.value; set(d => ({ settings: { ...d.settings, name } })) }} />

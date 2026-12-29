@@ -52,15 +52,31 @@ describe('saved data', () => {
     expect(S.merge(b, a).words.length).toBe(2)
   })
 })
+describe('progress is kept', () => {
+  const J = () => import('../src/lib/journey')
+  const sess = (week: string, n: number) => Array.from({ length: n }, (_, i) => ({ id: week + i, week, kind: 'read' as const, date: week }))
+  it('ranks by characters read', async () => { const { rank } = await J()
+    expect([0, 599, 600, 99999].map(n => rank(n).now.en)).toEqual(['Rookie', 'Rookie', 'Scout', 'Legend']); expect(rank(500).left).toBe(100) })
+  it('counts active weeks without punishing the current one', async () => { const { run, activeWeeks } = await J()
+    const s = { ...S.empty(), sessions: [...sess('2026-12-28', 3), ...sess('2027-01-04', 4), ...sess('2027-01-11', 1)] }
+    expect(run(s, '2027-01-11')).toBe(2); expect(run(s, '2027-01-18')).toBe(0); expect(activeWeeks(s)).toBe(2) })
+  it('treats articles as new only when an update brings them', async () => { const { arrivals, isNew } = await J()
+    const s = S.empty(); s.arrived = arrivals(s, '2027-01-01')!; expect(isNew(s, 'hs-fanli', '2027-01-01')).toBe(false); expect(arrivals(s, '2027-01-02')).toBeNull()
+    delete s.arrived['hs-fanli']; s.arrived = arrivals(s, '2027-02-01')!; expect(isNew(s, 'hs-fanli', '2027-02-02')).toBe(true); expect(isNew(s, 'hs-fanli', '2027-04-02')).toBe(false) })
+  it('opens data saved by the first version unchanged', async () => { const { earned } = await J()
+    const { badges, arrived, ...old } = { ...S.empty(), reads: { 'rb-code': { date: '2026-12-29', chars: 211 }, 'gone-article': { date: '2026-12-29', chars: 300 } }, sessions: [{ id: 'a', week: '2026-12-28', kind: 'write', date: '2026-12-29' }] }
+    const o = S.clean(JSON.parse(JSON.stringify(old)))!
+    expect(o.reads).toEqual(old.reads); expect(o.sessions).toEqual(old.sessions); expect(o.badges).toEqual({}); expect(earned(o)).toContain('first') })
+})
 describe('articles', () => {
-  it('has 30, each word with a meaning and marked pinyin', () => {
-    expect(raw.length).toBe(30)
+  it('has at least 30, each word with a meaning and marked pinyin', () => {
+    expect(raw.length).toBeGreaterThanOrEqual(30)
     for (const a of raw) for (const [w, p, m] of a.words as string[][]) { expect(m, `${a.id} ${w}`).toBeTruthy(); expect(p, w).not.toMatch(/\d/) }
   })
   it('suggests a related unread article next, and always finds one until all are read', () => {
     const s = S.empty(); s.reads['rb-founder'] = { date: '2027-01-01', chars: 1 }
     expect(A.suggest(s)!.id).toBe('rb-code')
-    for (let i = 0; i < 29; i++) { const n = A.suggest(s)!; expect(s.reads[n.id]).toBeUndefined(); s.reads[n.id] = { date: '2027-01-02', chars: 1 } }
+    for (let i = 0; i < raw.length - 1; i++) { const n = A.suggest(s)!; expect(s.reads[n.id]).toBeUndefined(); s.reads[n.id] = { date: '2027-01-02', chars: 1 } }
     expect(A.suggest(s)).toBeUndefined(); expect(A.surprise(s)).toBeTruthy()
   })
 })

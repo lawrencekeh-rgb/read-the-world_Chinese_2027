@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { iso, short } from '../lib/dates'
 import { KNOWN_GAP, grade, isDue, newCard, type Card, type Grade } from '../lib/srs'
+import { earned } from '../lib/journey'
 import { canSpeak, speak } from '../lib/speak'
 import { PLAN, count, dropWord, get, set, tick, useStore } from '../lib/store'
 
@@ -18,6 +19,8 @@ export function Words() {
     // A missed word comes round again before the session ends.
     const next = g === 'again' ? [...rest, card.id] : rest
     setQueue(next); setShown(false); setSeen(seen + 1)
+    const badges = earned(get())
+    if (badges.length) set(d => ({ badges: { ...d.badges, ...Object.fromEntries(badges.map(b => [b, iso()])) } }))
     const today = get().sessions.some(x => x.kind === 'words' && x.date === iso())
     if (!next.length && !today && count(get(), 'words') < PLAN.words) tick('words')
   }

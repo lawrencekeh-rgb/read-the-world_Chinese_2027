@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { ARTICLES, LEVELS, STRANDS, surprise, type Strand } from '../lib/articles'
 import { iso } from '../lib/dates'
 import { get, remove, set, uid, useStore } from '../lib/store'
+import { isNew } from '../lib/journey'
 import { go } from '../App'
 
 export function Library() {
@@ -33,7 +34,7 @@ export function Library() {
     </div>
     <ul className="shelf">{list.map(a => <li key={a.id} className={a.strand + (s.reads[a.id] ? ' read' : '')}>
       <a href={'#a-' + a.id}><i lang="zh-Hans" aria-hidden="true">{STRANDS[a.strand].mark}</i>
-        <b lang="zh-Hans">{a.title}</b><span>{a.en}</span><small>{s.reads[a.id] ? 'Read' : LEVELS[a.level]}, {a.chars} characters</small></a></li>)}</ul>
+        <b lang="zh-Hans">{a.title}</b><span>{a.en}</span><small>{isNew(s, a.id, iso()) && <em>New</em>}{s.reads[a.id] ? 'Read' : LEVELS[a.level]}, {a.chars} characters</small></a></li>)}</ul>
     {!list.length && <p>No article matches. Clear the search or choose another topic.</p>}
 
     <div className="two">
