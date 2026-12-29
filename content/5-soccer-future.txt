@@ -231,3 +231,207 @@
 >ft-brain,rb-earn
 #World Economic Forum: Future of Jobs Report 2025|https://www.weforum.org/press/2025/01/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces/
 =世界经济论坛|the World Economic Forum;长出来|to grow; to spring up|zhǎng chū lái;智能手机|smartphone;应用|app; application;重复|to repeat; repetitive;固定|fixed;步骤|step;推测|to predict; guess;九千二百万|ninety-two million;一亿七千万|one hundred and seventy million;过时|out of date; old-fashioned;从零开始|to start from zero;份|(measure word for jobs and documents);专门|specially;肯定|certain; definite;又快又准|fast and accurate;消失|to disappear
+
+@fb-yamal|soccer|1|十六岁：白天踢欧洲杯，晚上做作业|Sixteen: the Euros by day, homework by night
+2024年夏天，西班牙队去德国参加欧洲杯。别的球员在行李里放了游戏机，有一个球员却带了作业本！
+他就是亚马尔，当时只有十六岁，还是一个中学生。没有比赛的时候，他要在酒店里上网课、做作业。比赛期间，他收到了一个好消息：考试及格了！
+可是，更大的好消息还在后面。
+半决赛对法国队，西班牙先失了一球。亚马尔在禁区外面拿到球，向左带了几步，忽然起脚。球在空中画出一条漂亮的弧线，打在门柱上，弹进了球门！他成了欧洲杯历史上最年轻的进球者。
+决赛的前一天，他刚好满十七岁。第二天，他送给自己最好的生日礼物：欧洲杯冠军。
+年纪小，不等于做不了大事。不过，作业还是要写的。
+?亚马尔在比赛期间收到了什么好消息？|考试及格了|学校放假了|他不用写作业了|0
+!刚好|gāng hǎo|just; exactly (at the right time)|决赛的前一天，他刚好满十七岁。
+&你觉得中学生可以同时做好学习和运动吗？怎样安排时间？
+>fb-mbappe,fb-cruyff
+#UEFA: Spain prodigy wins final a day after 17th birthday|https://uefa.com/uefaeuro/history/news/028f-1b593529fcc2-02d376d78144-1000--spain-prodigy-wins-final-a-day-after-17th-birthday
+#Spanish FA: Caught between homework and making history|https://rfef.es/en/noticias/lamine-yamal-caught-between-homework-and-making-history
+=亚马尔|Lamine Yamal, Barcelona and Spain winger;进了球门|into the goal;欧洲杯|the European Championship (Euros);西班牙队|the Spain team;法国队|the France team;半决赛|semi-final;决赛|final (match);禁区|penalty area;弧线|curve; arc;门柱|goalpost;球门|goal (the frame);弹进|to bounce in|tán jìn;网课|online lessons;进球者|goalscorer;及格|to pass (an exam);行李|luggage;游戏机|games console;作业本|homework book;起脚|to shoot; to strike the ball;刚好|just; exactly (at the right time);做不了|cannot do|zuò bù liǎo;酒店|hotel;失了一球|let in a goal;带了几步|dribbled a few steps;期间|period; during
+
+@fb-mbappe|soccer|2|姆巴佩：墙上的海报|Mbappé: the posters on the wall
+巴黎的郊外有一个普通的小镇，叫邦迪。那里的人不富有，可是孩子们都爱踢球。
+姆巴佩就在那里长大。他的房间里贴满了海报，大部分都是同一个人：C罗。每天晚上，他看着墙上的偶像睡觉，心里想：有一天，我也要像他一样。
+很多孩子都有这样的梦想。不同的是，姆巴佩真的把梦想当成计划。他的父亲是教练，他从小就在球场边看别人怎样踢球、怎样跑动。别人在玩，他在观察。
+2018年，十九岁的他代表法国参加世界杯。决赛中，他在禁区外一脚射门，球进了！在他以前，只有一个十几岁的球员在世界杯决赛进过球，那就是球王贝利。法国队得了冠军，姆巴佩却把自己的比赛奖金捐给了帮助病童的团体。
+四年以后，他又踢进了世界杯决赛。这一次，他一个人进了三个球，可惜法国还是在点球大战中输给了梅西的阿根廷。
+2024年，他加入了皇家马德里，也就是当年海报上的偶像踢过球的地方。
+现在，世界各地的孩子把他的海报贴在墙上。他们之中，也许就有下一个姆巴佩。
+墙上的海报不会让你成功，但它可以每天提醒你：你想去哪里。
+?姆巴佩跟别的孩子有什么不同？|他家里很有钱|他把梦想当成计划，常常观察学习|他不喜欢贴海报|1
+!当年|dāng nián|in those days; back then|他终于来到了当年海报上的偶像踢过球的地方。
+&你的“墙上”贴着谁？你想从这个人身上学到什么？
+>fb-ronaldo,fb-yamal
+#ESPN: The making of Kylian Mbappé|https://africa.espn.com/football/story/_/id/37491276/kylian-mbappe-world-best-player-20
+#The Players' Tribune: A letter to the young Kylians|https://www.theplayerstribune.com/articles/kylian-mbappe-a-letter-to-young-kylians
+=姆巴佩|Kylian Mbappé, France striker;小镇|small town;得了冠军|to win the title|dé le guàn jūn;邦迪|Bondy, a town near Paris;巴黎|Paris;C罗|Cristiano Ronaldo;偶像|idol;海报|poster;贴满|to be covered with (posters);世界杯|the World Cup;决赛|final (match);禁区|penalty area;球王贝利|Pelé, the “king of football”;法国队|the France team;奖金|prize money;捐给|to donate to;病童|sick children;点球大战|penalty shoot-out;梅西|Lionel Messi;阿根廷|Argentina;皇家马德里|Real Madrid;射门|to shoot at goal;郊外|outskirts;当年|in those days; back then;十几岁|teenage;团体|organisation; group;跑动|to move around;踢进|to get into (a final) by winning;大战|big battle;踢过球|played football
+
+@fb-salah|soccer|2|萨拉赫：每天九个小时的路|Salah: nine hours on the road every day
+你每天上学要多久？半个小时？一个小时？
+埃及有一个男孩，每个星期有五天，要花大约九个小时在路上。
+他叫萨拉赫，住在一个小村子里。十四岁的时候，开罗的一家俱乐部收了他。可是，开罗离他的家非常远。早上九点，他上了两节课就离开学校，然后坐巴士、换巴士、再换巴士。有时候要换四五次，才能到达球场。
+训练两个小时以后，他又要坐同样的车回家。到家的时候，已经是晚上十点多了。吃饭、睡觉，第二天再来一次。
+很多次，他累得在车上睡着了。他问过自己：这样做，值得吗？没有人能保证他一定会成功。
+后来，他去了欧洲。在英国的切尔西，他常常坐在替补席上，很少有机会上场，不少人说他不适合英超。他没有生气，而是换了球队，重新开始，一点一点地进步。
+2017年，他回到了英国，加入了利物浦。第一个赛季，他就在英超进了三十二个球，成为最佳射手！
+今天，埃及的很多孩子都穿着写有他名字的球衣。他也没有忘记家乡，出钱帮助村子里的学校和病人。
+那条九个小时的路，看起来好像浪费了很多时间。其实，它每天都在问他同一个问题：你到底有多想要？
+?萨拉赫在切尔西的时候怎么样？|他是最佳射手|他很少有机会上场|他每天坐巴士回埃及|1
+!保证|bǎo zhèng|to guarantee; to promise|没有人能保证他一定会成功。
+&你愿意为了什么目标，每天花很多时间？
+>fb-modric,fb-istanbul
+#Liverpool FC: Mohamed Salah, in the beginning|https://liverpoolfc.com/news/first-team/283441-mohamed-salah-in-the-beginning
+#ESPN: Salah's hometown, Nagrig|https://global.espn.com/football/story/_/id/37509839/egypt-hopes-mo-salah-deliver-afcon-hometown-nagrig-cheering-just-little-louder
+=萨拉赫|Mohamed Salah, Egypt forward;穿着|wearing|chuān zhe;埃及|Egypt;开罗|Cairo;俱乐部|club;巴士|bus;切尔西|Chelsea;替补席|substitutes' bench;英超|the English Premier League;利物浦|Liverpool;赛季|season (sports);最佳射手|top scorer;球衣|football shirt;家乡|hometown;保证|to guarantee; to promise;村子|village;上场|to go on the pitch;两节课|two lessons;半个小时|half an hour;重新开始|to start afresh|chóng xīn kāi shǐ;适合|to suit;睡着了|fell asleep|shuì zháo le;四五次|four or five times
+
+@fb-munich|soccer|3|曼联：从雪地里站起来|Manchester United: rising from the snow
+1958年2月6日，德国慕尼黑下着大雪。
+一架飞机停在跑道上，里面坐着曼联的球员。他们刚刚在欧洲冠军杯中打进了半决赛，心情非常好。这支球队很年轻，教练巴斯比不喜欢花大钱买明星，而是自己培养少年球员。人们亲切地叫他们“巴斯比的孩子们”。大家都相信，他们会成为欧洲最强的球队。
+飞机试着起飞了两次，都没有成功。第三次，它在满是雪水的跑道上失去了速度，冲出跑道，撞上了房子。
+二十三个人在这场灾难中去世，其中有八位是曼联的球员。教练巴斯比受了重伤，在医院里躺了两个多月。很多人都以为，这支球队从此完了。
+可是，曼联没有解散。不到两个星期以后，他们又走上了球场，队里有从别的球队临时借来的人，也有从来没有踢过正式比赛的少年。那天晚上，印好的比赛册子上，曼联球员的名字全部是空白的，因为谁也不知道有谁能上场。
+巴斯比身体好了以后，回来重新建立球队。这件事，他花了整整十年。
+1968年，曼联终于打进了欧洲冠军杯决赛，以四比一打败了葡萄牙的本菲卡队。那天进了两个球的队长，叫博比·查尔顿。十年前，他也坐在那架飞机上，是活下来的球员之一。
+比赛结束以后，他没有去参加庆祝会。他太累了，也想起了那些再也不能跟他一起庆祝的朋友。
+直到今天，曼联的主场还有一个钟，上面写着“1958年2月6日，慕尼黑”。它提醒每一个走进球场的人：一支伟大的球队，不是从来没有倒下过，而是带着对朋友的思念，再一次站起来。
+?1968年的冠军为什么特别有意义？|因为他们花了很多钱|因为球队在灾难后用十年重新站了起来|因为比赛在慕尼黑举行|1
+!整整|zhěng zhěng|fully; a whole (amount of time)|他花了整整十年，重新建立球队。
+&当身边的人遇到很大的困难时，我们可以怎样支持他们？
+>hs-goujian,fb-invincibles
+#Manchester United: Munich remembered|https://www.manutd.com/en/history/munich-remembered
+#The FA: Munich air disaster|https://www.thefa.com/news/2026/feb/06/munich-060215
+=曼联|Manchester United;下着大雪|snowing heavily;活下来|to survive;试着|to try to;慕尼黑|Munich, a city in Germany;巴斯比|Matt Busby, manager;巴斯比的孩子们|the Busby Babes;欧洲冠军杯|the European Cup (now the Champions League)|ōu zhōu guàn jūn bēi;半决赛|semi-final;决赛|final (match);跑道|runway;灾难|disaster;解散|to disband|jiě sàn;临时|temporarily; at short notice;册子|booklet; programme;空白|blank;本菲卡队|Benfica, a Portuguese club;葡萄牙|Portugal;博比·查尔顿|Bobby Charlton;主场|home ground;思念|to miss (someone); longing;培养|to train; to develop;重伤|serious injury|zhòng shāng;四比一|four–one;雪水|melted snow;躺|to lie down;整整|fully; a whole (amount of time);庆祝会|celebration party;起飞|to take off;重新|again; afresh|chóng xīn;雪地|snowy ground;亲切|warmly; affectionate;一个钟|a clock;上场|to go on the pitch;建立|to build; to set up;少年|teenager; youth;撞上|to crash into;满是|full of;印好|printed
+
+@fb-cruyff|soccer|3|克鲁伊夫：足球是用脑子踢的|Cruyff: football is played with the brain
+如果问你，在球场上最重要的是什么，你会说速度、力气，还是射门？
+荷兰人克鲁伊夫的答案是：空间。
+他年轻的时候，是世界上最好的球员之一。他所在的球队有一种特别的踢法：每个球员都可以进攻，也都可以防守。后卫冲上前去，队友就马上补上他的位置，好像水一样流动。人们把它叫作“全攻全守”。
+后来，克鲁伊夫成了巴塞罗那的教练。那时候，很多球队挑选少年球员，都喜欢又高又壮的孩子。克鲁伊夫却不这样想。他认为，球永远跑得比人快。与其让人追着球跑，不如让球动起来。所以，一个瘦小的孩子，如果懂得看、懂得想、懂得传，照样可以控制整场比赛。
+他把一种简单的游戏带进了训练：几个人围成一个圆圈传球，中间的人去抢。看起来像玩耍，其实很难，因为你在球来以前，就要想好下一步传给谁。
+他还要求俱乐部里从小孩到大人的每一支球队，都用同样的方法踢球。这样，一个孩子长大以后，不用重新学习，就能走进一队。
+1992年，他带领巴塞罗那第一次夺得欧洲冠军杯。可是，他留下的最大的礼物，要很多年以后才看得清楚。俱乐部的青年学校里，后来走出了哈维、伊涅斯塔和梅西，他们全都不高大，却让全世界的对手头疼。他的学生瓜迪奥拉，也成了世界上最有名的教练之一。瓜迪奥拉说，克鲁伊夫建造了一座教堂，后来的人只是在修理它。
+有些人的成就，是自己赢了多少奖杯。更了不起的成就，是改变了别人思考的方法。
+下次看球的时候，试一试不要只看球。看看那些没有球的人，正在往哪里跑。你会发现另一场比赛。
+?克鲁伊夫为什么不怕球员瘦小？|因为瘦小的球员比较便宜|因为他认为头脑和传球更重要|因为他自己很高大|1
+!照样|zhào yàng|all the same; still|他很瘦小，照样可以控制整场比赛。
+&在你的学习或爱好里，有什么是要“用脑子”，而不是只靠力气的？
+>fb-messi,ft-visionary
+#ESPN: Johan Cruyff's legacy|https://www.espn.com/soccer/blog-espn-fc-united/story/4344135/johan-cruyffs-legacyfive-years-after-his-death-how-he-shaped-ajaxbarcelonaworld-soccer
+#FC Barcelona: The era of the Dream Team|https://fcbarcelona.com/club/history/card/1988-1996-the-era-of-the-dream-team
+=克鲁伊夫|Johan Cruyff (1947–2016);他所在的|the … he was in;荷兰人|Dutch person;空间|space;全攻全守|“total football”: everyone attacks and defends;后卫|defender (football);巴塞罗那|Barcelona;欧洲冠军杯|the European Cup (now the Champions League)|ōu zhōu guàn jūn bēi;哈维|Xavi, midfielder;伊涅斯塔|Andrés Iniesta, midfielder;梅西|Lionel Messi;瓜迪奥拉|Pep Guardiola, manager;进攻|to attack;防守|to defend;射门|to shoot at goal;传球|to pass the ball;传|to pass|chuán;教堂|church;成就|achievement;照样|all the same; still;围成|to form (a circle);圆圈|circle;玩耍|to play;青年学校|youth academy;俱乐部|club;头疼|headache; to be troubled;瘦小|thin and small;又高又壮|tall and strong;高大|tall and big;奖杯|trophy;夺得|to win; to seize|duó dé;一队|the first team;踢法|style of play;重新|again; afresh|chóng xīn;挑选|to choose|tiāo xuǎn;补上|to fill in;整场|the whole (match);流动|to flow;控制|to control;上前去|up to the front;头脑|brains; mind
+
+@fb-invincibles|soccer|1|一整年都没有输过的球队|The team that didn't lose all season
+2002年，阿森纳的教练温格说：“我们有可能整个赛季都不输球。”
+很多人笑他，说他在做梦。结果，那一年他们真的输了，大家笑得更大声了。
+可是，温格没有收回自己的话，球员们也把这句话记在心里。
+下一个赛季，奇迹来了。从2003年8月到2004年5月，阿森纳在英超踢了三十八场比赛，赢了二十六场，平了十二场，输了几场呢？
+零！
+他们不是每一场都踢得很漂亮。有些比赛，他们落后了，却在最后追平。原来，“不败”的意思，不是从来没有遇到困难，而是每次遇到困难，都找到办法。
+温格后来笑着说，他没有说错，只是早说了一年。
+有时候，别人笑你的梦想，只是因为它还没有实现。
+?“只是早说了一年”是什么意思？|他说的话第二年才实现|他记错了年份|他不应该说那句话|0
+!实现|shí xiàn|to come true; to achieve|他的梦想终于实现了。
+&你有没有说过一个别人觉得不可能的目标？结果怎么样？
+>fb-leicester,hs-xiangyu
+#Premier League: 2003/04 season review|https://www.premierleague.com/en/news/59016
+#GOAL: How Wenger's Gunners went a season without defeat|https://www.goal.com/en-gb/news/arsenal-invincibles-how-wengers-2003-04-gunners-went-a/1xkm3tgyvsbjj1wzrewhqz0liu
+=阿森纳|Arsenal;温格|Arsène Wenger, manager;赛季|season (sports);英超|the English Premier League;平了|drew (a match);追平|to equalise;不败|unbeaten;落后|to be behind;收回|to take back;奇迹|miracle;做梦|to dream;输球|to lose a match;实现|to come true; to achieve;一整年|a whole year
+
+@fb-madrid|soccer|2|皇马的最后两分钟|Real Madrid's last two minutes
+2022年5月4日，欧洲冠军联赛半决赛，皇家马德里对曼城。
+比赛踢到第八十九分钟，皇马两场总共还落后两球。有些球迷已经站起来，准备早一点离开，免得塞车。他们后来一定很后悔。
+第九十分钟，刚换上场不久的罗德里戈把球碰进了球门。还差一个！
+全场的人还没有坐下，球又传到了门前。罗德里戈高高跳起，用头一顶，又进了！两个进球之间，只隔了大约一分钟。整座球场好像要爆炸了。
+比赛进入加时赛。曼城的球员好像还没有从梦中醒来，本泽马却冷静地踢进了点球。皇马打进决赛，后来还夺得了冠军。
+这是运气吗？也许有一点。可是，那个赛季，皇马已经不止一次这样逆转强队。球员们说，在这座球场，只要裁判还没有吹哨，他们就相信会有事情发生。更有趣的是，对手也知道这一点，所以越到最后，越紧张。
+相信自己，有时候会变成一种真正的力量。它不能保证你一定会赢，但能让你在第八十九分钟的时候，还在往前跑。
+功课做到一半很想放弃的时候，不妨想一想：也许现在，正是你的第八十九分钟。
+?比赛快要结束时，有些球迷为什么后悔？|他们买错了票|他们早走，错过了精彩的结局|他们支持曼城|1
+!免得|miǎn de|so as not to; to avoid|他早一点离开，免得塞车。
+&说一说你坚持到最后一刻的一次经历。
+>fb-istanbul,yt-hook
+#UEFA: Real Madrid 3-1 Manchester City|https://uefa.com/uefachampionsleague/news/0275-1511132895f4-1744cbc9329e-1000--highlights-report-madrid-stun-city
+#Sky Sports: Match report|https://www.skysports.com/football/real-madrid-vs-manchester-city/report/463260
+=皇马|Real Madrid (short form);往前跑|to run forward;一分钟|one minute;两场|two matches;皇家马德里|Real Madrid;曼城|Manchester City;欧洲冠军联赛|the UEFA Champions League|ōu zhōu guàn jūn lián sài;半决赛|semi-final;决赛|final (match);罗德里戈|Rodrygo, forward;本泽马|Karim Benzema, striker;加时赛|extra time;点球|penalty kick;逆转|to turn around (a match);裁判|referee;吹哨|to blow the whistle;免得|so as not to; to avoid;塞车|traffic jam;球门|goal (the frame);进球|goal; to score;爆炸|to explode;落后|to be behind;夺得|to win; to seize|duó dé;不止|more than;不妨|might as well; why not;碰进|to touch in;踢进|to score;全场|the whole stadium;传到|to be passed to|chuán dào;赛季|season (sports);保证|to guarantee; to promise;隔了|with a gap of;换上场|brought on as a substitute;还差|still short of|hái chà;强队|strong team;醒来|to wake up;用头一顶|with a header;第八十九分钟|the 89th minute;第九十分钟|the 90th minute
+
+@fb-son|soccer|2|孙兴慜：先学会停球|Son Heung-min: first, learn to stop the ball
+很多孩子一开始学足球，就想射门、想比赛。韩国有一个男孩，却没有这样的机会。
+他叫孙兴慜。他的父亲以前也是球员，因为受伤，很早就不能再踢了。父亲亲自教他，可是有一个奇怪的规定：先不参加比赛，只练基本功。停球、带球、传球，左脚、右脚，每天重复，练了好多年。直到十四岁左右，他才真正开始参加球队的比赛。
+别人问他的父亲：“不比赛，怎么知道他行不行？”父亲觉得，房子要盖得高，地基就要打得深。
+十六岁，孙兴慜去了德国。他不会说德语，也吃不惯那里的食物，心里很孤单。于是，他努力学习语言，因为他明白，听不懂队友的话，球踢得再好也没有用。
+后来，他加入了英国的托特纳姆热刺。2022年，他成为第一个得到英超最佳射手的亚洲球员。让人佩服的是，他的左脚和右脚一样厉害，守门员根本猜不到他会用哪一只脚。那正是小时候一天一天练出来的。
+2025年，他当队长，带着热刺夺得了欧洲联赛的冠军。为了这个奖杯，他等了整整十年。
+当然，每个人的学习方法不同，不是人人都要像他那样练习。不过，有一点是一样的：最不起眼的基本功，往往是最厉害的武器。
+学中文的时候，一个字一个字地读，一个词一个词地记，不也是在打地基吗？
+?孙兴慜的父亲为什么不让他太早参加比赛？|怕他花太多钱|想让他先练好基本功|因为他不喜欢足球|1
+!不起眼|bù qǐ yǎn|not eye-catching; ordinary-looking|最不起眼的基本功，往往最重要。
+&你觉得孙兴慜父亲的方法好不好？如果你是教练，你会怎么做？
+>fb-salah,rb-earn
+#The Korea Times: ‘Soccer dad’ behind Son Heung-min's rise|https://www.koreatimes.co.kr/sports/20180912/soccer-dad-behind-son-heung-mins-rise-to-stardom
+#FourFourTwo: Son Heung-min's journey to the top|https://www.fourfourtwo.com/us/features/son-heung-mins-incredible-journey-to-the-top-how-the-tottenham-star-made-it
+=孙兴慜|Son Heung-min, South Korea and Tottenham forward;韩国|South Korea;基本功|basic skills;停球|to control the ball;带球|to dribble;传球|to pass the ball;射门|to shoot at goal;地基|foundations;托特纳姆热刺|Tottenham Hotspur;热刺|(Tottenham) Spurs;英超|the English Premier League;最佳射手|top scorer;欧洲联赛|the UEFA Europa League;奖杯|trophy;守门员|goalkeeper;不起眼|not eye-catching; ordinary-looking;德语|German (language);孤单|lonely;夺得|to win; to seize|duó dé;整整|fully; a whole (amount of time);重复|to repeat; repetitive;吃不惯|not used to eating;佩服|to admire;行不行|good enough or not|xíng bù xíng;盖得高|built tall;打得深|laid deep;武器|weapon;听不懂|cannot understand (by listening);猜不到|cannot guess;练好|to master by practice;亲自|personally
+
+@fb-kane|soccer|2|凯恩：等了十几年的奖杯|Kane: the trophy that took over a decade
+英格兰队的队长凯恩，小时候，曾经在阿森纳的少年队踢球。可是只过了一年左右，球队就不要他了。教练们觉得，他有点胖，跑得也不快。
+那时候他才八九岁。很多孩子会从此放弃，凯恩却对自己说：总有一天，我要让他们看见。
+后来，他加入了托特纳姆热刺。可是，球队没有马上让他上场，而是把他一次又一次地借给别的球队，前后有四家。他常常坐在替补席上，心里也怀疑过自己。
+终于，机会来了。他抓住机会，一个球接一个球地进，成了热刺历史上进球最多的人，也成了英格兰队的最佳射手。
+可是，有一件事让他很难过：他一直没有拿过冠军。欧洲冠军联赛决赛，输了；欧洲杯决赛，输了两次。网上有人笑他：“谁跟凯恩一队，谁就拿不到冠军。”
+他没有跟别人争吵，只是继续练习射门。2023年，他去了德国的拜仁慕尼黑。2025年5月，三十一岁的凯恩终于举起了职业生涯的第一座联赛奖杯！第二年，他在一个赛季里为拜仁进了六十一个球，又带领英格兰队得到了世界杯第三名。
+现在，再也没有人拿那句话来笑他了。
+奖杯什么时候来，不是自己能决定的。每天要不要去练习，却是自己能决定的。
+?网上的人为什么笑凯恩？|因为他跑得太慢|因为他一直没有拿过冠军|因为他不会射门|1
+!总有一天|zǒng yǒu yī tiān|one day; sooner or later|总有一天，我要让他们看见。
+&有没有一件事，你等了很久才成功？等待的时候，你怎样鼓励自己？
+>fb-messi-final,fb-leicester
+#Bundesliga: Harry Kane wins first major title|https://www.bundesliga.com/en/bundesliga/news/harry-kane-wins-first-major-title-league-bayern-munich-england-31754
+#Olympics.com: Kane becomes England's all-time leading World Cup scorer|https://www.olympics.com/en/news/fifa-world-cup2026-harry-kane-england-all-time-top-scorer
+=凯恩|Harry Kane, England captain and Bayern striker;历史上|in history;英格兰队|the England team;英格兰|England;阿森纳|Arsenal;少年队|youth team;托特纳姆热刺|Tottenham Hotspur;热刺|(Tottenham) Spurs;替补席|substitutes' bench;最佳射手|top scorer;欧洲冠军联赛|the UEFA Champions League|ōu zhōu guàn jūn lián sài;欧洲杯|the European Championship (Euros);决赛|final (match);拜仁慕尼黑|Bayern Munich;拜仁|Bayern (Munich);职业生涯|career;联赛|league;赛季|season (sports);世界杯|the World Cup;射门|to shoot at goal;奖杯|trophy;总有一天|one day; sooner or later;争吵|to argue;难过|sad;六十一|sixty-one;八九岁|eight or nine years old;上场|to go on the pitch;有点胖|a bit chubby;拿不到|cannot get|ná bù dào;前后|in total; one after another
+
+@fb-messi-final|soccer|3|梅西的最后一块拼图|The last piece of Messi's puzzle
+2014年世界杯决赛结束以后，有一张照片传遍了世界：梅西从世界杯奖杯旁边走过，眼睛看着它，手却不能碰。阿根廷刚刚以零比一输给了德国。
+那时候，他已经在巴塞罗那赢得了几乎所有的冠军。可是，很多阿根廷人还是说：“他为俱乐部踢得很好，为国家却做不到。”
+两年以后，阿根廷又在美洲杯决赛中输了。点球大战里，梅西自己也没有踢进。他伤心地说，他不再为国家队比赛了。
+全国的球迷都着急了。有人在大雨中走上街头，举着牌子，请他回来。有一位老师给他写了一封公开的信，大意是：请不要让我的学生以为，只有赢才有意义。不久以后，梅西改变了主意。
+2022年，三十五岁的他又来到世界杯。没想到，第一场比赛，阿根廷就输给了沙特阿拉伯。所有人都很吃惊。梅西对球迷说，请相信我们。
+接着，他们一场一场地赢了下去，一直走到决赛。对手是法国。阿根廷先进两球，却被姆巴佩在两分钟里追平。加时赛，梅西又进一球，姆巴佩又追平。三比三！最后，阿根廷在点球大战中赢了。
+这一次，梅西走到奖杯旁边，低下头，轻轻地吻了它。
+故事到这里，已经很完美了。可是，足球从来不会停下来。2026年，三十九岁的梅西再一次踢进决赛，却以零比一输给了西班牙。对方的球员里，有一个十九岁的亚马尔。
+很多年前，梅西为了一个慈善活动，抱着一个小婴儿拍过照片。那个婴儿，就是亚马尔。
+一个时代慢慢结束，另一个时代已经开始。
+?文章最后为什么提到婴儿的照片？|说明梅西喜欢拍照|说明新的一代已经接上来了|说明亚马尔是梅西的孩子|1
+!改变主意|gǎi biàn zhǔ yi|to change one's mind|听了老师的话，他改变了主意。
+&“只有赢才有意义”，你同意这句话吗？为什么？
+>fb-yamal,hs-goujian
+#Olympics.com: Argentina beat France in the 2022 World Cup final|https://olympics.com/en/news/lionel-messi-world-cup-final-trophy-argentina-france-2022-penalties
+#ESPN: Spain win the 2026 World Cup|https://www.espn.com/soccer/story/_/id/49402253/
+=梅西|Lionel Messi;低下头|to bow one's head|dī xià tóu;活动|activity; event;拼图|jigsaw puzzle;世界杯|the World Cup;决赛|final (match);奖杯|trophy;阿根廷|Argentina;巴塞罗那|Barcelona;俱乐部|club;美洲杯|the Copa América;点球大战|penalty shoot-out;国家队|national team;沙特阿拉伯|Saudi Arabia;姆巴佩|Kylian Mbappé, France striker;追平|to equalise;加时赛|extra time;三比三|three–all;零比一|nil–one;吻|to kiss;亚马尔|Lamine Yamal, Barcelona and Spain winger;慈善|charity;婴儿|baby;大意|main idea; gist|dà yì;主意|idea; decision|zhǔ yi;牌子|sign; placard;公开|open; public;踢进|to score; to get into (a final);传遍|to spread all over;街头|street;完美|perfect;对方|the other side;三十九|thirty-nine;十九|nineteen;拍过照片|took photos;美洲|the Americas
+
+@fb-rivals|soccer|2|梅西和C罗，谁更伟大？|Messi or Ronaldo: who is greater?
+只要有球迷的地方，就一定有人为这个问题吵起来：梅西和C罗，到底谁更伟大？
+先看数字。梅西得过八次金球奖，C罗得过五次。梅西赢得了世界杯，C罗没有。可是，C罗为国家队进了一百四十多个球，世界上没有人比他更多。他还在英国、西班牙和意大利三个国家都拿过联赛冠军。
+再看踢法。梅西个子小，球好像粘在脚上，他总能看见别人看不见的路。C罗高大、快速，跳得特别高，左脚、右脚和头都能进球。
+喜欢梅西的人说：“他是天才，像一个艺术家。”喜欢C罗的人说：“他靠苦练成功，像一个战士。”其实，这样说也不完全对。梅西也非常努力，C罗也很有天赋。
+最有意思的是，他们两个人怎样看对方？多年以来，他们在西班牙一次又一次地对战。对手越强，自己就越不能停下来。C罗说过，他们互相尊重，有这样的对手，让他变得更好。
+也许，我们问错了问题。不是“谁更伟大”，而是“如果没有对方，他们还会这么伟大吗？”
+你的身边，有没有一个总是比你好一点点的人？别急着讨厌这个人，也许，对方正是帮助你进步的人。
+?作者认为梅西和C罗的关系怎么样？|他们互相讨厌|他们因为有对方而变得更好|他们从来没有比赛过|1
+!互相|hù xiāng|each other; mutually|他们虽然是对手，却互相尊重。
+&你支持谁？请用两个事实和一个理由说服别人。
+>fb-ronaldo,fb-messi-final
+#Olympics.com: Messi and the 2022 World Cup final|https://olympics.com/en/news/lionel-messi-world-cup-final-trophy-argentina-france-2022-penalties
+#CBS Sports: Ronaldo confirms 2026 World Cup will be his last|https://www.cbssports.com/soccer/news/cristiano-ronaldo-2026-world-cup-last-appearance-portugal-national-team/
+=梅西|Lionel Messi;C罗|Cristiano Ronaldo;总能|can always|zǒng néng;为这个问题|over this question|wèi zhè ge wèn tí;金球奖|the Ballon d'Or;世界杯|the World Cup;国家队|national team;联赛|league;踢法|style of play;粘在|to stick to|zhān zài;天才|genius;天赋|talent; natural gift;艺术家|artist;战士|warrior;对战|to play against each other;苦练|to train hard;吵起来|to start arguing;讨厌|to dislike; to hate;意大利|Italy;西班牙|Spain;高大|tall and big;对方|the other person;一百四十多|over one hundred and forty;一点点|a little bit;多年以来|for many years;拿过|has won;看不见|cannot see;进球|to score;跳得|jump (in a certain way)
+
+@fb-ronaldo-sleep|soccer|1|C罗的秘密武器：睡觉|Ronaldo's secret weapon: sleep
+2026年，四十一岁的C罗第六次参加世界杯。大部分球员在这个年纪，早就退休了。他是怎么做到的？
+是因为他练得比别人多吗？是的，但这只是一半的答案。另一半，你可能想不到：他很认真地休息。
+年轻的时候，C罗在曼联认识了一位“睡眠教练”。这位教练告诉球员们，训练的时候，身体其实在变累；睡觉的时候，身体才会修复，慢慢变强。
+所以，对C罗来说，睡觉不是浪费时间，而是训练的一部分。教练还建议，睡觉以前要放下手机，让大脑安静下来。
+吃东西他也很小心，比赛以前从来不吃得太饱。
+想踢得更好、学得更快吗？也许第一步不是多练一个小时，而是今天晚上早一点睡觉。
+?为什么睡觉也是训练的一部分？|因为睡觉时身体会修复|因为睡觉时可以想比赛|因为教练不让球员起床|0
+!浪费时间|làng fèi shí jiān|to waste time|睡觉不是浪费时间，而是训练的一部分。
+&你每天睡几个小时？够不够？怎样可以睡得更好？
+>rb-loop,fb-rivals
+#Sky Sports: The man who helped Cristiano Ronaldo sleep|https://www.skysports.com/football/news/11096/11056726/meet-the-man-who-has-helped-cristiano-ronaldo-thierry-henry-and-sergio-aguero-sleep
+#Fox Sports: Ronaldo to make sixth World Cup appearance|https://www.foxsports.com/stories/soccer/portugals-cristiano-ronaldo-to-make-sixth-world-cup-appearance
+=C罗|Cristiano Ronaldo;另一半|the other half;世界杯|the World Cup;退休|to retire;曼联|Manchester United;睡眠教练|sleep coach;修复|to repair; to recover;吃得太饱|to eat until too full|chī de tài bǎo;武器|weapon;练得|train (in a certain way);变强|to become stronger;变累|to become tired;放下|to put down;安静下来|to calm down|ān jìng xià lái;四十一|forty-one;多练|to practise more;一位|one (polite)

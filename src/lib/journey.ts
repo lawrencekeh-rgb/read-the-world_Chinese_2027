@@ -39,6 +39,7 @@ export const BADGES: Badge[] = [
   { id: 'soccer', mark: '球', strand: 'soccer', en: 'Both halves', how: 'Read 2 soccer articles', goal: 2, got: s => inStrand(s, 'soccer') },
   { id: 'science', mark: '探', strand: 'science', en: 'Deep explorer', how: 'Read 5 science and mystery articles', goal: 5, got: s => inStrand(s, 'science') },
   { id: 'ninety', mark: '全', strand: 'soccer', en: 'Full ninety', how: 'Read 7 soccer articles', goal: 7, got: s => inStrand(s, 'soccer') },
+  { id: 'europe', mark: '欧', strand: 'soccer', en: 'European tour', how: 'Read 14 soccer articles', goal: 14, got: s => inStrand(s, 'soccer') },
   { id: 'future', mark: '未', strand: 'future', en: 'Visionary', how: 'Read 7 future articles', goal: 7, got: s => inStrand(s, 'future') },
   { id: 'saver', mark: '词', en: 'Word hunter', how: 'Save 25 words', goal: 25, got: s => s.words.length },
   { id: 'known', mark: '记', en: 'Locked in', how: 'Know 25 words for good', goal: 25, got: s => s.words.filter(w => w.gap >= KNOWN_GAP).length },
