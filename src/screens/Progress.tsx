@@ -75,6 +75,11 @@ export function Progress() {
       <div className="weights">{COMPS.map(c => <div key={c.id}><label htmlFor={'w' + c.id}>{c.en}, %</label><input id={'w' + c.id} type="number" min="0" max="100" value={s.weights[c.id]} onChange={e => { const v = Math.min(100, Math.max(0, +e.target.value || 0)); set(d => ({ weights: { ...d.weights, [c.id]: v } })) }} /></div>)}</div>
       {total !== 100 && <p className="note">These add up to {total}%, not 100%.</p>}</details>
 
+    <h2>Your name</h2>
+    <label htmlFor="myname">Name shown on Today</label>
+    <input id="myname" autoComplete="off" maxLength={30} value={s.settings.name ?? ''} onChange={e => { const name = e.target.value; set(d => ({ settings: { ...d.settings, name } })) }} />
+    <p className="fine">Saved with your own data, and included in backups you export. Clear it to remove the greeting.</p>
+
     <h2>Backup</h2>
     <p>{cloud === 'on' ? 'Your data is saved on this device, with a private copy in your Claude account.' : cloud === 'failed' ? 'Your data is saved on this device, but the copy in your Claude account isn’t updating. Export a backup to be safe.' : 'Your data is saved only on this device. Export a backup now and then.'} {s.backupAt && `Last export: ${short(s.backupAt)}.`}</p>
     <div className="row"><button className="btn" onClick={exportAll}>Export backup</button>

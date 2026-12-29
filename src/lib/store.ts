@@ -9,7 +9,8 @@ export interface Score { id: string; date: string; comp: Comp; score: number; ma
 export interface Mine { id: string; title: string; text: string; added: string }
 export interface Question { id: string; text: string; date: string }
 export interface State {
-  v: 1; savedAt: number; settings: { pinyin: boolean; size: number }
+  v: 1; savedAt: number; /** name: undefined until asked, '' if skipped. It stays in saved data and never in the code. */
+  settings: { pinyin: boolean; size: number; name?: string }
   reads: Record<string, { date: string; chars: number }>
   words: Card[]; sessions: Session[]; scores: Score[]; mine: Mine[]; questions: Question[]
   drafts: Record<string, string>; weights: Record<Comp, number>; backupAt: string; gone: string[]
@@ -36,7 +37,7 @@ export function clean(x: unknown): State | null {
   const s = isObj(x.settings) ? x.settings : {}, w = isObj(x.weights) ? x.weights : {}
   return {
     v: 1, savedAt: num(x.savedAt) ? x.savedAt as number : 0,
-    settings: { pinyin: s.pinyin === true, size: num(s.size) ? Math.min(30, Math.max(17, s.size as number)) : 21 },
+    settings: { pinyin: s.pinyin === true, size: num(s.size) ? Math.min(30, Math.max(17, s.size as number)) : 21, ...(str(s.name) ? { name: (s.name as string).slice(0, 30) } : {}) },
     reads: Object.fromEntries(Object.entries(x.reads).filter(([, r]) => isObj(r) && str(r.date) && num(r.chars))) as State['reads'],
     words: list<Card>('words', r => str(r.w) && str(r.p) && str(r.m) && str(r.due) && num(r.gap) && num(r.ease)),
     sessions: list<Session>('sessions', r => str(r.week) && str(r.date) && String(r.kind) in PLAN),
@@ -60,7 +61,7 @@ export function merge(a: State, b: State): State {
   const words = new Map(o.words.map(w => [w.id, w]))
   for (const w of n.words) { const p = words.get(w.id); if (!p || (w.upd ?? 0) >= (p.upd ?? 0)) words.set(w.id, w) }
   return {
-    ...n, gone, reads: { ...o.reads, ...n.reads }, drafts: { ...o.drafts, ...n.drafts },
+    ...n, gone, settings: { ...n.settings, ...(n.settings.name || o.settings.name === undefined ? {} : { name: o.settings.name }) }, reads: { ...o.reads, ...n.reads }, drafts: { ...o.drafts, ...n.drafts },
     words: [...words.values()].filter(w => !dead.has('w:' + w.id + ':' + w.added)),
     sessions: join(n.sessions, o.sessions), scores: join(n.scores, o.scores), mine: join(n.mine, o.mine), questions: join(n.questions, o.questions),
   }

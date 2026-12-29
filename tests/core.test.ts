@@ -36,6 +36,13 @@ describe('saved data', () => {
     const x = S.clean({ ...S.empty(), scores: [{ id: 'a', max: 0 }, { id: 'b', comp: 'oral', date: '2027-01-01', score: 1, max: 2, mistake: '', next: '' }] })
     expect(x!.scores.map(s => s.id)).toEqual(['b'])
   })
+  it('keeps a name through backup, and tells skipped from not asked', () => {
+    const named = { ...S.empty(), savedAt: 1, settings: { pinyin: false, size: 21, name: 'Sam' } }
+    expect(S.clean(JSON.parse(JSON.stringify(named)))!.settings.name).toBe('Sam')
+    expect(S.clean(S.empty())!.settings.name).toBeUndefined()
+    expect(S.merge({ ...S.empty(), savedAt: 2 }, named).settings.name).toBe('Sam')
+    expect(S.merge({ ...S.empty(), savedAt: 2, settings: { pinyin: false, size: 21, name: '' } }, S.empty()).settings.name).toBe('')
+  })
   it('merges two copies without losing or reviving records', () => {
     const w = (id: string, upd: number, gap = 0) => ({ ...newCard({ w: id, p: '', m: '' }, '2027-01-01'), upd, gap })
     const a = { ...S.empty(), savedAt: 2, words: [w('甲', 1), w('乙', 5, 3)], reads: { x: { date: 'd', chars: 1 } }, gone: ['w:丙:2027-01-01', 'q1'] }

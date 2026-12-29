@@ -19,6 +19,8 @@ export function Today() {
   const [first] = useState(last)
   const key = 'w-' + wk, topic = s.drafts[key + '-q'] || first?.discuss
   const t = weekTasks(topic), draft = s.drafts[key] ?? ''
+  const [name, setName] = useState('')
+  const call = (n: string) => set(d => ({ settings: { ...d.settings, name: n.trim() } }))
   const [open, setOpen] = useState<Kind | null>(null)
   const listen = ARTICLES.find(a => !s.reads[a.id] && a.level === 1 && a.id !== next?.id) ?? ARTICLES.find(a => a.level === 1)!
   const start: Record<Kind, () => void> = {
@@ -29,6 +31,7 @@ export function Today() {
     <header className="hero">
       <div className="pitch">
         <h1 className="disp" lang="zh-Hans">读世界</h1>
+        {s.settings.name && <p className="hello"><span lang="zh-Hans">你好，</span>{s.settings.name}<span lang="zh-Hans">！</span></p>}
         {next ? <>
           <p>Next up in {STRANDS[next.strand].en}</p>
           <h2 lang="zh-Hans"><a href={'#a-' + next.id}>{next.title}</a></h2>
@@ -42,6 +45,11 @@ export function Today() {
       <Island s={s} />
     </header>
     <section className="page">
+      {s.settings.name === undefined && <form className="ask" onSubmit={e => { e.preventDefault(); if (name.trim()) call(name) }}>
+        <label htmlFor="name">What should we call you?</label>
+        <div className="inline"><input id="name" autoComplete="off" maxLength={30} value={name} onChange={e => setName(e.target.value)} />
+          <button className="btn">Save name</button><button type="button" className="btn line" onClick={() => call('')}>Skip</button></div>
+        <p className="fine">Your name is saved with your own data and isn’t shown to anyone else who opens this link.</p></form>}
       <h2>This week <small>{short(wk)} to {short(addDays(wk, 6))}</small></h2>
       <ul className="week">{ROWS.map(([k, zh, en, mins]) => {
         const n = count(s, k), goal = PLAN[k]
