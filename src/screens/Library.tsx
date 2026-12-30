@@ -5,14 +5,18 @@ import { get, remove, set, uid, useStore } from '../lib/store'
 import { isNew } from '../lib/journey'
 import { go } from '../App'
 
+const KEYS = Object.keys(STRANDS) as Strand[]
 export function Library() {
   const s = useStore()
-  const [strand, setStrand] = useState<Strand | ''>(''), [level, setLevel] = useState(0), [q, setQ] = useState(''), [adding, setAdding] = useState(false)
+  const [level, setLevel] = useState(0), [q, setQ] = useState(''), [adding, setAdding] = useState(false)
   const [msg, setMsg] = useState(''), [ask, setAsk] = useState('')
   const title = s.drafts['add-title'] ?? '', text = s.drafts['add-text'] ?? ''
   const draft = (k: string, v: string) => set(d => ({ drafts: { ...d.drafts, [k]: v } }))
-  const list = ARTICLES.filter(a => (!strand || a.strand === strand) && (!level || a.level === level) &&
+  const list = ARTICLES.filter(a => (!level || a.level === level) &&
     (!q || (a.title + a.en + STRANDS[a.strand].en).toLowerCase().includes(q.toLowerCase())))
+  // Categories he has opened stay open next time. Searching shows every match.
+  const open = s.settings.open ?? [], finding = !!q || !!level
+  const show = (o: string[]) => set(d => ({ settings: { ...d.settings, open: o } }))
   const keep = (t: string, body: string) => { const id = uid(); set(d => ({ mine: [{ id, title: t, text: body, added: iso() }, ...d.mine] })); return id }
   const files = async (l: FileList | null) => {
     let ok = 0
@@ -24,18 +28,21 @@ export function Library() {
   }
   return <section className="page">
     <div className="top"><h1 className="disp" lang="zh-Hans">阅读</h1><button className="btn sun" onClick={() => go('a-' + surprise(get()).id)}>Surprise me</button></div>
-    <div className="chips" role="group" aria-label="Topic">
-      <button aria-pressed={!strand} onClick={() => setStrand('')}>All</button>
-      {(Object.keys(STRANDS) as Strand[]).map(k => <button key={k} className={k} aria-pressed={strand === k} onClick={() => setStrand(strand === k ? '' : k)}><i lang="zh-Hans">{STRANDS[k].mark}</i>{STRANDS[k].en}</button>)}
-    </div>
     <div className="filters">
       <div className="chips" role="group" aria-label="Length">{[1, 2, 3].map(l => <button key={l} aria-pressed={level === l} onClick={() => setLevel(level === l ? 0 : l)}>{LEVELS[l as 1]}</button>)}</div>
       <input id="find" type="search" placeholder="Search titles" aria-label="Search titles" value={q} onChange={e => setQ(e.target.value)} />
     </div>
-    <ul className="shelf">{list.map(a => <li key={a.id} className={a.strand + (s.reads[a.id] ? ' read' : '')}>
-      <a href={'#a-' + a.id}><i lang="zh-Hans" aria-hidden="true">{STRANDS[a.strand].mark}</i>
-        <b lang="zh-Hans">{a.title}</b><span>{a.en}</span><small>{isNew(s, a.id, iso()) && <em>New</em>}{s.reads[a.id] ? 'Read' : LEVELS[a.level]}, {a.chars} characters</small></a></li>)}</ul>
-    {!list.length && <p>No article matches. Clear the search or choose another topic.</p>}
+    {!finding && <button className="btn line" onClick={() => show(open.length ? [] : KEYS)}>{open.length ? <><span lang="zh-Hans">全藏</span> Hide all</> : <><span lang="zh-Hans">全显</span> Show all</>}</button>}
+    {KEYS.map(k => { const l = list.filter(a => a.strand === k), on = finding || open.includes(k), fresh = l.filter(a => isNew(s, a.id, iso())).length
+      return l.length > 0 && <section key={k} className={'group ' + k}>
+        <h2><button aria-expanded={on} disabled={finding} onClick={() => show(on ? open.filter(x => x !== k) : [...open, k])}>
+          <i lang="zh-Hans" aria-hidden="true">{STRANDS[k].mark}</i><span><b>{STRANDS[k].en}</b><small>{finding ? `${l.length} found` : `${l.filter(a => s.reads[a.id]).length} of ${l.length} read`}{!on && fresh > 0 && <em>{fresh} new</em>}</small></span>
+          {!finding && <span className="flip"><span lang="zh-Hans">{on ? '藏' : '显'}</span> {on ? 'Hide' : 'Show'}</span>}</button></h2>
+        {on && <ul className="shelf">{l.map(a => <li key={a.id} className={a.strand + (s.reads[a.id] ? ' read' : '')}>
+          <a href={'#a-' + a.id}><i lang="zh-Hans" aria-hidden="true">{STRANDS[a.strand].mark}</i>
+            <b lang="zh-Hans">{a.title}</b><span>{a.en}</span><small>{isNew(s, a.id, iso()) && <em>New</em>}{s.reads[a.id] ? 'Read' : LEVELS[a.level]}, {a.chars} characters</small></a></li>)}</ul>}
+      </section> })}
+    {!list.length && <p>No article matches. Clear the search or choose another length.</p>}
 
     <div className="two">
       <section><h2>My articles</h2>

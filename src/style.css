@@ -105,3 +105,8 @@ details{border-top:2px solid var(--line);padding-top:6px}summary{min-height:44px
 .talk{background:var(--panel);border-radius:8px;padding:18px;display:grid;gap:8px}
 .weeks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;align-items:end}.weeks li{display:grid;justify-items:center;align-content:end;gap:3px}.weeks i{width:100%;max-width:34px;background:var(--link);border-radius:4px 4px 0 0}.weeks b{font-size:14px}.weeks small{height:20px;white-space:nowrap}
 .log2 details{border:0;border-bottom:1px solid var(--line);padding:6px 0 10px}.log2 summary{gap:12px}.log2 summary::before{content:none}.log2 summary>span{flex:1}.log2 summary i{flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:5px;background:var(--c);color:var(--night);font:700 19px var(--zh)}.log2 summary span span,.log2 summary>span{font-weight:400}.log2 summary b{font-size:18px}
+
+.page .group{gap:12px;margin:0}.group h2{font:inherit}.group h2 button{width:100%;min-height:64px;display:flex;align-items:center;gap:14px;padding:10px 12px;text-align:left;border:2px solid var(--line);border-radius:8px;background:none}.group h2 button:disabled{cursor:default}
+.group h2 [aria-expanded=true]{border-color:var(--c)}.group h2 i{flex:none;width:42px;height:42px;display:grid;place-items:center;border-radius:6px;background:var(--c);color:var(--night);font:400 26px Huang,var(--zh)}
+.group h2 button>span:not(.flip){flex:1;display:grid}.group h2 b{font-size:19px;line-height:1.3}.group h2 small{margin:0;font-size:14px}.group em{font:650 13px var(--ui);background:var(--sun);color:var(--night);border-radius:4px;padding:2px 7px;margin-left:8px}
+.flip{flex:none;font-weight:650;color:var(--link)}.shelf em{margin-left:0}
