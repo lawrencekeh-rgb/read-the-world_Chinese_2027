@@ -1,0 +1,282 @@
+{
+ "rb-founder": {
+  "about": "Two engineers noticed students having fun crashing cars in a physics program, and built a platform where players make their own worlds.",
+  "ask": "If you could design a Roblox game, what would it be like?",
+  "hear": "the physics software for schools, the old name DynaBlocks, and players creating rather than only playing."
+ },
+ "rb-robux": {
+  "about": "Robux has value for the same reason money does: people trust it. Prices depend on supply and demand, and “limited” offers can push us to buy.",
+  "ask": "Have you bought something you later felt wasn’t worth it? Why did you buy it?",
+  "hear": "trust, supply and demand, and the three questions to ask before buying."
+ },
+ "rb-earn": {
+  "about": "Young people can earn from Roblox games, but few make much. The skills they learn are the surer reward.",
+  "ask": "Which matters more, earning money or learning skills?",
+  "hear": "the age limit of 13, how little most people earn, and starting with a small game."
+ },
+ "rb-gravity": {
+  "about": "Gravity in a game is a number the computer uses, and designers can change it to make play more fun.",
+  "ask": "If you could change one law of physics, which would it be?",
+  "hear": "the Moon’s gravity being about one sixth of Earth’s, and real not always being fun."
+ },
+ "rb-code": {
+  "about": "Roblox uses a language called Luau. Computers follow instructions exactly, so fixing mistakes is a normal part of coding.",
+  "ask": "Which is harder, learning to code or learning Chinese? Why?",
+  "hear": "Lua meaning “moon” in Portuguese, and learning by correcting mistakes."
+ },
+ "rb-loop": {
+  "about": "Near wins, surprise rewards and friends make games hard to stop. Deciding how many rounds to play beforehand helps.",
+  "ask": "What helps you stop on time?",
+  "hear": "the three reasons, and stopping after a win."
+ },
+ "rb-scam": {
+  "about": "“Free Robux” sites try to steal passwords. If you’re caught out, change your password and tell an adult.",
+  "ask": "If a friend got this message, what would you tell them?",
+  "hear": "no free lunch, never sharing a password, and not feeling ashamed."
+ },
+ "hs-terracotta": {
+  "about": "In 1974, farmers digging a well found an army of clay soldiers made to guard China’s first emperor.",
+  "ask": "Should we open the emperor’s tomb? Why?",
+  "hear": "the well, about 8,000 soldiers with different faces, and the tomb still being closed."
+ },
+ "hs-xiangyu": {
+  "about": "General Xiang Yu sank his own boats so his soldiers had to win. Years later, he lost because he wouldn’t listen.",
+  "ask": "If you were Xiang Yu, would you sink the boats?",
+  "hear": "the boats, the broken pots, three days of food, and courage not being enough."
+ },
+ "hs-goujian": {
+  "about": "King Goujian lost everything, then worked patiently for about twenty years to win his country back.",
+  "ask": "Have you ever failed? How did you start again?",
+  "hear": "tasting something bitter to remember his defeat, good advisers, and patience."
+ },
+ "hs-fanli": {
+  "about": "Fan Li left at the height of success and became a rich merchant. His friend Wen Zhong stayed and was made to die.",
+  "ask": "If you were Wen Zhong and got that letter, would you leave or stay?",
+  "hear": "the bow being put away once the birds are gone, and buying cheap to sell later."
+ },
+ "hs-arrows": {
+  "about": "The famous story of Zhuge Liang “borrowing” arrows is fiction. The real event involved Sun Quan, who turned his boat to stop it tipping over.",
+  "ask": "Should films and novels be allowed to change history? What should the limits be?",
+  "hear": "Sun Quan, the boat tipping, and the difference between history and a novel."
+ },
+ "hs-zhenghe": {
+  "about": "Admiral Zheng He led seven huge voyages as far as East Africa. A giraffe they brought back was thought to be a mythical animal.",
+  "ask": "If you sailed with Zheng He, what job would you want on the ship?",
+  "hear": "the seven voyages, Malacca, the giraffe, and why the voyages stopped."
+ },
+ "hs-sg1942": {
+  "about": "Singapore fell in 1942 because of poor planning, weak air defence and a lack of water, though the defenders had more soldiers.",
+  "ask": "Why does a small country need to protect itself? What can students do?",
+  "hear": "the water supply, the name Syonan-to, and Total Defence Day on 15 February."
+ },
+ "hs-moon": {
+  "about": "The race to the Moon was driven by rivalry between the United States and the Soviet Union, but it changed how we see Earth.",
+  "ask": "Is competition good or bad for people? Give an example.",
+  "hear": "the first satellite, Gagarin, Kennedy’s promise, and seeing Earth from far away."
+ },
+ "yt-first": {
+  "about": "The first YouTube video was about 19 seconds of a man in front of elephants. Big things can start small.",
+  "ask": "If you made your first video, what would you film?",
+  "hear": "the zoo, the elephants, and not waiting until everything is ready."
+ },
+ "yt-money": {
+  "about": "YouTubers earn from adverts, sponsors and sales. The income is unsteady, and trust is easily broken.",
+  "ask": "Someone pays you to recommend a product you dislike. What do you do?",
+  "hear": "the 1,000 subscribers, trust being like glass, and labelling paid adverts."
+ },
+ "yt-algo": {
+  "about": "YouTube learns from what we click and watch. If we only see what we like, our view of the world gets narrow.",
+  "ask": "Look at your home page. What kind of person does it think you are?",
+  "hear": "the silkworm cocoon, and searching for unfamiliar topics."
+ },
+ "yt-click": {
+  "about": "Good titles make people curious without tricking them. Clickbait loses trust.",
+  "ask": "Give Fan Li’s story a title that is catchy but honest.",
+  "hear": "curiosity, and a title keeping its promise."
+ },
+ "yt-hook": {
+  "about": "Start with tension, a question or a promise. Storytellers have done this for thousands of years.",
+  "ask": "Write an exciting opening for the story of the curving free kick.",
+  "hear": "any of the three methods, and using them in compositions."
+ },
+ "yt-edit": {
+  "about": "In a famous experiment, the same face looked hungry or sad depending on the picture beside it. Editing and music shape how we feel.",
+  "ask": "Watch a favourite video without sound. What feels different?",
+  "hear": "the soup, the coffin, and asking whether the music is steering you."
+ },
+ "yt-ai": {
+  "about": "AI can make convincing videos, so check the source, look for other reports and be careful when a video makes you emotional.",
+  "ask": "If a friend shared a fake video, how would you tell them?",
+  "hear": "checking elsewhere being better than staring at the picture."
+ },
+ "yt-copy": {
+  "about": "Naming the singer isn’t the same as having permission. Use your own work, free music, or ask first.",
+  "ask": "What is the difference between imitating and copying?",
+  "hear": "permission, and respecting other people’s work."
+ },
+ "fb-curve": {
+  "about": "Roberto Carlos’s 1997 free kick bent because the ball was spinning. Distance made the curve sharper.",
+  "ask": "What is the best goal you’ve seen? Describe it.",
+  "hear": "spin, air on each side of the ball, and thousands of hours of practice."
+ },
+ "fb-cuju": {
+  "about": "Ancient Chinese soldiers trained with a ball game called cuju, but modern football’s rules came from Britain.",
+  "ask": "If you could add a rule to cuju, what would it be?",
+  "hear": "training soldiers, the hole in the goal, and the two games being separate."
+ },
+ "sc-blackhole": {
+  "about": "Near a black hole, gravity would stretch you like a noodle. Nobody knows what is inside.",
+  "ask": "If you could ask a black hole one question, what would it be?",
+  "hear": "the noodle, light being unable to escape, and time looking slower from outside."
+ },
+ "sc-float": {
+  "about": "Astronauts float because they are always falling around Earth, not because there is no gravity.",
+  "ask": "If you spent a day in space, what would you do? What would be a nuisance?",
+  "hear": "the falling lift, and gravity still being about 90 per cent."
+ },
+ "sc-ai": {
+  "about": "Chatbots guess the next likely word, so they can be confidently wrong. Check important facts.",
+  "ask": "What can AI help with, and what must you do yourself?",
+  "hear": "guessing the next word, and treating AI like a well-read but forgetful friend."
+ },
+ "sc-deep": {
+  "about": "The deepest sea is dark, cold and under huge pressure, yet fish live there, including one with its own light.",
+  "ask": "Would you rather explore space or the deep sea? Why?",
+  "hear": "Mount Everest fitting inside the trench, the snailfish and the anglerfish."
+ },
+ "sc-wow": {
+  "about": "In 1977 a telescope picked up a strong 72-second signal that is still unexplained. Not knowing keeps scientists curious.",
+  "ask": "Do you believe there is other life in the universe? Why?",
+  "hear": "the word “Wow!”, the hydrogen cloud idea, and not rushing to blame aliens."
+ },
+ "fb-istanbul": {
+  "about": "Liverpool were 3–0 down at half-time in the 2005 final, scored three in six minutes and won on penalties.",
+  "ask": "Have you ever come back from behind? What kept you going?",
+  "hear": "fans singing at half-time, Gerrard’s header, and scoring the first one first."
+ },
+ "fb-ronaldo": {
+  "about": "Ronaldo left his island home at about twelve. He was homesick and teased, but trained harder than anyone.",
+  "ask": "Which matters more, talent or hard work? Give an example.",
+  "hear": "crying from homesickness, his accent, and talent being like a seed."
+ },
+ "fb-modric": {
+  "about": "Modrić grew up as a war refugee playing in a hotel car park, was called too small, and won the Ballon d’Or in 2018.",
+  "ask": "What is one of your weaknesses? Which strength could make up for it?",
+  "hear": "the car park, playing with his brain, and Croatia reaching the final."
+ },
+ "fb-leicester": {
+  "about": "Leicester City won the 2016 league at odds of 5,000 to 1, through teamwork, effort and some luck.",
+  "ask": "Does success come more from effort or luck? Give an example.",
+  "hear": "Vardy’s factory job, and a small chance not being no chance."
+ },
+ "fb-penalty": {
+  "about": "Goalkeepers save more penalties by standing still, but they dive because doing nothing feels worse.",
+  "ask": "Have you ever done something useless because you were anxious?",
+  "hear": "fear of looking lazy, and stopping to think first."
+ },
+ "fb-offside": {
+  "about": "Cameras and a sensor in the ball help spot offside, but a human still decides.",
+  "ask": "Do you support using technology to help referees? Why?",
+  "hear": "the 2022 World Cup, the sensor, and fairness against excitement."
+ },
+ "fb-messi": {
+  "about": "Messi needed costly treatment as a small boy. Barcelona’s promise to sign him was written on a paper napkin.",
+  "ask": "Has anyone ever underestimated you? How did you prove yourself?",
+  "hear": "the napkin, his father’s impatience, and seeing what someone has rather than lacks."
+ },
+ "ft-visionary": {
+  "about": "Leonardo da Vinci and Arthur C. Clarke imagined parachutes and satellites early by observing, asking “what if” and writing ideas down.",
+  "ask": "Finish the sentence: “In twenty years, people could…”",
+  "hear": "the three habits, and being willing to be wrong."
+ },
+ "ft-mars": {
+  "about": "Mars is freezing and has no air to breathe. Getting along with the same few people may be the hardest part.",
+  "ask": "Would you go to Mars with the first group? Why?",
+  "hear": "carbon dioxide turned into oxygen, and volunteers living in a practice base."
+ },
+ "ft-flycar": {
+  "about": "Flying taxis have been tested, but safety, weather and price must be solved before people can use them.",
+  "ask": "What good and what problems would flying taxis bring to Singapore?",
+  "hear": "repeated delays, air traffic control, and whether ordinary people can afford them."
+ },
+ "ft-brain": {
+  "about": "A device in a paralysed man’s brain lets him move a computer’s pointer by thinking. It also raises privacy questions.",
+  "ask": "If healthy people could have this device, would you want one?",
+  "hear": "playing chess by thought, and who may see your brain’s signals."
+ },
+ "ft-fusion": {
+  "about": "Scientists are trying to copy how the Sun makes energy. A 2022 test was a breakthrough, but power stations are still far off.",
+  "ask": "If energy became cheap and clean, how would the world change?",
+  "hear": "the lasers, the tiny fuel, and the machine using far more power than it made."
+ },
+ "ft-newater": {
+  "about": "Singapore failed at recycling water in the 1970s, waited for better technology and launched NEWater in 2003.",
+  "ask": "What will Singapore most need to worry about in fifty years? What can we do now?",
+  "hear": "the early trial closing, the three cleaning steps, and planning ahead."
+ },
+ "ft-jobs": {
+  "about": "Some jobs will vanish and new ones will appear. Solving problems, teamwork and learning will always be useful.",
+  "ask": "Which problem in the world would you most like to solve?",
+  "hear": "repetitive jobs going first, and asking what problem to solve instead of what to be."
+ },
+ "fb-yamal": {
+  "about": "Yamal did homework during Euro 2024, passed his exams and won the tournament the day after turning 17.",
+  "ask": "Can students do well at both study and sport? How would you plan your time?",
+  "hear": "the exam result, the curling goal, and his birthday."
+ },
+ "fb-mbappe": {
+  "about": "Mbappé had posters of Ronaldo on his wall, treated his dream as a plan and later played for the same club.",
+  "ask": "Who is on your “wall”? What do you want to learn from them?",
+  "hear": "watching and learning, giving his bonus to sick children, and Real Madrid."
+ },
+ "fb-salah": {
+  "about": "As a teenager, Salah spent about nine hours a day travelling to training. He failed at Chelsea, then starred for Liverpool.",
+  "ask": "What goal would you give many hours a day to?",
+  "hear": "changing buses, the substitutes’ bench, and helping his village."
+ },
+ "fb-munich": {
+  "about": "A plane crash in 1958 killed 23 people, eight of them Manchester United players. Ten years later the rebuilt team won the European Cup.",
+  "ask": "When someone faces great trouble, how can we support them?",
+  "hear": "the manager’s ten years of rebuilding, Bobby Charlton, and remembering friends."
+ },
+ "fb-cruyff": {
+  "about": "Cruyff taught that football is about space and thinking, so small players can control a game. His ideas shaped Barcelona.",
+  "ask": "What in your studies or hobbies needs brains rather than strength?",
+  "hear": "the ball moving faster than people, and watching players without the ball."
+ },
+ "fb-invincibles": {
+  "about": "People laughed when Arsenal’s manager said his team could go a season unbeaten. One year later, they did.",
+  "ask": "Have you set a goal others thought impossible? What happened?",
+  "hear": "38 matches with no defeats, and saying it a year too early."
+ },
+ "fb-madrid": {
+  "about": "Real Madrid were two goals behind near the end of a 2022 semi-final, scored twice in about a minute and won.",
+  "ask": "Tell me about a time you kept going to the very last moment.",
+  "hear": "fans leaving early, Rodrygo’s two goals, and your own “89th minute”."
+ },
+ "fb-son": {
+  "about": "Son’s father made him practise basics for years before he played matches. He became a star with both feet.",
+  "ask": "Was his father’s method good? What would you do as coach?",
+  "hear": "the foundations of a house, learning German, and not everyone needing the same method."
+ },
+ "fb-kane": {
+  "about": "Arsenal let Kane go as a boy. He became a great scorer but waited until 31 for his first trophy.",
+  "ask": "What did you wait a long time to achieve? How did you encourage yourself?",
+  "hear": "loans to four clubs, people mocking him, and controlling practice rather than results."
+ },
+ "fb-messi-final": {
+  "about": "Messi lost finals, briefly quit his national team, won the 2022 World Cup and lost the 2026 final to Yamal’s Spain.",
+  "ask": "“Only winning matters.” Do you agree? Why?",
+  "hear": "the teacher’s letter, losing the first match in 2022, and the photo with baby Yamal."
+ },
+ "fb-rivals": {
+  "about": "Messi and Ronaldo have different strengths, and each pushed the other to improve.",
+  "ask": "Whom do you support? Persuade me with two facts and one reason.",
+  "hear": "trophies on both sides, mutual respect, and a rival helping you grow."
+ },
+ "fb-ronaldo-sleep": {
+  "about": "Ronaldo was still playing at the World Cup at 41, partly because he treats sleep as part of training.",
+  "ask": "How many hours do you sleep? Is it enough? How could you sleep better?",
+  "hear": "the sleep coach, the body repairing itself, and putting the phone away."
+ }
+}

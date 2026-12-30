@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { iso, short } from '../lib/dates'
 import { COMPS, clean, get, merge, remove, set, uid, useStatus, useStore, type Comp, type Score } from '../lib/store'
+import { ShareBox } from '../ShareBox'
+import { useShare } from '../lib/share'
 import { average, byComp, pct, weakest } from '../lib/stats'
 
 function Trend({ l }: { l: Score[] }) {
@@ -52,7 +54,7 @@ export function Scores() {
 }
 
 export function Settings() {
-  const s = useStore(), { cloud } = useStatus()
+  const s = useStore(), { cloud } = useStatus(), sharing = useShare()
   const [msg, setMsg] = useState(''), [text, setText] = useState(''), [saver, setSaver] = useState<any>(null), [paste, setPaste] = useState('')
   useEffect(() => { (window as any).claude?.use?.('downloads').then(setSaver, () => {}) }, [])
   const inClaude = !!(window as any).claude
@@ -79,8 +81,10 @@ export function Settings() {
     <input id="myname" autoComplete="off" maxLength={30} value={s.settings.name ?? ''} onChange={e => { const name = e.target.value; set(d => ({ settings: { ...d.settings, name } })) }} />
     <p className="fine">Saved with your own data, and included in backups you export. Clear it to remove the greeting.</p>
 
+    <ShareBox />
+
     <h2>Backup</h2>
-    <p>{cloud === 'on' ? 'Your data is saved on this device, with a private copy in your Claude account.' : cloud === 'failed' ? 'Your data is saved on this device, but the copy in your Claude account isn’t updating. Export a backup to be safe.' : 'Your data is saved only on this device. Export a backup now and then.'} {s.backupAt && `Last export: ${short(s.backupAt)}.`}</p>
+    <p>{cloud === 'on' ? 'Your data is saved on this device, with a private copy in your Claude account.' : cloud === 'failed' ? 'Your data is saved on this device, but the copy in your Claude account isn’t updating. Export a backup to be safe.' : sharing.code ? 'Your data is saved on this device. Your parent’s page holds only the summary listed above, so export a backup now and then.' : 'Your data is saved only on this device. Export a backup now and then.'} {s.backupAt && `Last export: ${short(s.backupAt)}.`}</p>
     <div className="row"><button className="btn" onClick={exportAll}>Export backup</button>
       <label className="btn line file">Import backup<input type="file" accept=".json,application/json" onChange={e => { e.target.files?.[0]?.text().then(importText); e.target.value = '' }} /></label></div>
     <p role="status">{msg}</p>

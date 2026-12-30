@@ -83,6 +83,7 @@ export function set(f: (s: State) => Partial<State>) {
 }
 export const get = () => state
 const sub = (f: () => void) => { subs.add(f); return () => { subs.delete(f) } }
+export const watch = sub
 export const useStore = () => useSyncExternalStore(sub, () => state)
 globalThis.addEventListener?.('storage', e => {
   if (e.key !== KEY || !e.newValue) return

@@ -3,6 +3,7 @@ import { ARTICLES, LEVELS, STRANDS, suggest, surprise } from '../lib/articles'
 import { addDays, iso, monday, short } from '../lib/dates'
 import { isDue } from '../lib/srs'
 import { PLAN, count, set, tick, untick, useStore, type Kind } from '../lib/store'
+import { useShare } from '../lib/share'
 import { speakTask } from '../data/tasks'
 import { Island } from '../Island'
 import { charsRead, isNew, rank, run } from '../lib/journey'
@@ -14,7 +15,7 @@ const ROWS: [Kind, string, string, string][] = [
 
 export function Today() {
   const s = useStore(), next = suggest(s), due = s.words.filter(w => isDue(w)).length, wk = monday()
-  const t = speakTask()
+  const t = speakTask(), sharing = useShare()
   const r = rank(charsRead(s)), fresh = ARTICLES.filter(a => isNew(s, a.id, iso())), streak = run(s)
   const ticked = ROWS.reduce((n, [k]) => n + Math.min(PLAN[k], count(s, k)), 0), all = ROWS.reduce((n, [k]) => n + PLAN[k], 0)
   const [name, setName] = useState('')
@@ -69,6 +70,7 @@ export function Today() {
       })}</ul>
       <p className="pep">{ticked >= all ? 'Full week. Every session done, and the rest is up to you.' : ticked === 0 ? 'Start with one 15-minute read. That’s all today needs.' : `${ticked} of ${all} sessions done.`}{streak > 1 && ` You’re on a ${streak}-week run.`}</p>
       <p className="fine">Tap a square to tick it, and tap again to undo. Every Monday starts fresh, so missed sessions don’t pile up.</p>
+      {sharing.code && <p className="fine">Your reading progress is shared with a parent. <a href="#settings">See what’s shared</a></p>}
       {stale && <p className="note">It’s time for a backup. <a href="#settings">Export one from Settings</a>, so your words and scores are safe if this phone is lost.</p>}
     </section>
   </>

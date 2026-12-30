@@ -68,6 +68,17 @@ describe('progress is kept', () => {
     const o = S.clean(JSON.parse(JSON.stringify(old)))!
     expect(o.reads).toEqual(old.reads); expect(o.sessions).toEqual(old.sessions); expect(o.badges).toEqual({}); expect(earned(o)).toContain('first') })
 })
+describe('parent report', () => {
+  it('leaves out private things', async () => {
+    const { report } = await import('../src/lib/share')
+    const s = { ...S.empty(), settings: { pinyin: false, size: 21, name: 'SECRET' }, reads: { 'rb-code': { date: '2027-01-01', chars: 211 }, m1: { date: '2027-01-02', chars: 50, own: true, title: 'SECRET' } },
+      questions: [{ id: 'q', text: 'SECRET', date: '' }], mine: [{ id: 'm1', title: 'SECRET', text: 'SECRET', added: '' }], drafts: { a: 'SECRET' }, words: [newCard({ w: 'SECRET', p: '', m: '' })],
+      scores: [{ id: 's', date: '', comp: 'oral' as const, score: 1, max: 2, mistake: 'SECRET', next: 'SECRET' }] }
+    const r = report(s); expect(JSON.stringify(r)).not.toContain('SECRET'); expect(r).not.toHaveProperty('scores')
+    expect(r.reads).toEqual([{ id: 'rb-code', date: '2027-01-01' }]); expect(r.own).toEqual(['2027-01-02']); expect(r.words).toBe(1); expect(r.weeks.length).toBe(12)
+  })
+  it('has notes for every article', async () => { const n = (await import('../content/parent.json')).default as Record<string, unknown>; for (const a of raw) expect(n[a.id], a.id).toBeTruthy() })
+})
 describe('articles', () => {
   it('has at least 30, each word with a meaning and marked pinyin', () => {
     expect(raw.length).toBeGreaterThanOrEqual(30)

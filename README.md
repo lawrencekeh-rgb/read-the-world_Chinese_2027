@@ -22,3 +22,6 @@ Every push to `main` tests and publishes the site. The app checks for a new vers
 
 ## Credits
 Dictionary: CC-CEDICT, CC BY-SA 4.0. Title font: ZCOOL QingKe HuangYou, SIL Open Font License (`src/assets/huang-OFL.txt`).
+
+## Parent page
+`parent.html` shows a summary of the reader's progress. It is off until the reader turns on **Settings > Share with a parent**, and the app always shows when it is on. It uses a free Firebase project: put its `projectId` and `apiKey` (public identifiers, not secrets) in `src/data/share-config.json`, publish `firestore.rules`, and enable Anonymous sign-in. With the config empty, the feature is hidden. Every new article needs an entry in `content/parent.json`.
