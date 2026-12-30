@@ -13,9 +13,9 @@ export function Library() {
   const title = s.drafts['add-title'] ?? '', text = s.drafts['add-text'] ?? ''
   const draft = (k: string, v: string) => set(d => ({ drafts: { ...d.drafts, [k]: v } }))
   const list = ARTICLES.filter(a => (!level || a.level === level) &&
-    (!q || (a.title + a.en + STRANDS[a.strand].en).toLowerCase().includes(q.toLowerCase())))
-  // Categories he has opened stay open next time. Searching shows every match.
-  const open = s.settings.open ?? [], finding = !!q || !!level
+    (!q.trim() || (a.title + a.en + STRANDS[a.strand].en).toLowerCase().includes(q.trim().toLowerCase())))
+  // Categories he has opened stay open next time, whatever length is chosen. Only a typed search shows every match.
+  const open = s.settings.open ?? [], finding = !!q.trim()
   const show = (o: string[]) => set(d => ({ settings: { ...d.settings, open: o } }))
   const keep = (t: string, body: string) => { const id = uid(); set(d => ({ mine: [{ id, title: t, text: body, added: iso() }, ...d.mine] })); return id }
   const files = async (l: FileList | null) => {
