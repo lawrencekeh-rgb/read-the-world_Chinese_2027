@@ -1,31 +1,25 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { STRANDS, byId, textOf } from '../lib/articles'
 import { iso } from '../lib/dates'
 import { charsRead, earned, rank } from '../lib/journey'
 import { Win } from '../Win'
+import { Chinese } from '../Chinese'
 import { split } from '../lib/dict'
 import { newCard } from '../lib/srs'
 import { canSpeak, speak, stop } from '../lib/speak'
-import { count, dropWord, get, set, tick, useStore } from '../lib/store'
+import { count, get, set, tick, useStore } from '../lib/store'
 import type { Tok, Word } from '../lib/tokenise.js'
 
-const SHUT = /^[，。！？；：、”’」》）.,!?;:)…]*/, OPEN = /[“‘「《（(]+$/
 type Body = { paras: Tok[][]; words: Word[] }
 export function Reader({ id, mode }: { id: string; mode: 'a' | 'listen' | 'mine' }) {
   const s = useStore(), a = mode === 'mine' ? undefined : byId(id), mine = mode === 'mine' ? s.mine.find(m => m.id === id) : undefined
   const [split_, setSplit] = useState<Body | null>(null), [failed, setFailed] = useState(false)
-  const [pick, setPick] = useState<{ w: Word; ex: string } | null>(null)
   const [hidden, setHidden] = useState(mode === 'listen'), [playing, setPlaying] = useState(false), [slow, setSlow] = useState(false)
   const [win, setWin] = useState<{ badges: string[]; up: boolean } | null>(null)
   const [answer, setAnswer] = useState<number | null>(null)
-  const back = useRef<HTMLElement | null>(null)
   const text = mine?.text
   useEffect(() => { if (text) { setFailed(false); split(text).then(setSplit, () => setFailed(true)) } }, [text])
   useEffect(() => stop, [])
-  useEffect(() => {
-    const f = (e: KeyboardEvent) => { if (e.key === 'Escape') { setPick(null); back.current?.focus() } }
-    addEventListener('keydown', f); return () => removeEventListener('keydown', f)
-  }, [])
   const body: Body | null = a ?? split_, title = a?.title ?? mine?.title
   if (!title) return <section className="page"><h1>Article not found</h1><p>It may have been deleted. <a href="#read">Choose another one</a>.</p></section>
   const lines = body ? textOf(body) : []
@@ -35,14 +29,6 @@ export function Reader({ id, mode }: { id: string; mode: 'a' | 'listen' | 'mine'
   const done = !!s.reads[id]
 
   const save = (w: Word, ex: string) => set(d => ({ words: d.words.some(x => x.id === w[0]) ? d.words : [...d.words, newCard({ w: w[0], p: w[1], m: w[2], ex, from: title })] }))
-  const sentence = (toks: Tok[], i: number) => {
-    const str = (l: Tok[]) => l.map(t => typeof t === 'number' ? body!.words[t][0] : t).join('')
-    const stops = /[。！？]/, whole = str(toks), at = str(toks.slice(0, i)).length
-    let from = at, to = at
-    while (from > 0 && !stops.test(whole[from - 1])) from--
-    while (to < whole.length && !stops.test(whole[to])) to++
-    return whole.slice(from, to + 1).replace(/^[”」’]+/, '').trim()
-  }
   const finish = () => {
     const before = rank(charsRead(get())).now
     set(d => ({ reads: { ...d.reads, [id]: d.reads[id] ?? { date: iso(), chars, title, ...(a ? {} : { own: true }) } } }))
@@ -73,16 +59,7 @@ export function Reader({ id, mode }: { id: string; mode: 'a' | 'listen' | 'mine'
       </div>
       {mode === 'listen' && !canSpeak() && <p className="note">This device has no Chinese voice. Ask someone to read the article aloud to you, or add a Chinese voice in your phone’s settings.</p>}
       {hidden ? <div className="ears"><p lang="zh-Hans">先听，再回答问题。</p><p>Listen to the whole article, answer the question below, then show the text to check.</p></div>
-        : body ? <div className={'text' + (pinyin ? ' py' : '')} lang="zh-Hans" style={{ fontSize: size }}>
-          {body.paras.map((p, i) => <p key={i}>{p.map((t, j) => {
-            // Punctuation travels with its word, so no line starts with a comma or ends with an opening quote.
-            const before = p[j - 1], after = p[j + 1]
-            if (typeof t === 'string') return t.slice(j ? t.match(SHUT)![0].length : 0).replace(j < p.length - 1 ? OPEN : /$^/, '')
-            const pre = typeof before === 'string' ? before.slice(j > 1 ? before.match(SHUT)![0].length : 0).match(OPEN)?.[0] : '', post = typeof after === 'string' ? after.match(SHUT)![0] : ''
-            const w = body.words[t]
-            return <span key={j} className="nb">{pre}<button className={'w' + (saved.has(w[0]) ? ' kept' : '') + (pick?.w === w ? ' at' : '')} onClick={e => { back.current = e.currentTarget; setPick({ w, ex: sentence(p, j) }) }}>
-              {pinyin && w[1] ? <ruby>{w[0]}<rt>{w[1]}</rt></ruby> : w[0]}</button>{post}</span>
-          })}</p>)}</div>
+        : body ? <Chinese body={body} from={title} />
           : failed ? <><p className="note">The dictionary didn’t load, so words can’t be tapped yet. Go online and open this article again.</p>
             <div className="text" lang="zh-Hans" style={{ fontSize: size }}>{text!.split(/\n+/).map((p, i) => <p key={i}>{p}</p>)}</div></>
             : <p role="status">Preparing the words. The first time needs a 3 MB download…</p>}
@@ -104,12 +81,5 @@ export function Reader({ id, mode }: { id: string; mode: 'a' | 'listen' | 'mine'
         <details><summary>Where the facts come from</summary><ul>{a.sources.map(x => <li key={x.u}><a href={x.u} target="_blank" rel="noopener">{x.n}</a></li>)}</ul></details>
       </>}
     </div>
-    {pick && <aside className="sheet" role="dialog" aria-label={`Meaning of ${pick.w[0]}`}>
-      <div><h2 lang="zh-Hans">{pick.w[0]}</h2><p><b>{pick.w[1]}</b></p><p>{pick.w[2] || 'Not in the dictionary. It may be a name.'}</p></div>
-      <div className="row">{canSpeak() && <button className="btn line" onClick={() => speak([pick.w[0]], 0.7)}>Hear it</button>}
-        {saved.has(pick.w[0]) ? <button className="btn line" onClick={() => dropWord(saved.get(pick.w[0])!)}>Remove word</button>
-          : <button className="btn sun" onClick={() => save(pick.w, pick.ex)}>Save word</button>}
-        <button className="btn line" autoFocus onClick={() => { setPick(null); back.current?.focus() }}>Close</button></div>
-    </aside>}
   </article>
 }

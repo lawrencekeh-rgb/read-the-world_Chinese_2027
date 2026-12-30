@@ -12,6 +12,6 @@ export function Win({ id, chars, badges, up }: { id: string; chars: number; badg
     {byId(id) && <Island s={s} pop={id} />}
     {badges.map(b => BADGES.find(x => x.id === b)!).map(b => <div className="got" key={b.id}><Cube mark={b.mark} strand={b.strand} on /><p><b>Badge earned: {b.en}</b><br />{b.how}</p></div>)}
     <p>{r.next ? `${r.left.toLocaleString('en-SG')} characters to ${r.next.en}.` : 'You hold the top rank.'} {near && `Closest badge: ${near.en}, ${near.got(s)} of ${near.goal}.`}</p>
-    <div className="row">{next && <a className="btn sun" href={'#a-' + next.id}>Next: <span lang="zh-Hans">{next.title}</span></a>}<a className="btn ghost" href="#progress">See my progress</a></div>
+    <div className="row">{next && <a className="btn sun" href={'#a-' + next.id}>Next: <span lang="zh-Hans">{next.title}</span></a>}{byId(id) && <a className="btn ghost" href={'#play-gap-' + id}>Quick challenge</a>}<a className="btn ghost" href="#progress">See my progress</a></div>
   </section>
 }

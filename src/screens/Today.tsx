@@ -51,6 +51,7 @@ export function Today() {
         <p className="fine">Your name is saved with your own data and isn’t shown to anyone else who opens this link.</p></form>}
       {fresh.length > 0 && <div className="fresh"><h2>{fresh.length === 1 ? 'A new article has landed' : `${fresh.length} new articles have landed`}</h2>
         <ul>{fresh.slice(0, 3).map(a => <li key={a.id}><a lang="zh-Hans" href={'#a-' + a.id}>{a.title}</a></li>)}</ul></div>}
+      <a className="quick" href="#play"><b><span className="disp" lang="zh-Hans">挑战</span> Today’s challenge</b><span>{s.plays.some(p => p.date === iso()) ? 'Done for today. Play another if you like.' : 'About 3 minutes, or explore Level Zero.'}</span></a>
       <h2>This week <small>{short(wk)} to {short(addDays(wk, 6))}</small></h2>
       <ul className="week">{ROWS.map(([k, zh, en, mins]) => {
         const n = count(s, k), goal = PLAN[k]

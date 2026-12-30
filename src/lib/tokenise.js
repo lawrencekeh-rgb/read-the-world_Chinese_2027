@@ -15,7 +15,7 @@ export function parseDict(text) {
 }
 
 // Segments that look like dictionary words but are nearly always two separate words.
-const APART = new Set(['中的', '个人', '供人', '人为', '一下子'])
+const APART = new Set(['中的', '个人', '供人', '人为', '一下子', '得很'])
 
 function segment(run, dict) {
   if (typeof Intl === 'undefined' || !Intl.Segmenter) return [run]

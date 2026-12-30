@@ -31,7 +31,7 @@
 块|kuài|piece; block
 听|tīng|to listen
 病|bìng|illness
-不过|bú guò|however; but
+不过|bù guò|however; but
 一直|yī zhí|all along; continuously
 由|yóu|by; from
 只|zhǐ|only; just
@@ -136,8 +136,7 @@
 向|xiàng|towards; to
 尽|jìn|to the full; used up
 受尽|shòu jìn|to suffer greatly
-过去|guò qù|the past
-过去|guò qu|over; past
+过去|guò qù|the past; (after a verb) over, across
 本事|běn shi|skill; ability
 范蠡|fàn lǐ|Fan Li, strategist and merchant
 中|zhōng|in; middle; among
@@ -399,3 +398,15 @@
 看清楚|kàn qīng chu|to see clearly
 小岛|xiǎo dǎo|small island
 进|jìn|to enter; to score (a goal)
+看了看|kàn le kàn|to take a look
+地方|dì fang|place
+一行|yī háng|a line (of words)
+不知道|bù zhī dào|don't know
+低下头|dī xià tóu|to lower one's head
+想不想|xiǎng bù xiǎng|want to or not
+往前|wǎng qián|forward
+一次|yī cì|once; one time
+跑过去|pǎo guò qù|to run over
+走过去|zǒu guò qù|to walk over
+建造|jiàn zào|to build
+扇|shàn|(measure word for doors and windows)

@@ -8,11 +8,14 @@ export interface Session { id: string; week: string; kind: Kind; date: string }
 export interface Score { id: string; date: string; comp: Comp; score: number; max: number; mistake: string; next: string }
 export interface Mine { id: string; title: string; text: string; added: string }
 export interface Question { id: string; text: string; date: string }
+export type Game = 'match' | 'gap' | 'order' | 'speed' | 'story'
+/** One finished activity. For speed, score is characters a minute; for a story, ref is story:ending. */
+export interface Play { id: string; date: string; game: Game; ref: string; score: number; max: number }
 export interface State {
   v: 1; savedAt: number; /** name: undefined until asked, '' if skipped. It stays in saved data and never in the code. */
   settings: { pinyin: boolean; size: number; name?: string; open?: string[] }
   reads: Record<string, { date: string; chars: number; own?: boolean; title?: string }>
-  words: Card[]; sessions: Session[]; scores: Score[]; mine: Mine[]; questions: Question[]
+  words: Card[]; sessions: Session[]; scores: Score[]; mine: Mine[]; questions: Question[]; plays: Play[]
   drafts: Record<string, string>; weights: Record<Comp, number>; badges: Record<string, string>; arrived: Record<string, string>; backupAt: string; gone: string[]
 }
 export const COMPS: { id: Comp; en: string; zh: string }[] = [
@@ -21,7 +24,7 @@ export const COMPS: { id: Comp; en: string; zh: string }[] = [
 export const PLAN: Record<Kind, number> = { read: 5, words: 4, speak: 1, listen: 1 }
 
 export const empty = (): State => ({
-  v: 1, savedAt: 0, settings: { pinyin: false, size: 21 }, reads: {}, words: [], sessions: [], scores: [], mine: [], questions: [],
+  v: 1, savedAt: 0, settings: { pinyin: false, size: 21 }, reads: {}, words: [], sessions: [], scores: [], mine: [], questions: [], plays: [],
   drafts: {}, weights: { writing: 30, reading: 35, oral: 25, listening: 10 }, badges: {}, arrived: {}, backupAt: '', gone: [] })
 export const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7)
 
@@ -45,6 +48,7 @@ export function clean(x: unknown): State | null {
     scores: list<Score>('scores', r => str(r.date) && num(r.score) && num(r.max) && (r.max as number) > 0 && COMPS.some(c => c.id === r.comp)),
     mine: list<Mine>('mine', r => str(r.title) && str(r.text)),
     questions: list<Question>('questions', r => str(r.text) && str(r.date)),
+    plays: list<Play>('plays', r => str(r.date) && str(r.game) && str(r.ref) && num(r.score) && num(r.max)),
     drafts: texts('drafts'), badges: texts('badges'), arrived: texts('arrived'),
     weights: Object.fromEntries(COMPS.map(c => [c.id, num(w[c.id]) ? w[c.id] : e.weights[c.id]])) as State['weights'],
     backupAt: str(x.backupAt) ? x.backupAt as string : '', gone: Array.isArray(x.gone) ? x.gone.filter(str) as string[] : [],
@@ -64,7 +68,7 @@ export function merge(a: State, b: State): State {
   return {
     ...n, gone, settings: { ...n.settings, ...(n.settings.name || o.settings.name === undefined ? {} : { name: o.settings.name }) }, reads: { ...o.reads, ...n.reads }, drafts: { ...o.drafts, ...n.drafts }, badges: { ...n.badges, ...o.badges }, arrived: { ...n.arrived, ...o.arrived },
     words: [...words.values()].filter(w => !dead.has('w:' + w.id + ':' + w.added)),
-    sessions: join(n.sessions, o.sessions), scores: join(n.scores, o.scores), mine: join(n.mine, o.mine), questions: join(n.questions, o.questions),
+    sessions: join(n.sessions, o.sessions), scores: join(n.scores, o.scores), mine: join(n.mine, o.mine), questions: join(n.questions, o.questions), plays: join(n.plays, o.plays),
   }
 }
 

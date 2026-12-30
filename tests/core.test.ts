@@ -79,6 +79,23 @@ describe('parent report', () => {
   })
   it('has notes for every article', async () => { const n = (await import('../content/parent.json')).default as Record<string, unknown>; for (const a of raw) expect(n[a.id], a.id).toBeTruthy() })
 })
+describe('challenges', () => {
+  it('make fair rounds from every article', async () => {
+    const G = await import('../src/lib/games'); const clean = (x: string) => x.replace(/\s/g, '')
+    for (const a of A.ARTICLES) {
+      const text = clean(A.textOf(a).join('')), p = G.pairs(a), g = G.gaps(a), o = G.orders(a)
+      expect(p.length, a.id).toBe(6); expect(new Set(p.map(x => x.m)).size, a.id).toBe(6)
+      expect(g.length, a.id).toBeGreaterThanOrEqual(3); expect(o.length, a.id).toBeGreaterThanOrEqual(2)
+      for (const x of g) { expect(new Set(x.options).size).toBe(3); expect(x.options).toContain(x.answer); expect(text).toContain(clean(x.before + x.answer + x.after)) }
+      for (const x of o) { expect(x.length).toBeGreaterThanOrEqual(4); expect(text).toContain(clean(x.join(''))) }
+    }
+  })
+  it('the story always leads to an ending, and all three can be reached', async () => {
+    const st = (await import('../src/data/stories.json')).default[0] as any, seen = new Set<string>(), go = (k: string) => { if (!seen.has(k)) { seen.add(k); st.nodes[k].choices.forEach((c: any) => go(c.to)) } }
+    go('start'); expect(seen.size).toBe(Object.keys(st.nodes).length); expect([...seen].filter(k => st.nodes[k].end).length).toBe(3)
+  })
+  it('keeps results in backups', () => { const p = { id: 'p', date: '2027-01-01', game: 'gap' as const, ref: 'rb-code', score: 4, max: 5 }; expect(S.clean(JSON.parse(JSON.stringify({ ...S.empty(), plays: [p] })))!.plays).toEqual([p]); const { plays, ...old } = S.empty(); expect(S.clean(old)!.plays).toEqual([]) })
+})
 describe('articles', () => {
   it('has at least 30, each word with a meaning and marked pinyin', () => {
     expect(raw.length).toBeGreaterThanOrEqual(30)

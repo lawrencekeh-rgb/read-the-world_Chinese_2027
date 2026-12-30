@@ -41,7 +41,11 @@ lines.sort((a, b) => a[3] - b[3])
 // Hand-checked readings and meanings come before everything else.
 const fixes = fs.readFileSync('content/dict/fixes.txt', 'utf8').trim().split('\n').map(l => l.split('|'))
 for (const f of fixes) if (f.length !== 3) throw Error('bad fix: ' + f.join('|'))
-const text = [...fixes, ...lines].map(l => l.slice(0, 3).join('\t')).join('\n')
+// A corrected word replaces the dictionary's versions that differ only in tone.
+const flat = s => s.normalize('NFD').replace(/[\u0300-\u036f\s]/g, '').toLowerCase()
+const fixed = new Set(fixes.filter(f => f[0].length > 1).map(f => f[0] + flat(f[1])))
+const kept = lines.filter(l => !fixed.has(l[0] + flat(l[1])))
+const text = [...fixes, ...kept].map(l => l.slice(0, 3).join('\t')).join('\n')
 fs.mkdirSync('public', { recursive: true })
 fs.writeFileSync('public/dict.txt', text)
 const dict = parseDict(text)
@@ -70,6 +74,24 @@ for (const f of fs.readdirSync('content').filter(f => f.endsWith('.txt')).sort()
     articles.push({ ...a, paras, words })
   }
 }
+const stories = fs.readdirSync('content/stories').sort().map(f => {
+  const [head, ...rest] = fs.readFileSync('content/stories/' + f, 'utf8').trim().split('\n'), [id, title, en] = head.slice(1).split('|')
+  const gloss = {}, said = {}, nodes = {}
+  let n
+  for (const l of rest) {
+    if (l[0] === '=') for (const g of l.slice(1).split(/;(?=[^ ])/)) { const [w, m, p] = g.split('|'); gloss[w] = m; if (p) said[w] = p }
+    else if (l[0] === '#') n = nodes[l.slice(1)] = { body: [], choices: [] }
+    else if (l[0] === '*') { const [t, to] = l.slice(1).split('|'); n.choices.push({ t, to }) }
+    else if (l[0] === '!') { const [zh, e] = l.slice(1).split('|'); n.end = { zh, en: e } }
+    else if (l.trim()) n.body.push(l)
+  }
+  for (const [k, x] of Object.entries(nodes)) {
+    if (!x.end && !x.choices.length) throw Error(`${id}: dead end at ${k}`)
+    for (const c of x.choices) if (!nodes[c.to]) throw Error(`${id}: no part called ${c.to}`)
+    Object.assign(x, tokenise(x.body, dict, pinyin, gloss, said)); delete x.body
+  }
+  return { id, title, en, nodes }
+})
 const ids = new Set(articles.map(a => a.id))
 for (const a of articles) {
   for (const k of ['quiz', 'phrase', 'discuss', 'related']) if (!a[k]) throw Error(`${a.id}: missing ${k}`)
@@ -79,4 +101,5 @@ for (const a of articles) {
 }
 fs.mkdirSync('src/data', { recursive: true })
 fs.writeFileSync('src/data/articles.json', JSON.stringify(articles))
+fs.writeFileSync('src/data/stories.json', JSON.stringify(stories))
 console.log(articles.length, 'articles;', lines.length, 'dictionary entries;', (text.length / 1e6).toFixed(1), 'M characters')

@@ -46,6 +46,9 @@ export const BADGES: Badge[] = [
   { id: 'week', mark: '周', en: 'Full week', how: 'Tick every session in one week', goal: Object.values(PLAN).reduce((a, b) => a + b),
     got: s => Math.max(0, ...[...new Set(s.sessions.map(x => x.week))].map(w => (Object.keys(PLAN) as (keyof typeof PLAN)[]).reduce((t, k) => t + Math.min(PLAN[k], s.sessions.filter(x => x.week === w && x.kind === k).length), 0))) },
   { id: 'month', mark: '月', en: 'On form', how: 'Have 4 active weeks', goal: 4, got: activeWeeks },
+  { id: 'player', mark: '战', en: 'Challenger', how: 'Finish 10 challenges', goal: 10, got: s => s.plays.filter(p => p.game !== 'story').length },
+  { id: 'perfect', mark: '满', en: 'Full marks', how: 'Get 5 challenges all correct', goal: 5, got: s => s.plays.filter(p => p.max > 1 && p.score === p.max && p.game !== 'speed').length },
+  { id: 'level0', mark: '零', en: 'Every ending', how: 'Find all 3 endings of Level Zero', goal: 3, got: s => new Set(s.plays.filter(p => p.game === 'story' && p.ref.startsWith('level0:')).map(p => p.ref)).size },
   { id: 'own', mark: '我', en: 'Off the map', how: 'Finish an article you added yourself', goal: 1, got: s => Object.keys(s.reads).filter(id => !byId(id) && s.reads[id].own).length },
 ]
 /** Badges newly earned in this state. Once saved, a badge is kept for good. */
