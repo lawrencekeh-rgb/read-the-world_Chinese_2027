@@ -41,6 +41,6 @@ export function Journey() {
       <h2>Ranks</h2>
       <ol className="ranks">{RANKS.map(x => <li key={x.en} className={chars >= x.at ? 'on' : ''} aria-current={x === r.now ? 'step' : undefined}><b><span lang="zh-Hans">{x.zh}</span> {x.en}</b><span>{x.at ? `${x.at.toLocaleString('en-SG')} characters` : 'Start here'}</span></li>)}</ol>
       <p className="fine">Ranks and badges are yours to keep, even when new articles are added.</p>
-      <div className="row"><a className="btn line" href="#scores">Exam scores</a><a className="btn line" href="#settings">Settings and backup</a></div>
+      <div className="row"><a className="btn line" href="#scores">Exam scores</a><a className="btn line" href="#settings">Settings, sync and backup</a></div>
     </section></>
 }

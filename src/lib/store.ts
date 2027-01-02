@@ -55,20 +55,33 @@ export function clean(x: unknown): State | null {
   }
 }
 
+const first = (a: string, b: string) => (!a ? b : !b ? a : a < b ? a : b)
+const firsts = (a: Record<string, string>, b: Record<string, string>) =>
+  Object.fromEntries([...new Set([...Object.keys(a), ...Object.keys(b)])].map(k => [k, first(a[k] ?? '', b[k] ?? '')]))
+const byDate = (up: 1 | -1) => (a: { id: string; date?: string; added?: string }, b: { id: string; date?: string; added?: string }) => {
+  const x = (a.date ?? a.added ?? '') + ' ' + a.id, y = (b.date ?? b.added ?? '') + ' ' + b.id; return x < y ? -up : x > y ? up : 0 }
 /** Joins two copies without losing records: used for backups and for a second device. */
 export function merge(a: State, b: State): State {
   const [n, o] = a.savedAt >= b.savedAt ? [a, b] : [b, a]
-  const gone = [...new Set([...n.gone, ...o.gone])], dead = new Set(gone)
+  // A word deleted and then saved again on the same day has both the old "w:" mark and a live card. The live card wins.
+  const marks = (s: State) => { const live = new Set(s.words.map(w => 'w:' + w.id + ':' + w.added)); return s.gone.filter(g => live.has(g)) }
+  const back = new Set([...marks(n), ...marks(o)]), gone = [...new Set([...n.gone, ...o.gone])].filter(g => !back.has(g)), dead = new Set(gone)
+  // Newer deletions are "x:word:time", so they remove the card as it was then, never one saved or reviewed later.
+  const cut = new Map<string, number>()
+  for (const g of gone) if (g.startsWith('x:')) { const i = g.lastIndexOf(':'), id = g.slice(2, i); cut.set(id, Math.max(cut.get(id) ?? 0, +g.slice(i + 1) || 0)) }
   const join = <T extends { id: string }>(x: T[], y: T[]) => {
     const m = new Map(y.map(i => [i.id, i])); for (const i of x) m.set(i.id, i)
     return [...m.values()].filter(i => !dead.has(i.id))
   }
   const words = new Map(o.words.map(w => [w.id, w]))
   for (const w of n.words) { const p = words.get(w.id); if (!p || (w.upd ?? 0) >= (p.upd ?? 0)) words.set(w.id, w) }
+  const reads = { ...o.reads, ...n.reads }
+  for (const id in reads) { const x = o.reads[id]; if (x && x.date < reads[id].date) reads[id] = x }
   return {
-    ...n, gone, settings: { ...n.settings, ...(n.settings.name || o.settings.name === undefined ? {} : { name: o.settings.name }) }, reads: { ...o.reads, ...n.reads }, drafts: { ...o.drafts, ...n.drafts }, badges: { ...n.badges, ...o.badges }, arrived: { ...n.arrived, ...o.arrived },
-    words: [...words.values()].filter(w => !dead.has('w:' + w.id + ':' + w.added)),
-    sessions: join(n.sessions, o.sessions), scores: join(n.scores, o.scores), mine: join(n.mine, o.mine), questions: join(n.questions, o.questions), plays: join(n.plays, o.plays),
+    ...n, gone, settings: { ...n.settings, ...(n.settings.name || o.settings.name === undefined ? {} : { name: o.settings.name }) }, reads, drafts: { ...o.drafts, ...n.drafts }, badges: firsts(n.badges, o.badges), arrived: firsts(n.arrived, o.arrived),
+    words: [...words.values()].filter(w => !dead.has('w:' + w.id + ':' + w.added) && (w.upd ?? 0) > (cut.get(w.id) ?? -1)),
+    sessions: join(n.sessions, o.sessions).sort(byDate(1)), scores: join(n.scores, o.scores).sort(byDate(1)), plays: join(n.plays, o.plays).sort(byDate(1)),
+    mine: join(n.mine, o.mine).sort(byDate(-1)), questions: join(n.questions, o.questions).sort(byDate(-1)),
   }
 }
 
@@ -86,6 +99,8 @@ export function set(f: (s: State) => Partial<State>) {
   write(); tell(); queueCloud()
 }
 export const get = () => state
+/** Puts in a copy already merged with this one. Unlike set, it keeps the time of the last real change. */
+export function put(s: State) { state = s; write(); tell(); queueCloud() }
 const sub = (f: () => void) => { subs.add(f); return () => { subs.delete(f) } }
 export const watch = sub
 export const useStore = () => useSyncExternalStore(sub, () => state)
@@ -136,4 +151,4 @@ export function untick(kind: Kind) {
 export function remove(k: 'scores' | 'mine' | 'questions', id: string) {
   set(s => ({ [k]: (s[k] as { id: string }[]).filter(i => i.id !== id), gone: [...s.gone, id] } as Partial<State>))
 }
-export function dropWord(c: Card) { set(s => ({ words: s.words.filter(w => w.id !== c.id), gone: [...s.gone, 'w:' + c.id + ':' + c.added] })) }
+export function dropWord(c: Card) { set(s => ({ words: s.words.filter(w => w.id !== c.id), gone: [...s.gone, 'x:' + c.id + ':' + Math.max(Date.now(), c.upd ?? 0)] })) }

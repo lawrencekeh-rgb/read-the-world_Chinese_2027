@@ -1,7 +1,7 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // One small document per family, found only by its long random code.
+    // Parent summaries, and encrypted parts of synced progress. Each is found only by its long random code.
     match /shares/{code} {
       function valid() {
         return request.resource.data.keys().hasOnly(['owner', 'data'])

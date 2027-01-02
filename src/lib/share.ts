@@ -11,7 +11,8 @@ const env = import.meta.env, project = env.VITE_SHARE_PROJECT ?? config.projectI
 const emu = env.VITE_SHARE_EMULATOR as string | undefined
 const AUTH = emu ? `http://${emu}:9099/identitytoolkit.googleapis.com` : 'https://identitytoolkit.googleapis.com'
 const TOKEN = emu ? `http://${emu}:9099/securetoken.googleapis.com` : 'https://securetoken.googleapis.com'
-const STORE = `${emu ? `http://${emu}:8080` : 'https://firestore.googleapis.com'}/v1/projects/${project}/databases/(default)/documents/shares/`
+export const DOCS = `projects/${project}/databases/(default)/documents`, API = `${emu ? `http://${emu}:8080` : 'https://firestore.googleapis.com'}/v1/${DOCS}`, KEYED = '?key=' + apiKey
+const STORE = API + '/shares/'
 export const available = !!project && !!apiKey
 
 /** Everything a parent can see. Name, questions, scores and pasted articles are left out on purpose. */
@@ -37,11 +38,11 @@ export async function fetchReport(code: string): Promise<Report | null> {
   return JSON.parse((await r.json()).fields.data.stringValue)
 }
 
-// --- This phone's side. Kept apart from the reading data, so it is never in a backup. ---
-interface Link { code: string; refresh: string; uid: string }
+// --- This device's side. Kept apart from the reading data, so it is never in a backup. ---
+export interface Link { code: string; refresh: string; uid: string }
 export type ShareState = { code: string; status: 'off' | 'busy' | 'on' | 'waiting' }
 const KEY = 'read-the-world-share'
-let link: Link | null = null, view: ShareState = { code: '', status: 'off' }, token = { id: '', until: 0 }
+let link: Link | null = null, view: ShareState = { code: '', status: 'off' }, tokens = new Map<string, { id: string; until: number }>()
 try { link = JSON.parse(localStorage.getItem(KEY) ?? 'null'); if (link) view = { code: link.code, status: 'on' } } catch { /* not sharing */ }
 const subs = new Set<() => void>(), show = (v: ShareState) => { view = v; subs.forEach(f => f()) }
 export const useShare = () => useSyncExternalStore(f => { subs.add(f); return () => { subs.delete(f) } }, () => view)
@@ -49,24 +50,48 @@ export const useShare = () => useSyncExternalStore(f => { subs.add(f); return ()
 const post = async (url: string, body: string, type: string) => {
   const r = await fetch(url, { method: 'POST', headers: { 'content-type': type }, body }); if (!r.ok) throw Error('auth ' + r.status); return r.json()
 }
-async function bearer(l: Link) {
-  if (token.id && Date.now() < token.until) return token.id
+export async function bearer(l: { refresh: string }) {
+  const had = tokens.get(l.refresh)
+  if (had && Date.now() < had.until) return had.id
   const t = await post(`${TOKEN}/v1/token?key=${apiKey}`, 'grant_type=refresh_token&refresh_token=' + encodeURIComponent(l.refresh), 'application/x-www-form-urlencoded')
-  token = { id: t.id_token, until: Date.now() + (Number(t.expires_in) - 300) * 1000 }
-  return token.id
+  tokens.set(l.refresh, { id: t.id_token, until: Date.now() + (Number(t.expires_in) - 300) * 1000 })
+  return t.id_token as string
 }
-async function put(l: Link) {
+/** A new anonymous sign-in: no name, email or password. */
+export async function signUp() {
+  const u = await post(`${AUTH}/v1/accounts:signUp?key=${apiKey}`, '{"returnSecureToken":true}', 'application/json')
+  tokens.set(u.refreshToken, { id: u.idToken, until: Date.now() + 50 * 60e3 })
+  return { refresh: u.refreshToken as string, uid: u.localId as string }
+}
+/** Only turnOn may create the page. Later updates need it to exist, so a page deleted on another device stays deleted. */
+async function put(l: Link, create = false) {
   const body = { fields: { owner: { stringValue: l.uid }, data: { stringValue: JSON.stringify(report(get())) } } }
-  const r = await fetch(STORE + l.code, { method: 'PATCH', headers: { authorization: 'Bearer ' + await bearer(l), 'content-type': 'application/json' }, body: JSON.stringify(body) })
+  const r = await fetch(STORE + l.code + (create ? '' : '?currentDocument.exists=true'), { method: 'PATCH', headers: { authorization: 'Bearer ' + await bearer(l), 'content-type': 'application/json' }, body: JSON.stringify(body) })
   if (!r.ok) throw Error('write ' + r.status)
 }
+/** The link as saved on this device, so sync can carry one parent page across devices. */
+export const savedLink = () => localStorage.getItem(KEY) ?? 'null'
+/** Takes over what another device chose: its parent page, or none. */
+export function adopt(text: string) {
+  if (text === 'null') localStorage.removeItem(KEY); else localStorage.setItem(KEY, text)
+  load()
+}
+function load() { try { link = JSON.parse(savedLink()) } catch { link = null } show(link ? { code: link.code, status: 'on' } : { code: '', status: 'off' }) }
+/** Set by sync: brings in other devices' progress before an update is sent, and hears when sharing is switched. */
+export const hooks = { before: async () => {}, switched: () => {}, synced: () => false }
 let timer = 0, sending = false, again = false
 async function send() {
   const l = link
   if (!l) return
   if (sending) { again = true; return }
   sending = true
-  try { await put(l); if (link === l) show({ code: l.code, status: 'on' }) } catch { if (link === l) show({ code: l.code, status: 'waiting' }) }
+  try { await hooks.before(); if (link === l) { await put(l); if (link === l) show({ code: l.code, status: 'on' }) } } catch {
+    if (link === l) {
+      // Deleted elsewhere: say so here too. With sync on, sync brings the other device's choice instead.
+      const gone = !hooks.synced() && await fetchReport(l.code).then(x => x === null, () => false)
+      if (link === l) { if (gone) adopt('null'); else show({ code: l.code, status: 'waiting' }) }
+    }
+  }
   sending = false
   if (again) { again = false; send() }
 }
@@ -74,6 +99,7 @@ async function send() {
 export function startSharing() {
   if (!available) return
   watch(() => { if (link) { clearTimeout(timer); timer = window.setTimeout(send, 2500) } })
+  addEventListener('storage', e => { if (e.key === KEY) load() })
   addEventListener('online', send)
   document.addEventListener('visibilitychange', send)
   send()
@@ -82,10 +108,8 @@ const newCode = () => Array.from(crypto.getRandomValues(new Uint8Array(32)), b =
 export async function turnOn() {
   show({ code: '', status: 'busy' })
   try {
-    const u = await post(`${AUTH}/v1/accounts:signUp?key=${apiKey}`, '{"returnSecureToken":true}', 'application/json')
-    const l = { code: newCode(), refresh: u.refreshToken, uid: u.localId }
-    token = { id: u.idToken, until: Date.now() + 50 * 60e3 }
-    await put(l); localStorage.setItem(KEY, JSON.stringify(l)); link = l; show({ code: l.code, status: 'on' })
+    const l = { code: newCode(), ...await signUp() }
+    await put(l, true); localStorage.setItem(KEY, JSON.stringify(l)); link = l; show({ code: l.code, status: 'on' }); hooks.switched()
   } catch (e) { link = null; show({ code: '', status: 'off' }); throw e }
 }
 /** Deletes the shared copy first, so "off" always means nothing is left online. */
@@ -96,7 +120,7 @@ export async function turnOff() {
   try {
     const r = await fetch(STORE + l.code, { method: 'DELETE', headers: { authorization: 'Bearer ' + await bearer(l) } })
     if (!r.ok && r.status !== 404) throw Error('delete ' + r.status)
-    localStorage.removeItem(KEY); token = { id: '', until: 0 }; show({ code: '', status: 'off' })
+    localStorage.removeItem(KEY); show({ code: '', status: 'off' }); hooks.switched()
   } catch (e) { link = l; show({ code: l.code, status: 'on' }); throw e }
 }
 export const parentLink = (code: string) => new URL('./parent.html#' + code, location.href).href

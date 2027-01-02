@@ -1,6 +1,6 @@
 # 读世界 Read the World
 
-A Chinese reading app for secondary school students. No login; data stays on the device.
+A Chinese reading app for secondary school students. No login. Data stays on the device unless the reader turns on sync or sharing.
 
 - **Today**: next article, the week's sessions, a speaking task
 - **Read**: 56 graded articles (Roblox, history, creators, soccer, science, future), pasted articles, saved questions
@@ -20,6 +20,9 @@ Add a block to a file in `content/`, then run `npm run dict`. Line prefixes: `@`
 
 ## Updating
 Every push to `main` tests and publishes the site. The app checks for a new version when it opens or comes back to the front, and switches by itself. Saved data is stored separately, so it carries over. To keep his progress intact: never rename an article id, and never change the `read-the-world` storage key.
+
+## Sync between devices
+Off until the reader turns on **Settings > Use on more than one device**, which gives a 16-character code to type on the other device. Progress is compressed and encrypted on the device with a key made from that code, then stored in the same Firebase project as the parent page, under addresses also made from the code (`src/lib/sync.ts`). The records fit the existing `firestore.rules`, so nothing needs changing in Firebase. Devices always merge and never replace each other's progress. Text size, pinyin and drafts stay on each device. To test against the Firebase emulators, build with `VITE_SHARE_EMULATOR`, `VITE_SHARE_PROJECT` and `VITE_SHARE_KEY`.
 
 ## Credits
 Dictionary: CC-CEDICT, CC BY-SA 4.0. Title font: ZCOOL QingKe HuangYou, SIL Open Font License (`src/assets/huang-OFL.txt`).

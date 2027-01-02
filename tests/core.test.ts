@@ -52,6 +52,34 @@ describe('saved data', () => {
     expect(S.merge(b, a).words.length).toBe(2)
   })
 })
+describe('sync', () => {
+  const load = () => import('../src/lib/sync'), card = (w: string, upd: number, gap = 0) => ({ ...newCard({ w, p: '', m: '' }, '2027-01-01'), upd, gap })
+  const read = (...l: string[]) => Object.fromEntries(l.map(id => [id, { date: '2027-01-01', chars: 100 }]))
+  it('gives every device the same progress, whichever goes first', async () => { const { join, print } = await load()
+    const a = { ...S.empty(), savedAt: 5, reads: read('rb-code', 'rb-founder'), words: [card('甲', 1, 3)], badges: { first: '2027-01-02' } }
+    const b = { ...S.empty(), savedAt: 9, reads: read('hs-fanli'), words: [card('甲', 8, 7), card('乙', 2)], badges: { first: '2026-12-30' }, plays: [{ id: 'p', date: '2027-01-01', game: 'gap' as const, ref: 'x', score: 1, max: 2 }] }
+    const x = join(a, b), y = join(b, a)
+    expect(print(x)).toBe(print(y)); expect(Object.keys(x.reads).length).toBe(3); expect(x.words.find(w => w.id === '甲')!.gap).toBe(7); expect(x.badges.first).toBe('2026-12-30'); expect(x.plays.length).toBe(1)
+    expect(print(join(x, y))).toBe(print(x)) })
+  it('a new, empty device never wipes progress, and keeps its own display settings', async () => { const { join, travel } = await load()
+    const full = { ...S.empty(), savedAt: 1, reads: read('rb-code'), settings: { pinyin: false, size: 21, name: 'Sam' }, drafts: { 'add-text': 'phone' } }
+    const fresh = { ...S.empty(), savedAt: 99, settings: { pinyin: true, size: 27 }, drafts: { 'add-text': 'desk' } }
+    const m = join(fresh, travel(full)); expect(m.reads).toEqual(full.reads); expect(m.settings).toEqual({ pinyin: true, size: 27, name: 'Sam' }); expect(m.drafts['add-text']).toBe('desk')
+    expect(Object.keys(join(full, travel(fresh)).reads)).toEqual(['rb-code']) })
+  it('keeps a word that is deleted and saved again the same day, on both devices', async () => { const { join } = await load()
+    const old = card('甲', 10), dropped = { ...S.empty(), savedAt: 2, gone: ['x:甲:20'] }, has = { ...S.empty(), savedAt: 1, words: [old] }
+    expect(join(has, dropped).words).toEqual([]); const again = { ...dropped, savedAt: 3, words: [card('甲', 30)] }
+    expect(join(dropped, again).words.length).toBe(1); expect(join(again, dropped).words.length).toBe(1)
+    const legacy = { ...S.empty(), savedAt: 2, words: [card('甲', 30)], gone: ['w:甲:2027-01-01'] }; expect(join(legacy, has).words.length).toBe(1); expect(join(has, legacy).words.length).toBe(1) })
+  it('settles shared choices by what changed since they last agreed', async () => { const { settle } = await load()
+    expect([settle('a', 'b', 'a'), settle('b', 'a', 'a'), settle('b', 'c', 'a'), settle('b', 'b', 'a')]).toEqual(['theirs', 'mine', 'both', 'theirs']) })
+  it('reads a code however it is typed', async () => { const { readCode, showCode } = await load()
+    expect(readCode(' abcd-EFGH ijkl-mn0p ')).toBe('abcdefghijklmnop'); expect(showCode('abcdefghijklmnop')).toBe('ABCD-EFGH-IJKL-MNOP'); expect(readCode('abc')).toBe('') })
+  it('locks the online copy, and cuts large ones to the size allowed', async () => { const { pack, unpack } = await load()
+    const k = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']), noise = Array.from({ length: 30000 }, () => Math.random().toString(36)).join('')
+    const x = { secret: 'SECRET 你好', noise }, p = await pack(x, k); expect(p.length).toBeGreaterThan(2); expect(Math.max(...p.map(i => i.length))).toBeLessThan(29900); expect(p.join('')).not.toContain('SECRET'); expect(await unpack(p, k)).toEqual(x)
+    const other = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']); await expect(unpack(p, other)).rejects.toThrow() })
+})
 describe('progress is kept', () => {
   const J = () => import('../src/lib/journey')
   const sess = (week: string, n: number) => Array.from({ length: n }, (_, i) => ({ id: week + i, week, kind: 'read' as const, date: week }))

@@ -124,3 +124,4 @@ nav a{padding-inline:2px}
 .paths{display:grid;gap:12px}.paths button{min-height:60px;padding:12px 18px;border:2px solid var(--future);border-radius:8px;background:none;color:#fff;text-align:left;font:650 20px/1.4 var(--zh)}.paths button:active{background:var(--future);color:var(--night)}
 
 .quick{display:grid;gap:2px;padding:14px 16px;border:3px solid var(--future);border-radius:8px;color:inherit;text-decoration:none}.quick b{font-size:18px}.quick .disp{font-size:22px;margin-right:4px}.quick>span{color:var(--soft);font-size:15px}
+.code{font:700 clamp(20px,6vw,28px)/1.3 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em;user-select:all}
